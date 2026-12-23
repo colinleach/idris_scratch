@@ -1,0 +1,4 @@
+package valentines-day
+depends = contrib
+modules = ValentinesDay
+sourcedir = "src"

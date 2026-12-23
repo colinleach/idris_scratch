@@ -1,0 +1,166 @@
+#!/usr/bin/env python3
+"""Check concept exercises: the exemplar, the stub, the instructions, and trial solutions.
+
+Run from the repository root:
+
+    bin/check-concept-exercise [-j N] [--trials DIR] [SLUG ...]    # default: every concept exercise
+
+For each exercise:
+
+- the exemplar compiles without warnings, and passes in the test runner;
+- the stub compiles, and stops at a hole only after the first test has started,
+  which shows that the tests are evaluated one at a time;
+- with every task but the last one solved, the results of the finished tasks are shown;
+- each `idris` example in the instructions gives the result shown, with the exemplar,
+  under the same rules as in bin/check-concept-docs.
+  A block that declares a type (`data`, `record` or `interface`) must be in the stub instead;
+- the hints have the same headings as the instructions, apart from "General";
+- each trial solution DIR/SLUG/ok*.idr passes, and each DIR/SLUG/bad*.idr does not.
+"""
+
+import argparse
+import importlib.machinery
+import importlib.util
+import json
+import re
+import subprocess
+import sys
+import tempfile
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
+EXERCISES = Path("exercises/concept")
+DECLARATION = re.compile(r"^(?:(?:public )?export\n)?(?:data|record|interface) ", re.MULTILINE)
+
+loader = importlib.machinery.SourceFileLoader("docs", "bin/check-concept-docs")
+sys.dont_write_bytecode = True
+docs = importlib.util.module_from_spec(importlib.util.spec_from_loader("docs", loader))
+loader.exec_module(docs)
+
+
+def run_tests(exercise, solution=None):
+    command = ["bin/test-exercise", str(exercise)] + ([str(solution)] if solution else [])
+    return subprocess.run(command, capture_output=True, text=True).stdout.strip()
+
+
+def check_exemplar(exercise):
+    out = run_tests(exercise)
+    return [] if out == "status: pass" else [f"the exemplar does not pass:\n{out}"]
+
+
+def check_stub(exercise):
+    out = run_tests(exercise, "--stub")
+    lines = out.splitlines()
+    if len(lines) < 3 or lines[0] != "status: fail" or "unimplemented hole" not in lines[1] \
+            or not lines[2].startswith("1. "):
+        return [f"the stub does not stop at a hole in the first test:\n{out}"]
+    return []
+
+
+def check_unfinished(exercise):
+    """The exemplar, with its last exported function taken from the stub."""
+    meta = json.loads((exercise / ".meta/config.json").read_text())
+    mark = "\nexport\n"
+    exemplar = (exercise / meta["files"]["exemplar"][0]).read_text().split(mark)
+    stub = (exercise / meta["files"]["solution"][0]).read_text().split(mark)
+    if len(stub) < 3:
+        return []
+    with tempfile.TemporaryDirectory() as directory:
+        path = Path(directory) / "Unfinished.idr"
+        path.write_text(mark.join(exemplar[:-1] + stub[-1:]))
+        lines = run_tests(exercise, path).splitlines()
+    tests = re.findall(r"^\d+\. .*", "\n".join(lines), re.MULTILINE)
+    last = re.match(r"\d+", tests[-1]).group() if tests else "0"
+    if "unimplemented hole" not in "\n".join(lines[:2]) or int(last) < 2 or "passed" in tests[-1] \
+            or any("passed" not in t or t.startswith(last + ".") for t in tests[:-1]):
+        return ["with only the last task unfinished, the other results are not shown:\n" + "\n".join(lines)]
+    return []
+
+
+def check_instructions(exercise):
+    meta = json.loads((exercise / ".meta/config.json").read_text())
+    exemplar = (exercise / meta["files"]["exemplar"][0]).read_text()
+    stub = (exercise / meta["files"]["solution"][0]).read_text()
+    text = (exercise / ".docs/instructions.md").read_text()
+    problems = []
+
+    def declaration(m):
+        if not DECLARATION.search(m.group(1)):
+            return m.group(0)
+        for part in re.split(r"\n\s*\n", m.group(1).strip()):
+            if part not in stub:
+                problems.append(f"instructions.md: this declaration is not in the stub:\n{part}")
+        return re.sub(r"[^\n]", "", m.group(0))
+
+    source, inputs = docs.parse(docs.BLOCK.sub(declaration, text))
+    _, code = source.split("module Main\n", 1)
+    exemplar_imports = re.findall(r"^import .*$", exemplar, re.MULTILINE)
+    exemplar_code = re.sub(r"^(?:module|import) .*$", "", exemplar, flags=re.MULTILINE)
+    imports = re.findall(r"^import .*$", code, re.MULTILINE)
+    code = re.sub(r"^import .*$", "", code, flags=re.MULTILINE)
+    source = "module Main\n\n" + "\n".join(dict.fromkeys(exemplar_imports + imports)) + exemplar_code + code
+    with tempfile.TemporaryDirectory() as directory:
+        (Path(directory) / "Main.idr").write_text(source)
+        mark = f':exec putStrLn "{docs.MARK}"\n'
+        output = docs.run(directory, mark + "".join(f"{t}\n{mark}" for _, t, _ in inputs), False)
+    parts = [docs.clean(part) for part in output.split(docs.MARK)]
+    if len(parts) != len(inputs) + 2 or parts[0]:
+        return problems + [f"the exemplar and the instructions do not compile cleanly:\n{parts[0]}"]
+    if not inputs:
+        problems.append("instructions.md: no examples with results")
+    for (number, line, expected), got in zip(inputs, parts[1:]):
+        want = "\n".join(expected)
+        if got != want:
+            problems.append(f"instructions.md:{number}: {line}\n    docs:  {want}\n    idris: {got}")
+
+    def headings(name):
+        found = re.findall(r"^## (.*)$", (exercise / ".docs" / name).read_text(), re.MULTILINE)
+        return [h for h in found if re.match(r"\d", h)]
+
+    if headings("instructions.md") != headings("hints.md"):
+        problems.append("the headings of instructions.md and hints.md differ")
+    return problems
+
+
+def check_trial(exercise, path):
+    out = run_tests(exercise, path)
+    if out == "status: pass":
+        return [] if path.name.startswith("ok") else [f"{path} passes, but should not"]
+    if path.name.startswith("ok"):
+        return [f"{path} does not pass:\n{out}"]
+    failed = re.findall(r"^(\d+\..*?)\s+\.\.\. \S*failed", out, re.MULTILINE)
+    status = out.splitlines()[0] if out else "no output"
+    print(f"  {exercise.name}/{path.name}: {status}; " + ("; ".join(failed[:4]) or out[13:200]))
+    return []
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("slugs", nargs="*")
+    parser.add_argument("-j", type=int, default=6)
+    parser.add_argument("--trials", type=Path)
+    args = parser.parse_args()
+    slugs = args.slugs or sorted(p.name for p in EXERCISES.iterdir())
+    jobs, trials = [], 0
+    with ThreadPoolExecutor(args.j) as pool:
+        for slug in slugs:
+            exercise = EXERCISES / slug
+            if not (exercise / ".meta/config.json").exists():
+                sys.exit(f"error: {exercise} not found")
+            for f in (check_exemplar, check_stub, check_unfinished, check_instructions):
+                jobs.append((slug, pool.submit(f, exercise)))
+            found = sorted((args.trials / slug).glob("*.idr")) if args.trials else []
+            trials += len(found)
+            for path in found:
+                jobs.append((slug, pool.submit(check_trial, exercise, path)))
+    failures = 0
+    for slug, job in jobs:
+        for problem in job.result():
+            failures += 1
+            print(f"{slug}: {problem}")
+    print(f"{len(slugs)} exercises, {trials} trial solutions, {failures} problems")
+    sys.exit(1 if failures else 0)
+
+
+if __name__ == "__main__":
+    main()

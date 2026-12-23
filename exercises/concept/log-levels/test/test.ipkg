@@ -1,0 +1,6 @@
+package log-levels-test
+depends = log-levels
+  , tester
+main = Main
+executable = "log-levels-test"
+sourcedir = "src"

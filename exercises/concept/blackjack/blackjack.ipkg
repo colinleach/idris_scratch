@@ -1,0 +1,4 @@
+package blackjack
+depends = contrib
+modules = Blackjack
+sourcedir = "src"

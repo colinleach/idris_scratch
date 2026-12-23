@@ -1,0 +1,10 @@
+[custom.all.party-robot]
+type = "local"
+path = "."
+ipkg = "party-robot.ipkg"
+test = "test/test.ipkg"
+
+[custom.all.party-robot-test]
+type = "local"
+path = "test"
+ipkg = "test.ipkg"

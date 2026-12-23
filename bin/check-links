@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Check that the links in the concept docs load, and that each anchor exists.
+"""Check that the links in the docs of concepts and concept exercises load, and that each anchor exists.
 
 Run from the repository root:
 
-    bin/check-links [CONCEPT ...]     # default: every concept
+    bin/check-links [CONCEPT | EXERCISE ...]     # default: every one
 
 Links to concepts of this syllabus are left out: they are broken until the track
 is published, and bin/check-prerequisites checks them against the roadmap.
@@ -21,6 +21,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 CONCEPTS = Path("concepts")
+EXERCISES = Path("exercises/concept")
 OWN = "https://exercism.org/tracks/idris/concepts/"
 DEFINITION = re.compile(r"^\[([^\]]+)\]:\s*(\S+)\s*$", re.MULTILINE)
 
@@ -35,11 +36,14 @@ def fetch(url):
 
 
 def main():
-    names = sys.argv[1:] or sorted(p.name for p in CONCEPTS.iterdir())
+    names = sys.argv[1:] or sorted(p.name for d in (CONCEPTS, EXERCISES) for p in d.iterdir())
     where = defaultdict(set)
     problems = []
     for name in names:
-        for path in sorted((CONCEPTS / name).glob("*.md")):
+        directory = CONCEPTS / name if (CONCEPTS / name).exists() else EXERCISES / name / ".docs"
+        if not directory.exists():
+            sys.exit(f"error: no concept or exercise {name}")
+        for path in sorted(directory.glob("*.md")):
             text = path.read_text()
             defined = dict(DEFINITION.findall(text))
             prose = re.sub(r"```.*?```|`[^`\n]*`", "", DEFINITION.sub("", text), flags=re.DOTALL)

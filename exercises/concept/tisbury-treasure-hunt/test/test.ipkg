@@ -1,0 +1,6 @@
+package tisbury-treasure-hunt-test
+depends = tisbury-treasure-hunt
+  , tester
+main = Main
+executable = "tisbury-treasure-hunt-test"
+sourcedir = "src"

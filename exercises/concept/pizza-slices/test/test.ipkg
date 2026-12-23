@@ -1,0 +1,6 @@
+package pizza-slices-test
+depends = pizza-slices
+  , tester
+main = Main
+executable = "pizza-slices-test"
+sourcedir = "src"

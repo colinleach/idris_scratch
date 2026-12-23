@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "src/CarsAssemble.idr"
+    ],
+    "test": [
+      "test/src/Main.idr"
+    ],
+    "exemplar": [
+      ".meta/Exemplar.idr"
+    ]
+  },
+  "forked_from": [
+    "julia/cars-assemble"
+  ],
+  "blurb": "Learn about conditionals by analyzing the production of cars on an assembly line."
+}

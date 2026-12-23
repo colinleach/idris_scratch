@@ -1,0 +1,6 @@
+package expedition-rations-test
+depends = expedition-rations
+  , tester
+main = Main
+executable = "expedition-rations-test"
+sourcedir = "src"

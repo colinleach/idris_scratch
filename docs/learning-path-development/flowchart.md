@@ -18,35 +18,35 @@ start(("Start")) -->|basics| basics["lasagna"]
 style basics fill:#0f0
 
 basics -->|booleans| booleans["annalyns-infiltration"]
-style booleans fill:#cfc
+style booleans fill:#0f0
 
 booleans -->|numbers| numbers["currency-exchange"]
-style numbers fill:#cfc
+style numbers fill:#0f0
 
 numbers -->|conditionals| conditionals["cars-assemble"]
-style conditionals fill:#cfc
+style conditionals fill:#0f0
 
 conditionals -->|local-definitions| local-definitions["expedition-rations"]
-style local-definitions fill:#cfc
+style local-definitions fill:#0f0
 
 conditionals -->|strings| strings["log-levels"]
-style strings fill:#cfc
+style strings fill:#0f0
 
 strings -->|string-formatting| string-formatting["party-robot"]
-style string-formatting fill:#cfc
+style string-formatting fill:#0f0
 
 local-definitions -->|pattern-matching| pattern-matching["blackjack"]
 string-formatting -->|pattern-matching| pattern-matching["blackjack"]
-style pattern-matching fill:#cfc
+style pattern-matching fill:#0f0
 
 pattern-matching -->|data-types| data-types["valentines-day"]
-style data-types fill:#cfc
+style data-types fill:#0f0
 
 pattern-matching -->|tuples| tuples["tisbury-treasure-hunt"]
-style tuples fill:#cfc
+style tuples fill:#0f0
 
 data-types -->|maybe| maybe["pizza-slices"]
-style maybe fill:#cfc
+style maybe fill:#0f0
 
 maybe -->|lists| lists["tracks-on-tracks-on-tracks"]
 style lists fill:#cfc

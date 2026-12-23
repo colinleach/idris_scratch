@@ -1,0 +1,4 @@
+package pizza-slices
+depends = contrib
+modules = PizzaSlices
+sourcedir = "src"

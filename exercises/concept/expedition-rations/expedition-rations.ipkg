@@ -1,0 +1,4 @@
+package expedition-rations
+depends = contrib
+modules = ExpeditionRations
+sourcedir = "src"

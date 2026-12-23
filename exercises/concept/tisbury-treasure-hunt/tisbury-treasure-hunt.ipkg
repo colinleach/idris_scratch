@@ -1,0 +1,4 @@
+package tisbury-treasure-hunt
+depends = contrib
+modules = TisburyTreasureHunt
+sourcedir = "src"

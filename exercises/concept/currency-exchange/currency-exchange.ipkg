@@ -1,0 +1,4 @@
+package currency-exchange
+depends = contrib
+modules = CurrencyExchange
+sourcedir = "src"

@@ -9,7 +9,8 @@ It was started on 2026-12-23.
 - The fork has its `CLAUDE.md`, skills and helper scripts in `bin/`, adapted from the J fork.
 - `LEARNING_PATH_ROADMAP.md` plans the concepts, and `flowchart.md` is generated from it.
 - The docs of all 56 concepts are written, and marked ✅ in the roadmap.
-- One concept exercise is written: `lasagna`, with status `wip`, which the user has reviewed and accepted for now.
+- 11 concept exercises are written, from `lasagna` to `pizza-slices`, all with status `wip`.
+  The user has reviewed `lasagna`, and accepted it for now; the others are not reviewed by a person yet.
 - On 2026-12-23, every example in the docs passed `bin/check-concept-docs`, both locally and with `--docker`, and every link passed `bin/check-links`.
   The docs have not been read by a person yet.
 
@@ -21,7 +22,9 @@ It was started on 2026-12-23.
 - **`string-formatting` and `local-definitions` before `pattern-matching`** (2026-12-23, by Claude): almost every later introduction uses `\{ }` in strings, `let` or `where`, so no student should be able to skip them.
 - **`arrays` and `monad-transformers`** (2026-12-23, agreed with the user): added as docs-only concepts, with most of the space for linear arrays, which students have found hard to learn.
 - **Checked code in docs** (2026-12-23, by Claude): results are written as `-- => 12`, and expected errors as `-- Error: ...`, so that `bin/check-concept-docs` can compile and run every example.
-- **Exercises started** (2026-12-23, by the user): `lasagna` first, then a pause for the user's review, then the rest one after another.
+- **Exercises started** (2026-12-23, by the user): `lasagna` first, then a pause for the user's review, then the rest in blocks of 10.
+- **Changes to the original stories** (2026-12-23, by Claude): each exercise's `.meta/design.md` lists them, under *Notes for maintainers*.
+  The largest are the new names `Good`, `Unsure` and `Bad` in `valentines-day`, since Idris's prelude already has `Yes`, `No` and `Maybe`, and a distance in whole meters in `party-robot`.
 - **`testEq` in the tests of concept exercises** (2026-12-23, by Claude): it delays each test, so that a hole does not hide the results of the tasks before it.
 
 ## The test runner
@@ -35,7 +38,7 @@ Checked on 2026-12-23 against the `exercism/idris-test-runner` image (Idris 0.8.
 
 ## Deferred work
 
-- **The concept exercises**: 51 of the 52 planned are still to be written.
+- **The concept exercises**: 41 of the 52 planned are still to be written, starting with `lists`.
   `lasagna` sets the pattern for the rest.
 - **The test runner** (needed before going live, confirmed by the user on 2026-12-23): students need a result for each test, and a `task_id`.
   This needs version 3 of the results, so a change to `exercism/idris-test-runner`, and perhaps to `tester`.

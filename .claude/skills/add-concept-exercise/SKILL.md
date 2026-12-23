@@ -27,6 +27,9 @@ If an exercise teaches you something that this skill or `CLAUDE.md` has wrong or
 
 ## Files to create
 
+`bin/new-concept-exercise` creates the build files, `.docs/introduction.md.tpl` and `.meta/config.json`, and adds the entry to `config.json`.
+The rest is written by hand.
+
 In `exercises/concept/<slug>/`, where `<Pascal>` is the slug in `PascalCase`:
 
 - `src/<Pascal>.idr`: the stub.
@@ -63,11 +66,12 @@ Then add an entry to `exercises.concept[]` in `config.json`, in syllabus order, 
 ## Verify
 
 Run each of these from the repository root, and fix anything that fails.
+`bin/check-concept-exercise --trials DIR <slug>` does steps 1 to 4 in one run, and `bin/check-links <slug>` checks the links in the hints.
 Put trial solutions in the scratchpad, never in the exercise directory.
 
 1. The exemplar passes: `bin/test-exercise exercises/concept/<slug>`.
 2. The stub compiles: with `--stub`, the status is `fail`, with a message about an unimplemented hole, and not `error`.
-   With only the first tasks done, the results of those tasks are shown too.
+   With only the last task unfinished, the results of the others are shown too.
 3. Wrong solutions fail: try a few plausible mistakes, and one correct solution written differently from the exemplar, which should pass.
    For a concept that the compiler checks, such as proofs, check that the mistake gives `error`.
 4. Each example in the instructions gives the result shown.

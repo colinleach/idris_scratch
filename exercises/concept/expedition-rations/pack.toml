@@ -1,0 +1,10 @@
+[custom.all.expedition-rations]
+type = "local"
+path = "."
+ipkg = "expedition-rations.ipkg"
+test = "test/test.ipkg"
+
+[custom.all.expedition-rations-test]
+type = "local"
+path = "test"
+ipkg = "test.ipkg"

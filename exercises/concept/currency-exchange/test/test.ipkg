@@ -1,0 +1,6 @@
+package currency-exchange-test
+depends = currency-exchange
+  , tester
+main = Main
+executable = "currency-exchange-test"
+sourcedir = "src"

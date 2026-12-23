@@ -30,8 +30,15 @@ Idris 2, version 0.8.0, is installed locally with Pack, and the test runner has 
 # Compile and run every example in the concept docs: all of them, some concepts, or single files
 bin/check-concept-docs [-j N] [--docker] [-v] [CONCEPT | FILE.md ...]
 
-# Check that every link in the concept docs loads, and that anchors exist
-bin/check-links [CONCEPT ...]
+# Check that every link in the docs of concepts and concept exercises loads, and that anchors exist
+bin/check-links [CONCEPT | EXERCISE ...]
+
+# Create the build files and metadata of a concept exercise, and add it to config.json
+bin/new-concept-exercise CONCEPT NAME BLURB [FORKED_FROM ...]
+
+# Check concept exercises in full: exemplar, stub, examples in the instructions, and trial solutions
+# (DIR/<slug>/ok*.idr should pass, and bad*.idr should fail)
+bin/check-concept-exercise [-j N] [--trials DIR] [<slug> ...]
 
 # Run an exercise's tests in the real test runner, on its example (practice) or exemplar (concept),
 # on another solution, or on the stub; works in a temporary directory
@@ -77,6 +84,7 @@ All of these were checked on Idris 0.8.0. They matter in docs, exemplars and tes
   A bare `0.1 + 0.2` at the REPL is an error, since the `+` settles on `Integer`: write `the Double (0.1 + 0.2)`.
 - `pow` works on `Double`; `power` is for `Nat`.
 - `[1, 2]` may be a `List`, a `Vect` or another type with `Nil` and `::`, so an expression is ambiguous if more than one of them is imported and nothing settles the type.
+- `total`, `partial`, `covering`, `prefix`, `failing` and `parameters` are among the keywords, so none of them can name a parameter; the error is only `Couldn't parse declaration.`
 - `area 3 -4` is a subtraction: write `area 3 (-4)`.
 - A lower-case name in a type signature that is not defined is an implicit argument, so a misspelled type such as `integer` gives a confusing error.
   A lower-case constant used in a type is taken as a new variable, too: start its name with a capital letter, or qualify it.

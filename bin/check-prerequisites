@@ -53,10 +53,18 @@ CONCEPT_LINK = re.compile(r"^\[(concept-[^\]]+)\]:\s*https://exercism\.org/track
 # Patterns that show an exemplar uses a concept's features.
 # They run on code with comments and string literals removed, one line at a time.
 # Docs-only concepts are left out: no exercise can have them as prerequisites.
-# Add a pattern when a concept's exercise is written; for example:
-#     "conditionals": r"\bif\b",
-#     "local-definitions": r"\b(?:let|where)\b",
+# Add a pattern when a concept's exercise is written, if one can be.
 FEATURES = {
+    "booleans": r"&&|\|\||\bnot\b",
+    "numbers": r"\bDouble\b|\bcast\b|\bdiv\b|\bmod\b|\b(?:floor|ceiling)\b",
+    "conditionals": r"\bif\b|==|/=|<=|>=",
+    "local-definitions": r"\b(?:let|where)\b",
+    "strings": r"\bString\b|\bData\.String\b",
+    "string-formatting": r"\bshow\b|\b(?:padLeft|padRight)\b",
+    "pattern-matching": r"\bcase\b",
+    "data-types": r"^\s*(?:public export\s+)?data\b",
+    "tuples": r"\b(?:fst|snd)\b|:.*\(\w+, \w+",
+    "maybe": r"\b(?:Maybe|Just|Nothing|fromMaybe)\b",
 }
 
 # (exercise, concept): why an exemplar may use a concept outside its chain.

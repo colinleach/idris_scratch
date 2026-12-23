@@ -1,0 +1,10 @@
+[custom.all.currency-exchange]
+type = "local"
+path = "."
+ipkg = "currency-exchange.ipkg"
+test = "test/test.ipkg"
+
+[custom.all.currency-exchange-test]
+type = "local"
+path = "test"
+ipkg = "test.ipkg"

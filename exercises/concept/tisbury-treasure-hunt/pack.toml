@@ -1,0 +1,10 @@
+[custom.all.tisbury-treasure-hunt]
+type = "local"
+path = "."
+ipkg = "tisbury-treasure-hunt.ipkg"
+test = "test/test.ipkg"
+
+[custom.all.tisbury-treasure-hunt-test]
+type = "local"
+path = "test"
+ipkg = "test.ipkg"

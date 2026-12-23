@@ -1,0 +1,6 @@
+package blackjack-test
+depends = blackjack
+  , tester
+main = Main
+executable = "blackjack-test"
+sourcedir = "src"

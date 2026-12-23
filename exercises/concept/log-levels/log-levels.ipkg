@@ -1,0 +1,4 @@
+package log-levels
+depends = contrib
+modules = LogLevels
+sourcedir = "src"

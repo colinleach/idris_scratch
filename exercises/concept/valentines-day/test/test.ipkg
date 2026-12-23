@@ -1,0 +1,6 @@
+package valentines-day-test
+depends = valentines-day
+  , tester
+main = Main
+executable = "valentines-day-test"
+sourcedir = "src"

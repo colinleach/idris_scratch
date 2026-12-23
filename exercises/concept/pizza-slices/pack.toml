@@ -1,0 +1,10 @@
+[custom.all.pizza-slices]
+type = "local"
+path = "."
+ipkg = "pizza-slices.ipkg"
+test = "test/test.ipkg"
+
+[custom.all.pizza-slices-test]
+type = "local"
+path = "test"
+ipkg = "test.ipkg"

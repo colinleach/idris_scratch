@@ -1,0 +1,6 @@
+package cars-assemble-test
+depends = cars-assemble
+  , tester
+main = Main
+executable = "cars-assemble-test"
+sourcedir = "src"

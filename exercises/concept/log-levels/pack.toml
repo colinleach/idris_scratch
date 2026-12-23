@@ -1,0 +1,10 @@
+[custom.all.log-levels]
+type = "local"
+path = "."
+ipkg = "log-levels.ipkg"
+test = "test/test.ipkg"
+
+[custom.all.log-levels-test]
+type = "local"
+path = "test"
+ipkg = "test.ipkg"

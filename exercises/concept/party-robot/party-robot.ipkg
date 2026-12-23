@@ -1,0 +1,4 @@
+package party-robot
+depends = contrib
+modules = PartyRobot
+sourcedir = "src"

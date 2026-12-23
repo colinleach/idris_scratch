@@ -1,0 +1,6 @@
+package party-robot-test
+depends = party-robot
+  , tester
+main = Main
+executable = "party-robot-test"
+sourcedir = "src"

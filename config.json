@@ -43,6 +43,127 @@
         ],
         "prerequisites": [],
         "status": "wip"
+      },
+      {
+        "slug": "annalyns-infiltration",
+        "name": "Annalyn's Infiltration",
+        "uuid": "5853fd03-8d68-4b1f-bb45-472eacf61311",
+        "concepts": [
+          "booleans"
+        ],
+        "prerequisites": [
+          "basics"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "currency-exchange",
+        "name": "Currency Exchange",
+        "uuid": "9b4aef6f-37d1-4492-b1aa-2b789bd4de4a",
+        "concepts": [
+          "numbers"
+        ],
+        "prerequisites": [
+          "booleans"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "cars-assemble",
+        "name": "Cars, Assemble!",
+        "uuid": "7933556c-5f1b-4180-bb55-adeb0d56c227",
+        "concepts": [
+          "conditionals"
+        ],
+        "prerequisites": [
+          "numbers"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "expedition-rations",
+        "name": "Expedition Rations",
+        "uuid": "fc733141-22c1-4aa1-8632-1f884aa6b333",
+        "concepts": [
+          "local-definitions"
+        ],
+        "prerequisites": [
+          "conditionals"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "log-levels",
+        "name": "Log Levels",
+        "uuid": "9f7bee31-3395-4d86-9dd5-c6acaa0fed18",
+        "concepts": [
+          "strings"
+        ],
+        "prerequisites": [
+          "conditionals"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "party-robot",
+        "name": "Party Robot",
+        "uuid": "f2cb8d98-d84b-42d7-a009-bcda348048a4",
+        "concepts": [
+          "string-formatting"
+        ],
+        "prerequisites": [
+          "strings"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "blackjack",
+        "name": "Blackjack",
+        "uuid": "8c20f0f1-71a9-4efe-8cf5-c05ac9164926",
+        "concepts": [
+          "pattern-matching"
+        ],
+        "prerequisites": [
+          "local-definitions",
+          "string-formatting"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "valentines-day",
+        "name": "Valentine's Day",
+        "uuid": "89b37969-714c-4502-964b-248bf747e8bb",
+        "concepts": [
+          "data-types"
+        ],
+        "prerequisites": [
+          "pattern-matching"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "tisbury-treasure-hunt",
+        "name": "Tisbury Treasure Hunt",
+        "uuid": "f5044634-a1d2-4413-aafd-44cee6489a70",
+        "concepts": [
+          "tuples"
+        ],
+        "prerequisites": [
+          "pattern-matching"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "pizza-slices",
+        "name": "Pizza Slices",
+        "uuid": "bdcefb7b-ec4e-418a-92da-f1628a92e69a",
+        "concepts": [
+          "maybe"
+        ],
+        "prerequisites": [
+          "data-types"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [

@@ -1,0 +1,6 @@
+package annalyns-infiltration-test
+depends = annalyns-infiltration
+  , tester
+main = Main
+executable = "annalyns-infiltration-test"
+sourcedir = "src"

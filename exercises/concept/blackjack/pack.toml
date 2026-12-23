@@ -1,0 +1,10 @@
+[custom.all.blackjack]
+type = "local"
+path = "."
+ipkg = "blackjack.ipkg"
+test = "test/test.ipkg"
+
+[custom.all.blackjack-test]
+type = "local"
+path = "test"
+ipkg = "test.ipkg"

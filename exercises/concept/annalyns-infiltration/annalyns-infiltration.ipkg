@@ -1,0 +1,4 @@
+package annalyns-infiltration
+depends = contrib
+modules = AnnalynsInfiltration
+sourcedir = "src"
