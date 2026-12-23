@@ -1,0 +1,7 @@
+{
+  "blurb": "Applying a function to several values that may be missing or wrong, with pure, <*> and traverse, and collecting every error.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

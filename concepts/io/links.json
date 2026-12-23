@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://github.com/idris-community/idris2-tutorial/blob/main/src/Tutorial/IO.md",
+    "description": "IO: Programming with Side Effects, in Functional Programming in Idris 2"
+  },
+  {
+    "url": "https://idris2.readthedocs.io/en/latest/tutorial/typesfuns.html#i-o",
+    "description": "I/O, in A Crash Course in Idris 2"
+  },
+  {
+    "url": "https://idris-lang.github.io/Idris2/prelude/docs/Prelude.IO.html",
+    "description": "Prelude.IO, which defines the basic actions"
+  }
+]

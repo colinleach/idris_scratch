@@ -1,0 +1,10 @@
+[
+  {
+    "url": "https://idris-lang.github.io/Idris2/base/docs/Control.Monad.State.html",
+    "description": "Control.Monad.State, the library module"
+  },
+  {
+    "url": "https://github.com/idris-community/idris2-tutorial/blob/main/src/Tutorial/Traverse.md",
+    "description": "Effectful Traversals, in Functional Programming in Idris 2"
+  }
+]

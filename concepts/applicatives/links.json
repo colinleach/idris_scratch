@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://github.com/idris-community/idris2-tutorial/blob/main/src/Tutorial/Functor.md",
+    "description": "Functor and Friends, in Functional Programming in Idris 2"
+  },
+  {
+    "url": "https://github.com/idris-community/idris2-tutorial/blob/main/src/Tutorial/Traverse.md",
+    "description": "Effectful Traversals, in Functional Programming in Idris 2"
+  },
+  {
+    "url": "https://idris2.readthedocs.io/en/latest/tutorial/interfaces.html#functors-and-applicatives",
+    "description": "Functors and Applicatives, in A Crash Course in Idris 2"
+  }
+]

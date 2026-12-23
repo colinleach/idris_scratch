@@ -1,0 +1,10 @@
+[
+  {
+    "url": "https://idris2.readthedocs.io/en/latest/tutorial/interfaces.html#monads-and-do-notation",
+    "description": "Monads and do-notation, in A Crash Course in Idris 2"
+  },
+  {
+    "url": "https://github.com/idris-community/idris2-tutorial/blob/main/src/Tutorial/Functor.md",
+    "description": "Functor and Friends, in Functional Programming in Idris 2"
+  }
+]

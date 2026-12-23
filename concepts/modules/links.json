@@ -1,0 +1,10 @@
+[
+  {
+    "url": "https://idris2.readthedocs.io/en/latest/tutorial/modules.html",
+    "description": "Modules and Namespaces, in A Crash Course in Idris 2"
+  },
+  {
+    "url": "https://idris2.readthedocs.io/en/latest/reference/packages.html",
+    "description": "Packages, in the Idris reference"
+  }
+]

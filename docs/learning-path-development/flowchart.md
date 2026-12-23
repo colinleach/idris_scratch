@@ -119,24 +119,33 @@ maps -->|sets| sets["gotta-snatch-em-all"]
 style sets fill:#cfc
 
 conditionals -->|bitwise-operations| bitwise-operations["secrets"]
+style bitwise-operations fill:#cfc
 
 generics -->|modules| modules["secure-treasure-chest"]
+style modules fill:#cfc
 
 interfaces -->|functors| functors["faded-inscriptions"]
 either -->|functors| functors["faded-inscriptions"]
+style functors fill:#cfc
 
 functors -->|applicatives| applicatives["hoist-manifest"]
 monoids -->|applicatives| applicatives["hoist-manifest"]
+style applicatives fill:#cfc
 
 applicatives -->|monads| monads["go"]
+style monads fill:#cfc
 
 monads -->|io| io["riddle-guardian"]
+style io fill:#cfc
 
 io -->|mutable-references| mutable-references["election-day"]
+style mutable-references fill:#cfc
 
 io -->|randomness| randomness["captains-log"]
+style randomness fill:#cfc
 
 monads -->|state| state["relic-tags"]
+style state fill:#cfc
 
 recursive-types -->|laziness| laziness["endless-scroll"]
 generics -->|laziness| laziness["endless-scroll"]

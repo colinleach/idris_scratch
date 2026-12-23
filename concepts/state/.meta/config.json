@@ -1,0 +1,7 @@
+{
+  "blurb": "Computations that pass a changing value from step to step without any mutation, with the State monad.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

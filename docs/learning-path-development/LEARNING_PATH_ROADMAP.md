@@ -266,14 +266,14 @@ Whether its exercise is written too is recorded in `config.json`, and shown in `
 - **Teaches**: `Data.SortedSet`, `empty`, `fromList`, `insert`, `delete`, `contains`, `union`, `intersection` and `difference`, and removing duplicates from a list.
 - **Concept Exercise**: *Gotta Snatch 'Em All* (`gotta-snatch-em-all`, existing story, from `gleam/gotta-snatch-em-all`): manage a collection of cards.
 
-### `bitwise-operations`
+### `bitwise-operations` ✅
 
 - **Prerequisites**: `conditionals`
 - **Teaches**: `Bits8` and the other fixed-width types, hexadecimal and binary literals, `.&.`, `.|.` and `xor`, `complement`, and `shiftL` and `shiftR`.
   `about.md` also covers `testBit`, `setBit` and `popCount`, the type of a shift, and wrapping around.
 - **Concept Exercise**: *Secrets* (`secrets`, existing story, from `julia/secrets`): shift, set, flip and clear bits.
 
-### `modules`
+### `modules` ✅
 
 - **Prerequisites**: `generics`, `maybe`
 - **Teaches**: Files and module names, `import`, `import ... as`, `private`, `export` and `public export` for functions and for types, abstract types, and `namespace`.
@@ -281,28 +281,28 @@ Whether its exercise is written too is recorded in `config.json`, and shown in `
 - **Concept Exercise**: *Secure Treasure Chest* (`secure-treasure-chest`, existing story, from `gleam/secure-treasure-chest`): hide how a chest is made, so that only the password opens it.
 - **Note**: The student chooses the export modifiers, so a wrong one must be seen by the tests: use a `failing` block in the test module.
 
-### `functors`
+### `functors` ✅
 
 - **Prerequisites**: `interfaces`, `either`
 - **Teaches**: `map` on `List`, `Maybe`, `Either` and pairs, `<$>`, the `Functor` interface, implementing it, and the laws.
   `about.md` also covers `<&>`, `$>`, `ignore`, functors inside functors, and `Bifunctor`.
 - **Concept Exercise**: *Faded Inscriptions* (`faded-inscriptions`, existing story, from `lean/faded-inscriptions`): transform readings without disturbing what surrounds them.
 
-### `applicatives`
+### `applicatives` ✅
 
 - **Prerequisites**: `functors`, `monoids`
 - **Teaches**: `pure` and `<*>`, applying a function to several `Maybe` or `Either` values, implementing `Applicative`, collecting every error, and `traverse`.
   `about.md` also covers idiom brackets, `<*` and `*>`, `sequence`, `Alternative`, and the laws.
 - **Concept Exercise**: *Hoist Manifest* (`hoist-manifest`, existing story, from `lean/hoist-manifest`): check a manifest, and report every fault at once.
 
-### `monads`
+### `monads` ✅
 
 - **Prerequisites**: `applicatives`
 - **Teaches**: `>>=`, steps that depend on earlier ones, `do` notation with `<-` and `let`, `Maybe` and `Either` as monads, `when`, and matching in a bind with `|`.
   `about.md` also covers implementing `Monad`, the list monad, `!`-notation, and the laws.
 - **Concept Exercise**: *Go* (`go`, existing story, from `gleam/go` and `elm/go`): apply the rules of the game of Go, and stop at the first broken one.
 
-### `io`
+### `io` ✅
 
 - **Prerequisites**: `monads`
 - **Teaches**: `IO` as a description of effects, `putStrLn`, `printLn` and `getLine`, `do` in `IO`, `pure`, `main`, `traverse_` and `for_`, and keeping pure code apart.
@@ -310,20 +310,20 @@ Whether its exercise is written too is recorded in `config.json`, and shown in `
 - **Concept Exercise**: *Riddle Guardian* (`riddle-guardian`, existing story, from `lean/riddle-guardian`): write a guardian that asks riddles and checks the answers.
 - **Note**: The tests cannot easily supply input or capture output, so most tasks should take the action to run as an argument.
 
-### `mutable-references`
+### `mutable-references` ✅
 
 - **Prerequisites**: `io`
 - **Teaches**: `Data.IORef`, `newIORef`, `readIORef`, `writeIORef` and `modifyIORef`, aliasing, and when mutation is worth it.
 - **Concept Exercise**: *Election Day* (`election-day`, existing story, from `go/election-day`): count votes and announce the result.
 
-### `randomness`
+### `randomness` ✅
 
 - **Prerequisites**: `io`
 - **Teaches**: `System.Random` from `contrib`, `randomRIO`, `rndSelect`, random numbers being effects, and testing random code.
   `about.md` also covers `randomIO`, and pure generators.
 - **Concept Exercise**: *Captain's Log* (`captains-log`, existing story, from `julia/captains-log`): generate random registry numbers and stardates.
 
-### `state`
+### `state` ✅
 
 - **Prerequisites**: `monads`
 - **Teaches**: `Control.Monad.State`, `State`, `get`, `put` and `modify`, `runState`, `evalState` and `execState`, and `traverse` with state.
