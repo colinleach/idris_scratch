@@ -1,0 +1,6 @@
+package bandwagoner-test
+depends = bandwagoner
+  , tester
+main = Main
+executable = "bandwagoner-test"
+sourcedir = "src"

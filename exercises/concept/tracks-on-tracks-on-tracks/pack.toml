@@ -1,0 +1,10 @@
+[custom.all.tracks-on-tracks-on-tracks]
+type = "local"
+path = "."
+ipkg = "tracks-on-tracks-on-tracks.ipkg"
+test = "test/test.ipkg"
+
+[custom.all.tracks-on-tracks-on-tracks-test]
+type = "local"
+path = "test"
+ipkg = "test.ipkg"

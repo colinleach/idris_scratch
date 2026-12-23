@@ -1,0 +1,10 @@
+[custom.all.pipers-pie]
+type = "local"
+path = "."
+ipkg = "pipers-pie.ipkg"
+test = "test/test.ipkg"
+
+[custom.all.pipers-pie-test]
+type = "local"
+path = "test"
+ipkg = "test.ipkg"

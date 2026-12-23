@@ -1,0 +1,6 @@
+package bird-count-test
+depends = bird-count
+  , tester
+main = Main
+executable = "bird-count-test"
+sourcedir = "src"

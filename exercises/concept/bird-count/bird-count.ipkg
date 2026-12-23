@@ -1,0 +1,4 @@
+package bird-count
+depends = contrib
+modules = BirdCount
+sourcedir = "src"

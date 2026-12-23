@@ -1,0 +1,10 @@
+[custom.all.bandwagoner]
+type = "local"
+path = "."
+ipkg = "bandwagoner.ipkg"
+test = "test/test.ipkg"
+
+[custom.all.bandwagoner-test]
+type = "local"
+path = "test"
+ipkg = "test.ipkg"

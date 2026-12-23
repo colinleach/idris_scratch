@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "src/TracksOnTracksOnTracks.idr"
+    ],
+    "test": [
+      "test/src/Main.idr"
+    ],
+    "exemplar": [
+      ".meta/Exemplar.idr"
+    ]
+  },
+  "forked_from": [
+    "fsharp/tracks-on-tracks-on-tracks"
+  ],
+  "blurb": "Learn about lists by keeping track of the programming languages you want to learn."
+}

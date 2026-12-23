@@ -1,0 +1,6 @@
+package bottomless-stair-test
+depends = bottomless-stair
+  , tester
+main = Main
+executable = "bottomless-stair-test"
+sourcedir = "src"

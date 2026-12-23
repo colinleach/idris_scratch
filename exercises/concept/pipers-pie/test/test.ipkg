@@ -1,0 +1,6 @@
+package pipers-pie-test
+depends = pipers-pie
+  , tester
+main = Main
+executable = "pipers-pie-test"
+sourcedir = "src"

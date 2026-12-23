@@ -1,0 +1,6 @@
+package tracks-on-tracks-on-tracks-test
+depends = tracks-on-tracks-on-tracks
+  , tester
+main = Main
+executable = "tracks-on-tracks-on-tracks-test"
+sourcedir = "src"

@@ -164,6 +164,67 @@
           "data-types"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "tracks-on-tracks-on-tracks",
+        "name": "Tracks on Tracks on Tracks",
+        "uuid": "10c28547-8491-41a0-80ff-6a046c523195",
+        "concepts": [
+          "lists"
+        ],
+        "prerequisites": [
+          "maybe"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "bird-count",
+        "name": "Bird Count",
+        "uuid": "fa9c8dd7-2baa-4b28-ac37-dff69042948f",
+        "concepts": [
+          "recursion"
+        ],
+        "prerequisites": [
+          "lists"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "pipers-pie",
+        "name": "Piper's Pie",
+        "uuid": "78f8e297-c714-450d-8e5a-95467f8ab100",
+        "concepts": [
+          "natural-numbers"
+        ],
+        "prerequisites": [
+          "recursion"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "bottomless-stair",
+        "name": "Bottomless Stair",
+        "uuid": "1662a2d3-1d2c-4378-8ce7-4a37bc09690b",
+        "concepts": [
+          "totality"
+        ],
+        "prerequisites": [
+          "natural-numbers"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "bandwagoner",
+        "name": "Bandwagoner",
+        "uuid": "637bc113-ef35-4564-8314-7243f3680c0c",
+        "concepts": [
+          "records"
+        ],
+        "prerequisites": [
+          "lists",
+          "tuples"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [

@@ -64,6 +64,14 @@ FEATURES = {
     "pattern-matching": r"\bcase\b",
     "data-types": r"^\s*(?:public export\s+)?data\b",
     "tuples": r"\b(?:fst|snd)\b|:.*\(\w+, \w+",
+    "lists": r"::|\[\]|\bList\b",
+    "natural-numbers": r"\(S \w|\bZ\b",
+    "totality": r"^(?:total|partial|covering)\b",
+    "records": r"^record\b|:=",
+    "higher-order-functions": r"\\\w+ *=>|\b(?:map|filter|mapMaybe|find|any|all)\b",
+    "chars": r"\b(?:unpack|pack|ord|chr|isAlpha|isDigit|isSpace|isUpper|isLower)\b",
+    "list-comprehensions": r"\|.*<-|\[[^\]]*\.\.",
+    "function-composition": r"\|>|\s\.\s|\s\$\s",
     "maybe": r"\b(?:Maybe|Just|Nothing|fromMaybe)\b",
 }
 

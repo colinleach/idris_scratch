@@ -1,0 +1,4 @@
+package tracks-on-tracks-on-tracks
+depends = contrib
+modules = TracksOnTracksOnTracks
+sourcedir = "src"

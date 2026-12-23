@@ -1,0 +1,4 @@
+package bottomless-stair
+depends = contrib
+modules = BottomlessStair
+sourcedir = "src"

@@ -1,0 +1,10 @@
+[custom.all.bird-count]
+type = "local"
+path = "."
+ipkg = "bird-count.ipkg"
+test = "test/test.ipkg"
+
+[custom.all.bird-count-test]
+type = "local"
+path = "test"
+ipkg = "test.ipkg"

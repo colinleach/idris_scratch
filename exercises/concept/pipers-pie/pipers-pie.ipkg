@@ -1,0 +1,4 @@
+package pipers-pie
+depends = contrib
+modules = PipersPie
+sourcedir = "src"

@@ -1,0 +1,4 @@
+package bandwagoner
+depends = contrib
+modules = Bandwagoner
+sourcedir = "src"

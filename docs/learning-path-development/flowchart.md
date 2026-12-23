@@ -49,20 +49,20 @@ data-types -->|maybe| maybe["pizza-slices"]
 style maybe fill:#0f0
 
 maybe -->|lists| lists["tracks-on-tracks-on-tracks"]
-style lists fill:#cfc
+style lists fill:#0f0
 
 lists -->|recursion| recursion["bird-count"]
-style recursion fill:#cfc
+style recursion fill:#0f0
 
 recursion -->|natural-numbers| natural-numbers["pipers-pie"]
-style natural-numbers fill:#cfc
+style natural-numbers fill:#0f0
 
 natural-numbers -->|totality| totality["bottomless-stair"]
-style totality fill:#cfc
+style totality fill:#0f0
 
 lists -->|records| records["bandwagoner"]
 tuples -->|records| records["bandwagoner"]
-style records fill:#cfc
+style records fill:#0f0
 
 recursion -->|higher-order-functions| higher-order-functions["cheese-club"]
 style higher-order-functions fill:#cfc
