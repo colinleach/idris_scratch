@@ -1,7 +1,8 @@
 # About
 
 A [data type][concept-data-types] can refer to itself.
-You know two types like this already: a `Nat` is `Z`, or `S` of another `Nat`, and a list is `[]`, or an element in front of another list.
+You know one type like this already: a list is `[]`, or an element in front of another list.
+`Nat` is defined in this way too, as the [Natural Numbers concept][concept-natural-numbers] shows.
 
 ## A type of your own
 
@@ -157,6 +158,7 @@ Under `%default total`, a constructor cannot contain a *function* that takes the
 Idris reports that the type is `not strictly positive`, because such a type could be used to write a function that never finishes.
 
 [concept-data-types]: https://exercism.org/tracks/idris/concepts/data-types
+[concept-natural-numbers]: https://exercism.org/tracks/idris/concepts/natural-numbers
 [concept-recursion]: https://exercism.org/tracks/idris/concepts/recursion
 [concept-totality]: https://exercism.org/tracks/idris/concepts/totality
 [ref-docs-mutual]: https://idris2.readthedocs.io/en/latest/tutorial/typesfuns.html#note-declaration-order-and-mutual-blocks

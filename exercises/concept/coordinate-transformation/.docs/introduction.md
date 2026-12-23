@@ -42,18 +42,19 @@ scaleBy 2 1.5 -- => 3.0
 
 `scaleBy factor x = factor * x` would mean the same.
 
-A function on points can be made in this way too, then stored, passed on and combined with others:
+A function on tuples can be made in this way too, then stored or passed on:
 
 ```idris
-stretch : Integer -> (Integer, Integer) -> (Integer, Integer)
-stretch factor (x, y) = (x * factor, y)
+discount : Integer -> (String, Integer) -> (String, Integer)
+discount amount (name, price) = (name, price - amount)
 
-twice : ((Integer, Integer) -> (Integer, Integer)) -> (Integer, Integer) -> (Integer, Integer)
-twice move point = move (move point)
+sale : (String, Integer) -> (String, Integer)
+sale = discount 2
 ```
 
 ```idris
-twice (stretch 3) (2, 5) -- => (18, 5)
+sale ("tea", 5) -- => ("tea", 3)
+map sale [("tea", 5), ("cake", 7)] -- => [("tea", 3), ("cake", 5)]
 ```
 
 ### When an argument is missing

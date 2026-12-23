@@ -172,6 +172,8 @@ repeat' (S k) action = do
 -- => Hip hip hooray!
 ```
 
+`Z` is zero, and `S k` is the number after `k`, as in the [Natural Numbers concept][concept-natural-numbers].
+
 Idris has no special syntax for this function, because it needs none.
 
 ## Files
@@ -210,8 +212,12 @@ save text = do
 
 [`System`][ref-api-system] has actions for the program's arguments, for waiting, and for ending the program.
 
+To combine `IO` with another ability, such as state, see the [Monad Transformers concept][concept-monad-transformers].
+
 [concept-either]: https://exercism.org/tracks/idris/concepts/either
+[concept-monad-transformers]: https://exercism.org/tracks/idris/concepts/monad-transformers
 [concept-monads]: https://exercism.org/tracks/idris/concepts/monads
+[concept-natural-numbers]: https://exercism.org/tracks/idris/concepts/natural-numbers
 [concept-totality]: https://exercism.org/tracks/idris/concepts/totality
 [ref-api-file]: https://idris-lang.github.io/Idris2/base/docs/System.File.ReadWrite.html
 [ref-api-system]: https://idris-lang.github.io/Idris2/base/docs/System.html

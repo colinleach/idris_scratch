@@ -78,4 +78,9 @@ fizzBuzz n =
 fizzBuzz 10 -- => "Buzz"
 ```
 
-`==` compares two tuples part by part.
+`==` compares two tuples part by part:
+
+```idris
+player == ("Ada", 42) -- => True
+player == ("Ada", 41) -- => False
+```

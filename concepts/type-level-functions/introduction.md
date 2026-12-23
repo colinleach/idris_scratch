@@ -23,49 +23,57 @@ In a type, a lower-case name is taken for a new type variable.
 A function can choose a type by looking at its argument:
 
 ```idris
-data Sensor = Thermometer | Lamp | Label
+public export
+data Question = Name | Age | Newsletter
 
 public export
-Reading : Sensor -> Type
-Reading Thermometer = Double
-Reading Lamp = Bool
-Reading Label = String
+Answer : Question -> Type
+Answer Name = String
+Answer Age = Nat
+Answer Newsletter = Bool
 ```
 
 This makes it possible to write a function whose *result type* depends on the *value* of its argument:
 
 ```idris
-measure : (sensor : Sensor) -> Reading sensor
-measure Thermometer = 20.5
-measure Lamp = True
-measure Label = "kitchen"
+export
+example : (question : Question) -> Answer question
+example Name = "Ada"
+example Age = 36
+example Newsletter = False
 ```
 
 ```idris
-measure Thermometer -- => 20.5
-measure Label -- => "kitchen"
+example Name -- => "Ada"
+example Age -- => 36
 ```
 
-The argument needs a name, `sensor`, so that the rest of the type can mention it.
+The argument needs a name, `question`, so that the rest of the type can mention it.
 In each clause, Idris works out which type is expected.
 
 The type of a later argument can depend on an earlier one in the same way:
 
 ```idris
-display : (sensor : Sensor) -> Reading sensor -> String
-display Thermometer degrees = "\{show degrees} degrees"
-display Lamp isOn = if isOn then "on" else "off"
-display Label text = text
+isComplete : (question : Question) -> Answer question -> Bool
+isComplete Name name = name /= ""
+isComplete Age years = years > 0
+isComplete Newsletter _ = True
 ```
 
 ```idris
-display Lamp False -- => "off"
+isComplete Age 0 -- => False
 ```
 
-Matching on the sensor tells Idris the type of the second argument.
-Before that, nothing can be done with it.
+Matching on the question tells Idris the type of the second argument.
+Before that, nothing can be done with it:
+
+```idris
+printed : (question : Question) -> Answer question -> String
+printed question answer = show answer -- Error: Can't find an implementation for Show (Answer question).
+```
 
 ## `public export`
 
-Another module that uses `measure` has to work out `Reading Lamp`, so it must see the definition of `Reading`.
-Functions that return types therefore need `public export`, and `export` is not enough.
+Another module that uses `example` has to work out `Answer Age`, so it must see the definition of `Answer`, and the constructor `Age`.
+Functions that return types, and the types that they match on, therefore need `public export`.
+For `example` itself, `export` is enough.

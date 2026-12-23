@@ -12,7 +12,7 @@
   "version": 3,
   "online_editor": {
     "indent_style": "space",
-    "indent_size": 4,
+    "indent_size": 2,
     "highlightjs_language": "idris"
   },
   "test_runner": {
@@ -1461,14 +1461,14 @@
       "icon": "functional"
     },
     {
-      "title": "Type classes",
-      "content": "Categorising types into classes provides type-safe overloading.",
+      "title": "Interfaces",
+      "content": "Interfaces let one function work safely on many types.",
       "icon": "extensible"
     },
     {
-      "title": "Multithreaded",
-      "content": "Data being immutable allows for safer and easier-to-reason-about concurrency.",
-      "icon": "concurrency"
+      "title": "Total functions",
+      "content": "The compiler can check that a function covers every case and always finishes.",
+      "icon": "safe"
     },
     {
       "title": "Compact",

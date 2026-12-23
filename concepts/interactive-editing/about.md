@@ -77,7 +77,7 @@ Idris can even fill some holes by itself, with a *proof search*, which looks for
 ## Generating a definition
 
 When the type leaves little choice, Idris can write the whole function.
-From this type alone:
+From this type alone, for two [vectors][concept-vectors], which are lists with their length in the type:
 
 ```text
 append : Vect n a -> Vect m a -> Vect (n + m) a
@@ -93,6 +93,7 @@ append (x :: xs) ys = x :: append xs ys
 Always read the result.
 Idris only looks for something with the right type.
 For `first` it could just as well choose `Nothing` in both clauses.
+It may even write a function that calls itself with a longer list each time, and never finishes.
 The more a type says, the better the result: with the lengths in the type, no element can get lost.
 
 ## In an editor
@@ -114,7 +115,15 @@ Each has its own keys for these actions:
 ## At the REPL
 
 The plugins use commands that you can also type yourself.
-They print their result, and leave your file as it is:
+They print their result, and leave your file as it is.
+The numbers in this table are for a file with these lines:
+
+```text
+1 | module First
+2 |
+3 | first : List a -> Maybe a
+4 | first xs = ?first_rhs
+```
 
 | Command | Action |
 | ------- | ------ |
@@ -125,11 +134,13 @@ They print their result, and leave your file as it is:
 | `:gd 3 first` | generate a definition for `first` |
 | `:ml 4 first_rhs` | make a lemma |
 
+`:ac` and `:gd` need a type that has no definition yet, so try them without line 4.
 After a search, `:psnext` and `:gdnext` show other solutions.
 
 Other useful commands are `:r`, which loads the file again after you have changed it, `:doc name` for the documentation of a name, and `:total name`, from the [Totality concept][concept-totality].
 
 [concept-totality]: https://exercism.org/tracks/idris/concepts/totality
+[concept-vectors]: https://exercism.org/tracks/idris/concepts/vectors
 [concept-views]: https://exercism.org/tracks/idris/concepts/views
 [ref-docs-editing]: https://idris2.readthedocs.io/en/latest/tutorial/interactive.html
 [ref-docs-holes]: https://idris2.readthedocs.io/en/latest/tutorial/typesfuns.html#holes

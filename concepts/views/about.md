@@ -12,15 +12,14 @@ To use one, you need the *with rule*.
 `with` adds the result of an expression to the arguments of a function, so that it can be matched too:
 
 ```idris
-grade : Integer -> String
-grade points with (compare points 50)
-  grade points | LT = "failed"
-  grade points | EQ = "just passed"
-  grade points | GT = "passed"
+fizz : Integer -> String
+fizz n with (mod n 3)
+  fizz n | 0 = "fizz"
+  fizz n | _ = show n
 ```
 
 ```idris
-grade 50 -- => "just passed"
+fizz 9 -- => "fizz"
 ```
 
 The clauses below are indented.
@@ -128,10 +127,8 @@ mergeSort list with (splitRec list)
 ```
 
 ```idris
-:exec printLn (mergeSort [3, 1, 2]) -- => [1, 2, 3]
+mergeSort [3, 1, 2] -- => [1, 2, 3]
 ```
-
-This needs `:exec`, since the REPL does not work out `splitRec` completely by itself.
 
 ## Writing a view
 

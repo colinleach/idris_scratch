@@ -21,6 +21,8 @@ You will write functions that make a heart with their initials:
 ```
 
 Try to write each function as a chain of smaller ones, with `|>`, `.` or `$`.
+The stub names a parameter for every function.
+If you join functions with `.`, remove the parameter from the left of the `=`, as in the introduction.
 
 ## 1. Get the first letter of a name
 

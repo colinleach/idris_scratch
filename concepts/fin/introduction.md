@@ -41,6 +41,14 @@ the (Fin 4) 2 -- => FS (FS FZ)
 ```
 
 In your code, you can write literals, also in patterns.
+No `_` is needed at the end, since there are only three values here:
+
+```idris
+rowName : Fin 3 -> String
+rowName 0 = "front"
+rowName 1 = "middle"
+rowName 2 = "back"
+```
 
 ## From other numbers
 
@@ -62,3 +70,6 @@ finToNat (the (Fin 4) 3) -- => 3
 finS (the (Fin 4) 1) -- => FS (FS FZ)
 finS (the (Fin 4) 3) -- => FZ
 ```
+
+The result of `finS` has the same type as its argument.
+`FS` is different: from a `Fin 4`, it makes a `Fin 5`.

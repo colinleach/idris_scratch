@@ -103,12 +103,12 @@ Idris sees that this cannot be, and does not ask for a clause.
 In the same way, `Vect (S n) a` needs only the clause for `::`:
 
 ```idris
-swapEnds : Vect (S (S n)) a -> Vect (S (S n)) a
-swapEnds (x :: y :: rest) = y :: x :: rest
+swapFirstTwo : Vect (S (S n)) a -> Vect (S (S n)) a
+swapFirstTwo (x :: y :: rest) = y :: x :: rest
 ```
 
 ```idris
-swapEnds rgb -- => [128, 255, 0]
+swapFirstTwo rgb -- => [128, 255, 0]
 ```
 
 ## Using the length

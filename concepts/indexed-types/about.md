@@ -70,7 +70,7 @@ describe (MkClosed knocks) = "closed, \{show knocks} knocks"
 
 ## You know this already
 
-[Vectors][concept-vectors] and [`Fin`][concept-fin] are defined like this:
+[Vectors][concept-vectors] are defined like this, and so is `Fin`, from the [Fin concept][concept-fin]:
 
 ```text
 data Vect : Nat -> Type -> Type where

@@ -40,13 +40,13 @@ There is also no need to think about negative numbers, because there are none.
 If you need the number itself, write `S k` again, or give the whole pattern a name with `@`:
 
 ```idris
-factorial : Nat -> Nat
-factorial Z = 1
-factorial n@(S k) = n * factorial k
+sumTo : Nat -> Nat
+sumTo Z = 0
+sumTo n@(S k) = n + sumTo k
 ```
 
 ```idris
-factorial 5 -- => 120
+sumTo 5 -- => 15
 ```
 
 Literals work as patterns too, and `S` can be nested.

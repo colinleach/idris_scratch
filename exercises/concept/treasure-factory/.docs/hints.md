@@ -5,6 +5,8 @@
 - The Idris documentation has a section about [dependent data types][ref-docs-dependent].
 - The [Indexed Types concept][concept-indexed-types] shows functions that accept only one state of a door.
 - The type of the argument says which constructor it must have, so one equation is often enough.
+- `open` is a keyword of Idris, so it cannot be the name of a parameter.
+  The message is only `Couldn't parse declaration.`
 
 ## 1. Lock a chest
 

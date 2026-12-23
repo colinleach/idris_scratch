@@ -1,5 +1,6 @@
 module Main
 
+import Data.String
 import System
 import Tester
 import Tester.Runner
@@ -57,6 +58,7 @@ tests =
   , testEq "2. initial of a name with spaces around it"     (initial " mary  ") "M."
   , testEq "3. initials of a full name"                     (initials "Lance Green") "L. G."
   , testEq "3. initials of a full name in small letters"    (initials "ada brown") "A. B."
+  , testEq "4. the line with the initials"                  (filter (isInfixOf "+") (lines (pair "Blake Miller" "Riley Lewis"))) ["**     B. M.  +  R. L.     **"]
   , testEq "4. one heart"                                   (pair "Blake Miller" "Riley Lewis") heart1
   , testEq "4. another heart"                               (pair "avery bryant" "charlie dixon") heart2
   ]

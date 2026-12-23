@@ -34,6 +34,7 @@ rollTwo = do
 ```
 
 Where nothing says which type of number is wanted, write it, as in `randomRIO (the Int32 1000, 9999)`.
+Otherwise, the message is `Can't find an implementation for Random Integer.`
 
 ### Choosing from a list
 

@@ -12,7 +12,10 @@ isSpace ' ' -- => True
 isUpper 'x' -- => False
 isLower 'x' -- => True
 toUpper 'x' -- => 'X'
+toLower 'X' -- => 'x'
 ```
+
+For strings, `toUpper` and `toLower` need `import Data.String`, but for characters they do not.
 
 These functions know only the ASCII characters, so `isAlpha 'é'` is `False`.
 

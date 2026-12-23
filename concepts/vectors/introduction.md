@@ -40,6 +40,8 @@ addInFront x xs = x :: xs
 doubleAll rgb -- => [510, 256, 0]
 ```
 
+`n` is a variable, like `a`, but it stands for a number and not for a type: these functions work for any length.
+
 If you forget an element, or add one too many, the compiler reports it.
 
 `Vect (S n) a` is a vector with at least one element.
@@ -64,5 +66,6 @@ rgb ++ [9, 9] -- => [255, 128, 0, 9, 9]
 
 - `head` and `tail` accept only a vector that is not empty.
 - `map` keeps the length.
-- `zipWith` needs two vectors of the same length.
+- `zipWith` combines two vectors of the same length, element by element, with a function.
+  Here, the function is the operator `+`, in parentheses.
 - `++` adds the lengths.

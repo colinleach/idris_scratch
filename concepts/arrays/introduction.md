@@ -28,6 +28,8 @@ inIO = do
 
 ## Linear arrays
 
+Positions have the type `Int` here, a whole number of 64 bits.
+
 A pure function can change an array in place too, if every version of it is used *exactly once*.
 Then nobody can notice the change.
 The quantity `1` makes this promise:
@@ -51,6 +53,7 @@ scores = newArray 3 (\arr => toIArray (set 1 "seven" (set 0 "ten" arr)) id)
 - `newArray` passes a new array to a function, and returns the result of that function.
 - `write` uses up `arr`, and gives back a `Bool` and the array, joined by `#`.
   From then on, the array has the new name `arr'`.
-- `toIArray` ends the changes, and makes an array that can only be read, but as often as you like.
+- `toIArray` ends the changes, and makes an array of type `IArray`, which can only be read, but as often as you like.
+  It passes this array to a function, and `id` just returns it unchanged.
 
 Use `:exec` to look at the results, since the REPL alone does not carry out the operations.

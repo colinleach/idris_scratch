@@ -49,6 +49,22 @@ The implementation is for `Tree`, and not for `Tree a`.
 
 An implementation should change nothing but the values inside.
 
+### Functions for any functor
+
+A function can work for every functor, with `Functor f =>` in its type:
+
+```idris
+lengths : Functor f => f String -> f Nat
+lengths texts = map length texts
+```
+
+```idris
+lengths ["tea", "milk"] -- => [3, 4]
+lengths (Just "cocoa") -- => Just 5
+```
+
+It knows nothing about `f` but that it has `map`.
+
 ### Functors inside functors
 
 One `map` reaches one level deep.

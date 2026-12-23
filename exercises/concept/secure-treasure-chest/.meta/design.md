@@ -29,5 +29,6 @@ Teach the `modules` concept: deciding what other modules can see, and hiding the
 - The modifiers are the point of the exercise, so the stub has wrong ones, and the tests do not compile before task 1 is solved.
   This is the only exercise whose stub gives the status `error`.
 - The tests use `failing` blocks to check what is hidden, and `Refl` to check that the definition of `minimumLength` can be seen.
+  They check that the definition of `createChest` is hidden, but not those of the other three functions, as the instructions say.
 - Tasks 4 and 5 are not in `gleam/secure-treasure-chest`, and follow the OCaml track's version.
 - The original returns messages; here, the results are `Maybe` values, since `either` is not a prerequisite.

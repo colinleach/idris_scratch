@@ -128,6 +128,8 @@ There is a warning for the opposite mistake too, a clause that can never be reac
 Warning: Unreachable clause: medal 4
 ```
 
+Idris can also split a parameter into all its cases for you, as the [Interactive Editing concept][concept-interactive-editing] shows.
+
 ## Conditions
 
 A pattern describes the form of a value, and not a condition such as "less than 10".
@@ -157,6 +159,7 @@ Matching works in a `let` as well, for patterns that always fit, as the [Tuples 
 
 [concept-conditionals]: https://exercism.org/tracks/idris/concepts/conditionals
 [concept-data-types]: https://exercism.org/tracks/idris/concepts/data-types
+[concept-interactive-editing]: https://exercism.org/tracks/idris/concepts/interactive-editing
 [concept-totality]: https://exercism.org/tracks/idris/concepts/totality
 [concept-tuples]: https://exercism.org/tracks/idris/concepts/tuples
 [ref-docs-case]: https://idris2.readthedocs.io/en/latest/tutorial/typesfuns.html#case-expressions

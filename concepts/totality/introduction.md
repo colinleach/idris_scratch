@@ -67,4 +67,4 @@ If the fuel may run out, return a `Maybe`, with `Nothing` for that case.
 ## `partial`
 
 `partial` before a signature tells Idris not to check a function at all.
-A total function cannot call a partial one.
+A total function cannot call one that misses a case, or that may not finish.

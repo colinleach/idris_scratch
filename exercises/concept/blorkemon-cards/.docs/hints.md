@@ -9,6 +9,7 @@
 
 - There are nine pairs of conditions, but you do not need nine equations.
 - A function that gives each condition a number makes the comparison easy.
+  Define it above the implementation that uses it.
 
 ## 2. Compare the power of two cards
 

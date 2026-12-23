@@ -74,7 +74,9 @@ Write idiomatic Idris: 2-space indentation, `camelCase` for functions, `PascalCa
 
 All of these were checked on Idris 0.8.0. They matter in docs, exemplars and tests alike.
 
-- Every top-level function needs a type signature, and must be defined above its first use, or in a `mutual` block.
+- Always write a type signature. Idris infers the types of some simple definitions, but not after `export`, nor for a function that matches on patterns.
+- Every top-level definition must come above its first use, or be in a `mutual` block.
+- `open` and `proof` are keywords too, so do not use them as names in docs, not even in backticks.
 - A function that does not cover every case is an **error**, not a warning, unless it is marked `partial`.
   One that may not terminate is accepted, unless it is marked `total`.
 - `-` needs the interface `Neg`, which `Nat` does not have: use `minus`, which stops at `0`.

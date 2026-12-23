@@ -110,8 +110,9 @@ halvings n = halvingsWith n n
 
 A function with none of these words is treated as `covering`.
 
-[`partial`][ref-docs-covering] is a warning to other programmers, and Idris takes it seriously too: a function that calls a partial function has to be `partial` itself.
-A `total` function can call only total functions.
+[`partial`][ref-docs-covering] is a warning to other programmers, but Idris looks at what a function does, and not at the keyword.
+A function that calls one with missing cases has to be `partial` itself.
+A `total` function can call only functions that cover every case and always finish.
 
 At the REPL, `:total` tells what Idris thinks of a function:
 
@@ -149,7 +150,9 @@ For a total function, the promise is complete.
 
 For Idris there is a second reason.
 Types can contain function calls, and [proofs][concept-equality-proofs] are functions.
-A proof that never finishes proves nothing, so Idris runs a function inside a type only if it is total.
+A proof that never finishes proves nothing, but Idris accepts one unless you ask for more: `bad : 1 = 2` can be defined as `bad = bad`.
+So mark every proof `total`.
+A function inside a type should be total as well, since one that never finishes can make the compiler run forever.
 
 Some useful programs are meant to run forever, such as a server.
 The [Streams concept][concept-streams] shows how these can be total as well, because they keep producing something.

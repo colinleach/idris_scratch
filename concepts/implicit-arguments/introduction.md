@@ -52,6 +52,20 @@ greet {greeting = "Welcome"} "Ada" -- => "Welcome, Ada!"
 
 Inside the function, `greeting` can be used like any other argument, even though it does not appear on the left of the `=`.
 
+When it calls another function with a default argument, its own value is not passed on by itself.
+The other function uses its default, unless you write the argument:
+
+```idris
+greetBoth : {default "Hello" greeting : String} -> String -> String -> String
+greetBoth a b = greet {greeting = greeting} a ++ " " ++ greet {greeting = greeting} b
+```
+
+```idris
+greetBoth {greeting = "Welcome"} "Ada" "Bo" -- => "Welcome, Ada! Welcome, Bo!"
+```
+
+In `{greeting = greeting}`, the first name is the argument of `greet`, and the second is the value in `greetBoth`.
+
 There can be several default arguments:
 
 ```idris

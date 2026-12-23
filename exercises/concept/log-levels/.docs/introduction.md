@@ -63,3 +63,4 @@ substr 3 100 "Hello" -- => "lo"
 ```
 
 If there are not enough characters, the result is shorter, and it is never an error.
+The position and the length are both of type `Nat`, like the result of `length`.

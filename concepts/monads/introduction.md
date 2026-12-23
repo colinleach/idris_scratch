@@ -54,6 +54,8 @@ sumOfHalves 200 8 -- => Left "too large"
 - `x <- step` runs the step, and names the value in its `Right`.
 - `let` names an ordinary value, without an `in`.
 - A step without `<-` is there only because it may fail.
+  Its result must be `()`, the value that says nothing, so give every other result a name.
+  If you forget, the message is like `Mismatch between: Integer and ().`
   `when` runs such a step only if its condition is `True`.
 - The last line is the result, which has to be an `Either` too.
   `pure` makes one from an ordinary value.

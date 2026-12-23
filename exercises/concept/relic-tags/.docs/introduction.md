@@ -38,6 +38,12 @@ execState 5 countdown -- => 4
 - `evalState` returns only the result.
 - `execState` returns only the last state.
 
+`modify` and `put` change the state, and their result is `()`:
+
+```idris
+runState 5 (modify (* 2)) -- => (10, ())
+```
+
 ### Combining computations
 
 The state is passed from one step to the next:

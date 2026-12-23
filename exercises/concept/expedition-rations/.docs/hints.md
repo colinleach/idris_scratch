@@ -21,7 +21,7 @@
 
 - The number of crates is needed twice: to choose the price of a crate, and to work out the total.
   Give it a name, so that you write the call only once.
-- The price of a crate can be a definition in a `where`, which needs a type signature.
+- The price of a crate can be a definition in a `where`, with a type signature of its own.
 
 ## 4. Share the cost
 

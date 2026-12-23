@@ -46,6 +46,8 @@ tests =
   , testEq "2. every symbol on the list"            (map (\symbol => accepted (checkPassword "Abcdefghij5\{symbol}")) ["!", "@", "#", "$", "%", "^", "&", "*"]) [True, True, True, True, True, True, True, True]
   , testRule "2. a symbol that is not on the list"  (checkPassword "Abcdefghij5?") (Left NoSymbol)
   , testRule "2. several broken rules"              (checkPassword "abcdefghijkl") (Left NoUppercaseLetter)
+  , testRule "2. no lowercase letter, digit or symbol" (checkPassword "ABCDEFGHIJKL") (Left NoLowercaseLetter)
+  , testRule "2. no digit or symbol"                (checkPassword "Abcdefghijkl") (Left NoDigit)
   , testRule "2. every rule broken"                 (checkPassword "") (Left TooShort)
   , testRule "3. hide a password"                   (hidePassword (Right "Secret")) (Right "******")
   , testRule "3. nothing to hide"                   (hidePassword (Left NoDigit)) (Left NoDigit)

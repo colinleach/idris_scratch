@@ -64,7 +64,8 @@ describe ["Ada"] -- => "only Ada"
 describe ["Ada", "Bob", "Cy"] -- => "Ada and 2 more"
 ```
 
-`name` stands for the first element, and `rest` for the list of all the others.
+`[name]` matches a list of exactly one element, and `[a, b]` would match one of exactly two.
+In the last equation, `name` stands for the first element, and `rest` for the list of all the others.
 A pattern with `::` needs parentheses.
 
 Patterns can look further into the list: `(x :: y :: rest)` matches a list of at least two elements.

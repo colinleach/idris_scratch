@@ -57,7 +57,8 @@ parkingFee 4 -- => 14
 parkingFee 12 -- => 25
 ```
 
-Definitions in a `where` look like those at the top level of a file, and each needs its type signature.
+Definitions in a `where` look like those at the top level of a file.
+Give each one a type signature, as you do there: Idris can work out only some of the types by itself.
 Only the function above the `where` can use them.
 
 They can be functions too, and can use the parameters of the outer function:

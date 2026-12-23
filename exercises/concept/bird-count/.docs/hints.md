@@ -3,7 +3,7 @@
 ## General
 
 - The [Recursion concept][concept-recursion] shows the form of a function that goes through a list.
-- If the tests take too long, or run out of memory, look for a recursive call on something that is not smaller.
+- If the tests take too long, or the only message is `Killed`, look for a recursive call on something that is not smaller.
 - `total` is a word with a meaning of its own in Idris, so it cannot be the name of a function or a parameter.
   The message is only `Couldn't parse declaration.`
 

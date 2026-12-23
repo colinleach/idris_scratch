@@ -101,7 +101,7 @@ zipWith (+) [1, 2, 3] [10, 20, 30] -- => [11, 22, 33]
 ```
 
 - `find` returns the first element that fits, in a `Maybe`.
-- `partition` returns two lists, the elements that fit and the others.
+- `partition` returns two lists in a [tuple][concept-tuples], the elements that fit and the others.
 - `zipWith` combines two lists, element by element, and stops at the end of the shorter one.
   `(+)`, in parentheses, is the operator as an ordinary function.
 
@@ -147,6 +147,7 @@ To combine all the elements into one value, see the [Folds concept][concept-fold
 [concept-folds]: https://exercism.org/tracks/idris/concepts/folds
 [concept-functors]: https://exercism.org/tracks/idris/concepts/functors
 [concept-recursion]: https://exercism.org/tracks/idris/concepts/recursion
+[concept-tuples]: https://exercism.org/tracks/idris/concepts/tuples
 [ref-api-data-list]: https://idris-lang.github.io/Idris2/base/docs/Data.List.html
 [ref-docs-lambda]: https://idris2.readthedocs.io/en/latest/tutorial/typesfuns.html#aside-anonymous-functions-and-operator-sections
 [wiki-closure]: https://en.wikipedia.org/wiki/Closure_(computer_programming)

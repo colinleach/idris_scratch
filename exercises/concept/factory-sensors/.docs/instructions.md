@@ -27,6 +27,7 @@ Leave these definitions as they are.
 - The temperature sensor gives degrees Celsius, or `Nothing` if it is broken.
 - The humidity sensor gives a percentage.
 - The door sensor gives `True` if the door of the machine is open.
+  `open` is a keyword of Idris, so a parameter for this reading needs another name, such as `isOpen`.
 - A `Machine` is a tuple with a reading from each sensor.
 
 ## 1. Know the ideal

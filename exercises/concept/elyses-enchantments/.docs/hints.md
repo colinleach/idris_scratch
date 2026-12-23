@@ -4,7 +4,8 @@
 
 - The library documentation describes the functions in [`Data.Vect`][ref-api-vect].
 - The [Vectors concept][concept-vectors] shows how the length of a vector changes in a type.
-- If the compiler reports a mismatch between two lengths, a card has been lost, or added by mistake.
+- If the compiler reports a mismatch between two lengths, a card may have been lost, or added by mistake.
+  It may also be that Idris cannot see that two lengths are equal, or that a deck is not empty.
 
 ## 1. Look at the top card
 
@@ -26,6 +27,7 @@
 ## 5. Add a card to the bottom
 
 - `deck ++ [card]` has the right cards, but its length is `n + 1`, and Idris does not see by itself that this is the same as `S n`.
+  The message is `Can't solve constraint between: plus n 1 and S n.`, where `plus` is the function behind `+`.
 - Use recursion instead: in an empty deck, the new card is the only one.
   The [Recursion concept][concept-recursion] shows how to keep the first element, and change the rest.
 

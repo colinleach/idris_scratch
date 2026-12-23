@@ -69,7 +69,9 @@ ignore (Just 5) -- => Just ()
 
 ## Implementing `Functor`
 
-Any type with a parameter can be a functor, if it holds values of that type:
+Most types that hold values of a parameter can be functors.
+[Sets][concept-sets] are an exception, since `map` could make some of their values equal.
+Here is an implementation for a tree:
 
 ```idris
 data Tree a = Leaf | Node (Tree a) a (Tree a)
@@ -139,4 +141,5 @@ For a function that returns a `Maybe` itself, see the [Monads concept][concept-m
 [concept-either]: https://exercism.org/tracks/idris/concepts/either
 [concept-interfaces]: https://exercism.org/tracks/idris/concepts/interfaces
 [concept-monads]: https://exercism.org/tracks/idris/concepts/monads
+[concept-sets]: https://exercism.org/tracks/idris/concepts/sets
 [ref-api-functor]: https://idris-lang.github.io/Idris2/prelude/docs/Prelude.Interfaces.html

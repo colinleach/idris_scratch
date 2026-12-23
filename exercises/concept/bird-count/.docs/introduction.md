@@ -40,13 +40,13 @@ Otherwise, the function never finishes.
 If the result is a list too, `::` puts it together:
 
 ```idris
-doubleAll : List Integer -> List Integer
-doubleAll [] = []
-doubleAll (x :: xs) = 2 * x :: doubleAll xs
+lengths : List String -> List Nat
+lengths [] = []
+lengths (word :: words) = length word :: lengths words
 ```
 
 ```idris
-doubleAll [3, 4, 5] -- => [6, 8, 10]
+lengths ["fig", "banana", "kiwi"] -- => [3, 6, 4]
 ```
 
 ### Stopping early
@@ -54,20 +54,23 @@ doubleAll [3, 4, 5] -- => [6, 8, 10]
 Not every function has to reach the end of the list:
 
 ```idris
-hasNegative : List Integer -> Bool
-hasNegative [] = False
-hasNegative (x :: xs) = x < 0 || hasNegative xs
+allPositive : List Integer -> Bool
+allPositive [] = True
+allPositive (x :: xs) = x > 0 && allPositive xs
 ```
 
 ```idris
-hasNegative [3, -4, 5] -- => True
+allPositive [3, -4, 5] -- => False
 ```
+
+At `-4`, the left side of `&&` is `False`, so the rest of the list does not matter.
 
 A function that needs only the first element needs no recursion at all.
 
 ### Accumulators
 
-An *accumulator* is an extra parameter that holds the result so far:
+An *accumulator* is an extra parameter that holds the result so far.
+Here, `max` returns the larger of two values:
 
 ```idris
 longestFrom : Nat -> List String -> Nat
@@ -81,3 +84,5 @@ longestWord words = longestFrom 0 words
 ```idris
 longestWord ["fig", "banana", "kiwi"] -- => 6
 ```
+
+Many functions can be written either way, and the exercise does not need an accumulator.

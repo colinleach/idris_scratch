@@ -30,6 +30,7 @@ evensOf [1, 2, 3, 4] -- => (2 ** [2, 4])
 ```
 
 The recursive call gives a pair too, so it has to be taken apart before its vector can be used.
+A `let` can do that, with a pattern in place of a name.
 
 `filter` from `Data.Vect` returns a dependent pair in the same way.
 
@@ -38,13 +39,17 @@ The recursive call gives a pair too, so it has to be taken apart before its vect
 Match on it, as with a tuple:
 
 ```idris
-report : (n ** Vect n Integer) -> String
-report (n ** numbers) = "\{show n} numbers, with the sum \{show (sum numbers)}"
+firstOr : Integer -> (n ** Vect n Integer) -> Integer
+firstOr fallback (_ ** []) = fallback
+firstOr _ (_ ** x :: _) = x
 ```
 
 ```idris
-report (evensOf [1, 2, 3, 4]) -- => "2 numbers, with the sum 6"
+firstOr 0 (evensOf [1, 2, 3, 4]) -- => 2
+firstOr 0 (evensOf [1, 3]) -- => 0
 ```
+
+If you need the length, write a name in place of the first `_`.
 
 `fst` and `snd` give the two parts:
 

@@ -62,6 +62,12 @@ You have seen such messages before.
 `head []` complains about `NonEmpty []`, since that is what `head` asks for.
 
 There is a shorter way to write the argument, `LTE load 5 =>`, like the constraint of an interface.
+It is not quite the same: without the `0`, the proof is kept when the program runs.
+So a function that has only an erased proof cannot call one that asks for it in this way.
+
+The search has a limit: it stops after 50 steps.
+With a limit of 130 in place of 5, Idris would not find the proof for a load of 50, although there is one.
+For larger numbers, use `So` or `isLTE`, which are explained below.
 
 ## When the value is not known in advance
 

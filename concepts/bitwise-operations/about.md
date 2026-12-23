@@ -72,6 +72,10 @@ complement a -- => 243
 These are `0b1000`, `0b1110`, `0b0110` and `0b11110011`.
 The dots tell the operators from `&&` and `||`, which work on [`Bool`][concept-booleans].
 
+`.&.` binds more tightly than `==`, but `.|.` binds less tightly, so `a .|. b == 14` does not compile.
+Write `(a .|. b) == 14`.
+In Java and JavaScript, `&` binds less tightly than `==` as well.
+
 The REPL always shows numbers in decimal.
 
 ### Common uses

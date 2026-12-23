@@ -52,3 +52,8 @@ Prelude.toList (difference primes odds) -- => [2]
 - `difference` holds the values that are in the first, but not in the second.
 
 `null` tells whether a set is empty, and folds such as `foldl` work on sets directly.
+`length` does not, so turn the set into a list to count its values:
+
+```idris
+length (Prelude.toList primes) -- => 4
+```

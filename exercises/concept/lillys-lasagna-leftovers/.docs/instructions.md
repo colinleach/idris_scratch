@@ -19,7 +19,7 @@ For most lasagnas, it takes 19 minutes to prepare a layer, but some cooks are fa
 
 Define the function `preparationTime`.
 It takes a list with the names of the layers, and returns how many minutes it takes to prepare them.
-The default argument `minutesPerLayer` is the time for one layer.
+The default argument `minutesPerLayer` is the time for one layer, which is 19 if the caller does not give another one.
 
 ```idris
 preparationTime ["sauce", "cheese", "macaroni"] -- => 57
@@ -66,6 +66,7 @@ Both of you look for containers at home, and each container holds a weight of 1.
 Define the function `splitLeftovers`.
 It takes the weight of the leftovers, and returns how much is left when all the containers are full.
 The default arguments `human` and `alien` are the numbers of your containers and of Lilly's.
+Each of them is 10 if the caller does not give another number.
 There is always enough lasagna to fill all the containers.
 
 ```idris
@@ -80,7 +81,7 @@ Sometimes nobody has weighed the leftovers yet.
 
 Define the function `describeLeftovers`.
 It takes the weight of the leftovers, as a `Maybe Integer`.
-The default arguments `human` and `alien` mean the same as in task 4.
+The default arguments `human` and `alien` mean the same as in task 4, and are 10 as well.
 It returns one of these strings:
 
 - `"Just split it"`, if there is no weight;

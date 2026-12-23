@@ -29,7 +29,9 @@ forget : (1 x : a) -> String
 forget x = "gone" -- Error: There are 0 uses of linear name x.
 ```
 
-"Using" a value means returning it, matching on it and using its parts, or passing it to a function whose argument is linear too.
+"Using" a value means returning it, matching on it, or passing it to a function whose argument is linear too.
+After matching, the compiler no longer counts how often the parts are used, unless the constructor asks for it, as you will see below.
+So in `swap'`, nothing checks that `x` and `y` are both used.
 Most functions make no promise about their arguments, and do not accept a linear value.
 
 ### Values that must not be lost or copied
@@ -51,6 +53,22 @@ handIn 7 collect -- => "coat 7"
 
 `Ticket` is a data type in its long form, with the full type of its constructor.
 Written like this, `number` may be used any number of times after matching on a linear ticket.
+
+A constructor can also mark a part with `1`.
+Then that part has to be used exactly once after matching:
+
+```idris
+data Pocket : Type where
+  MkPocket : (1 ticket : Ticket) -> Pocket
+
+empty : (1 pocket : Pocket) -> String
+empty (MkPocket ticket) = collect ticket
+```
+
+```idris
+tear : (1 pocket : Pocket) -> String
+tear (MkPocket ticket) = "a hole" -- Error: There are 0 uses of linear name ticket.
+```
 
 `handIn` takes a function that must use its ticket exactly once.
 So nobody can lose a ticket, or use it twice:

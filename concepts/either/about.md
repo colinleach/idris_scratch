@@ -48,11 +48,11 @@ report (divide 17 0) -- => "Error: division by zero"
 
 ```idris
 report' : Either String Integer -> String
-report' = either ("Error: " ++) show
+report' = either ("Error: " ++) (\number => "The result is \{show number}.")
 ```
 
 ```idris
-report' (divide 17 5) -- => "3"
+report' (divide 17 5) -- => "The result is 3."
 ```
 
 ## An error type of your own

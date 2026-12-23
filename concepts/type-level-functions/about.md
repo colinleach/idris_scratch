@@ -40,6 +40,7 @@ In a type, a lower-case name is taken for a new [type variable][concept-generics
 A function can choose a type by looking at its argument:
 
 ```idris
+public export
 data Sensor = Thermometer | Lamp | Label
 
 public export
@@ -56,6 +57,7 @@ Reading Lamp -- => Bool
 This makes it possible to write a function whose *result type* depends on the *value* of its argument:
 
 ```idris
+export
 measure : (sensor : Sensor) -> Reading sensor
 measure Thermometer = 20.5
 measure Lamp = True
@@ -107,6 +109,8 @@ display' sensor reading = show reading -- Error: Can't find an implementation fo
 If another module uses `measure`, its type checker has to work out `Reading Lamp`.
 It can do so only if it sees the definition of `Reading`, so such functions need [`public export`][concept-modules].
 With `export`, the other module would know only that `Reading Lamp` is some type.
+The type `Sensor` needs `public export` too, since `Lamp` is private otherwise.
+For `measure` itself, `export` is enough.
 
 ## A varying number of arguments
 

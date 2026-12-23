@@ -21,6 +21,8 @@
 
 - There are 60 minutes in an hour, and you already know the rate per hour.
 - Converting a `Double` to an `Integer` cuts off the unfinished car.
+- `cast` takes one argument, so a calculation that you want to convert needs parentheses around it.
+  Without them, only its first part is converted.
 
 [concept-conditionals]: https://exercism.org/tracks/idris/concepts/conditionals
 [concept-numbers]: https://exercism.org/tracks/idris/concepts/numbers

@@ -18,11 +18,12 @@ Give each of these the right modifier, or none:
 - `isLongEnough`: other modules cannot use it.
 - `createChest`, `getTreasure`, `replaceTreasure` and `changePassword`: other modules can use them, but do not see their definitions.
 
-The tests are in another module, and check all of this.
-Until everything is right, they do not compile, and the compiler's message says what is wrong:
+The tests are in another module, and check nearly all of this.
+They cannot tell whether you show the definitions of `getTreasure`, `replaceTreasure` and `changePassword`, so check these three yourself.
+Until everything else is right, the tests do not compile, and the compiler's message says what is wrong:
 
 - `Name SecureTreasureChest.createChest is private.` means that a function needs a modifier.
-- `Failing block did not fail.` means that the tests can use something that they should not see.
+- `Failing block did not fail.` or `Failing block failed with the wrong error.` means that the tests can use or see something that should be hidden.
 - An error about `minimumLength` means that they do not see its definition.
 
 ## 2. Create a chest

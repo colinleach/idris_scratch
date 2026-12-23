@@ -20,13 +20,15 @@ In its signature, the operator goes in parentheses.
 The first line is compulsory, and says how to read an expression without parentheses:
 
 - `infixl` groups to the left, so `a +% b +% c` means `(a +% b) +% c`, and `infixr` to the right;
+- `infix` does not group at all, so `a == b == c` is an error;
 - the number is the *precedence*, where a higher number binds more tightly: `*` has 9, `+` has 8, and `==` has 6;
 - `export` lets other modules use the operator in this way.
 
 ## Arithmetic for your own type
 
 `+`, `-` and `*` are methods of interfaces, so your own types can implement them.
-`Num` has `+`, `*` and `fromInteger`, and `Neg` has `negate` and `-`:
+`Num` has `+`, `*` and `fromInteger`, and `Neg` has `negate` and `-`.
+A type needs `Num` before it can have `Neg`:
 
 ```idris
 record Money where

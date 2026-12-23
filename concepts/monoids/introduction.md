@@ -12,6 +12,8 @@ Two interfaces describe this idea.
 [1, 2] <+> [3] -- => [1, 2, 3]
 ```
 
+Numbers have no `<+>`, since both adding and multiplying would fit.
+
 A `Monoid` is a `Semigroup` that also has a value called `neutral`, which changes nothing when it is combined with another.
 For strings it is `""`, and for lists `[]`.
 

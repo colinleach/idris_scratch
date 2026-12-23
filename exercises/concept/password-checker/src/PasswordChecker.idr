@@ -1,5 +1,7 @@
 module PasswordChecker
 
+import Data.String
+
 public export
 data Rule
   = TooShort

@@ -75,3 +75,4 @@ describe (Walk Autumn 2) -- => "a walk of 2 hours"
 
 Idris does not know how to compare the values of a new type with `==`, or how to `show` them.
 Use pattern matching instead.
+The REPL can still display such a value, as it does in the examples of the exercise, but your program cannot turn it into a string.

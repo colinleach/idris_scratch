@@ -35,7 +35,7 @@ forget x = "gone" -- Error: There are 0 uses of linear name x.
 "Using" a value means:
 
 - returning it,
-- matching on it, after which its parts have to be used, or
+- matching on it, after which each part that its constructor marks with `1` has to be used exactly once, or
 - passing it to a function whose argument is linear too.
 
 The last point is a common surprise.
@@ -74,6 +74,7 @@ namespace Cloakroom
 handIn 7 collect -- => "coat 7"
 ```
 
+A `namespace` is like a module inside a file, with the same rules about what others can see.
 The constructor is [private][concept-modules], so the only way to a ticket is `handIn`.
 It passes the ticket to a function that must use it exactly once.
 So nobody can go home without the coat, or collect it twice:

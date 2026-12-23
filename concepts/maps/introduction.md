@@ -26,6 +26,8 @@ kvList prices -- => [("cocoa", 5), ("coffee", 4), ("tea", 3)]
 
 The keys are always in order.
 
+At the REPL, `prices` alone shows how the map is built inside, so use `kvList` to look at a map.
+
 ## Changing a map
 
 A map never changes: each of these functions returns a new one.

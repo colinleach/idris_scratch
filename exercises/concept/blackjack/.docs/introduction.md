@@ -6,7 +6,7 @@
 
 ### Several equations for one function
 
-A function can have more than one equation, each with a pattern in place of a parameter:
+A function can have more than one equation, also called a *clause*, each with a pattern in place of a parameter:
 
 ```idris
 medal : Integer -> String
@@ -66,7 +66,7 @@ ticketPrice zones passenger =
 ticketPrice 4 "student" -- => 8
 ```
 
-Every case must have a result of the same type.
+The cases must all start in the same column, and must all have a result of the same type.
 
 ### Every case must be covered
 
@@ -78,4 +78,9 @@ stairs 0 = "ground floor" -- Error: stairs is not covering.
 stairs 1 = "first floor"
 ```
 
-A match on numbers or strings always needs a name or `_` at the end, since there are too many values to list.
+A match on an `Integer` or a `String` always needs a name or `_` at the end, since there are too many values to list.
+
+### Asking about a hole
+
+If you are not sure what to write, leave a hole there, such as `?rest`, and load the file into the REPL.
+`:t rest` then shows the type that is needed at that place, and the names that you can use.

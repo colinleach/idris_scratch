@@ -45,19 +45,40 @@ interview = do
 There is no way to turn an `IO String` into a `String` outside a `do` block.
 Everything that uses the result of an action is an action itself.
 
+## Choosing
+
+`if` and `case` can choose between two actions, also as a step in a `do` block:
+
+```idris
+welcome : String -> IO ()
+welcome name = do
+  if name == ""
+    then putStrLn "Hello, whoever you are!"
+    else greet name
+  putStrLn "Come in."
+```
+
+```idris
+:exec welcome ""
+-- => Hello, whoever you are!
+-- => Come in.
+```
+
+Both branches must be actions of the same type.
+
 ## Repeating
 
 `for_` carries out an action for each element of a list:
 
 ```idris
-countTo : Integer -> IO ()
-countTo n = for_ [1..n] $ \i => putStrLn "Number \{show i}"
+greetAll : List String -> IO ()
+greetAll names = for_ names (\name => putStrLn "Hello, \{name}!")
 ```
 
 ```idris
-:exec countTo 2
--- => Number 1
--- => Number 2
+:exec greetAll ["Ada", "Bo"]
+-- => Hello, Ada!
+-- => Hello, Bo!
 ```
 
 `traverse_` does the same, with the function first.
@@ -72,10 +93,10 @@ announce : IO String -> IO String
 announce action = do
   putStrLn "Ready?"
   answer <- action
-  pure (trim' answer)
+  pure (removeSpaces answer)
   where
-    trim' : String -> String
-    trim' s = pack (filter (/= ' ') (unpack s))
+    removeSpaces : String -> String
+    removeSpaces s = pack (filter (/= ' ') (unpack s))
 ```
 
 ```idris

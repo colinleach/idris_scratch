@@ -107,7 +107,7 @@ Write `?rest` for a part of the proof, and ask for its type.
 
 ## `rewrite`
 
-`rewrite proof in expression` uses an equation to change the type that is wanted.
+`rewrite same in expression` uses an equation to change the type that is wanted.
 It replaces the left side of the equation by the right side:
 
 ```idris
@@ -119,7 +119,21 @@ plusZero' (S k) = rewrite plusZero' k in Refl
 The wanted type is `S (k + 0) = S k`.
 After the rewrite it is `S k = S k`, for which `Refl` will do.
 
-If the equation is the wrong way round, use `rewrite sym proof in ...`.
+If the equation is the wrong way round, use `rewrite sym same in ...`.
+
+## Matching on a proof
+
+A proof that is an argument can also be matched with `Refl`.
+From then on, Idris knows that both sides are the same:
+
+```idris
+import Data.Vect
+
+relabel : m = n -> Vect m a -> Vect n a
+relabel Refl xs = xs
+```
+
+This works where at least one side is a variable, and it is often shorter than `rewrite`.
 
 ## Proofs that make programs compile
 
@@ -166,7 +180,8 @@ mapKeepsSize f (x :: xs) = cong S (mapKeepsSize f xs)
 
 The proof has the same shape as the function: one clause for each, and the recursion in the same place.
 
-A function used in a proof has to be total, and other modules can only prove something about it if it is marked [`public export`][concept-modules].
+Mark each proof [`total`][concept-totality], since Idris otherwise accepts one that never finishes, and such a proof shows nothing.
+Other modules can only prove something about a function if it is marked [`public export`][concept-modules].
 
 ## Facts without a proof
 
@@ -184,6 +199,7 @@ Use it only as a last resort.
 [concept-basics]: https://exercism.org/tracks/idris/concepts/basics
 [concept-modules]: https://exercism.org/tracks/idris/concepts/modules
 [concept-natural-numbers]: https://exercism.org/tracks/idris/concepts/natural-numbers
+[concept-totality]: https://exercism.org/tracks/idris/concepts/totality
 [concept-vectors]: https://exercism.org/tracks/idris/concepts/vectors
 [ref-api-nat]: https://idris-lang.github.io/Idris2/base/docs/Data.Nat.html
 [wiki-curry-howard]: https://en.wikipedia.org/wiki/Curry%E2%80%93Howard_correspondence

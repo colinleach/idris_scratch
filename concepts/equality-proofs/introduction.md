@@ -55,7 +55,8 @@ This is a proof by induction.
 - `cong f` turns a proof of `a = b` into one of `f a = f b`.
 - `sym` turns `a = b` into `b = a`.
 - `trans` joins `a = b` and `b = c` into `a = c`.
-- `rewrite proof in expression` replaces the left side of the equation by the right side, in the type that is wanted.
+- `rewrite same in expression`, where `same` is a proof of an equation, replaces the left side of the equation by the right side, in the type that is wanted.
+  If the equation is the wrong way round, turn it with `sym` first.
 
 ```idris
 plusZero' : (n : Nat) -> n + 0 = n

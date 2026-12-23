@@ -26,7 +26,7 @@ Ranges can count down as well, even without a step:
 
 This can surprise you if you calculate the end: `[1..n]` is `[1, 0]` when `n` is `0`, and not an empty list.
 
-Ranges work on `Integer`, `Nat`, `Int` and `Char`, but not on `Double`:
+Ranges work on `Integer`, `Nat`, `Int` and [`Char`][concept-chars], but not on `Double`:
 
 ```idris
 ['a'..'e'] -- => ['a', 'b', 'c', 'd', 'e']
@@ -64,12 +64,12 @@ There can be several conditions, and a value must satisfy them all.
 With two generators, every value of the first is combined with every value of the second:
 
 ```idris
-seats : List (Char, Integer)
-seats = [(row, seat) | row <- ['A', 'B'], seat <- [1..3]]
+seats : List (String, Integer)
+seats = [(row, seat) | row <- ["A", "B"], seat <- [1..3]]
 ```
 
 ```idris
-seats -- => [('A', 1), ('A', 2), ('A', 3), ('B', 1), ('B', 2), ('B', 3)]
+seats -- => [("A", 1), ("A", 2), ("A", 3), ("B", 1), ("B", 2), ("B", 3)]
 ```
 
 The last generator changes fastest, like the inner one of two nested loops.
@@ -125,6 +125,7 @@ With several generators, or when both a condition and a calculation are needed, 
 Comprehensions are a different way to write `do` notation, so they are not limited to lists.
 The [Monads concept][concept-monads] shows the connection.
 
+[concept-chars]: https://exercism.org/tracks/idris/concepts/chars
 [concept-higher-order-functions]: https://exercism.org/tracks/idris/concepts/higher-order-functions
 [concept-monads]: https://exercism.org/tracks/idris/concepts/monads
 [ref-docs-comprehensions]: https://idris2.readthedocs.io/en/latest/tutorial/typesfuns.html#list-comprehensions

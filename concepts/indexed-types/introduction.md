@@ -27,6 +27,7 @@ data Door : DoorState -> Type where
   MkClosed : (knocks : Nat) -> Door Closed
 ```
 
+`DoorState -> Type` says that `Door` is not a type yet, but takes a `DoorState` and gives a type.
 `Door Opened` and `Door Closed` are two different types, and each has its own constructor.
 The `DoorState` is called an *index*.
 A vector is such a type too: its index is the length.

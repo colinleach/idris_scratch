@@ -86,6 +86,8 @@ describe {n = 0} _ = "empty"
 describe {n = S k} _ = "one, and \{show k} more"
 ```
 
+`S k` matches every number above `0`, and `k` is the number before it, as in the [Natural Numbers concept][concept-natural-numbers].
+
 ## Names for ordinary arguments
 
 An ordinary, *explicit* argument can have a name in the type too, in parentheses:
@@ -127,6 +129,9 @@ greet {greeting = "Welcome"} "Ada" -- => "Welcome, Ada!"
 
 The default can be any expression, and there can be several such arguments.
 
+A default argument is not passed on by itself.
+If `greet` is called from another function that has an argument `greeting` too, it uses `"Hello"`, unless the call says `greet {greeting = greeting}`.
+
 This gives Idris what optional parameters are in Python, but it is used less often.
 Often a second function, or a [record][concept-records] with the settings, is clearer.
 
@@ -142,6 +147,7 @@ This is how functions ask for a proof, as the [Proof Arguments concept][concept-
 
 [concept-generics]: https://exercism.org/tracks/idris/concepts/generics
 [concept-interfaces]: https://exercism.org/tracks/idris/concepts/interfaces
+[concept-natural-numbers]: https://exercism.org/tracks/idris/concepts/natural-numbers
 [concept-proof-arguments]: https://exercism.org/tracks/idris/concepts/proof-arguments
 [concept-quantities]: https://exercism.org/tracks/idris/concepts/quantities
 [concept-records]: https://exercism.org/tracks/idris/concepts/records

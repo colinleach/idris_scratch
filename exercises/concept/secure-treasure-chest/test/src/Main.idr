@@ -25,6 +25,11 @@ failing "isLongEnough is private"
   check : Bool
   check = isLongEnough "open sesame"
 
+failing "between: Nothing and createChest"
+  -- Task 1: the definition of `createChest` must not be visible.
+  peek : SecureTreasureChest.createChest "" (the Nat 1) = Nothing
+  peek = Refl
+
 -- Task 1: this compiles only if other modules see the value of `minimumLength`.
 rule : SecureTreasureChest.minimumLength = 8
 rule = Refl

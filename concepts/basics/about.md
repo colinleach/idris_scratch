@@ -23,7 +23,9 @@ height = width + 5
 ```
 
 Read `:` as "has the type".
-Every definition at the top level of a file needs a signature: Idris does not work it out for you.
+Write a signature for every definition at the top level of a file.
+Idris can work out the type of some simple definitions, but not of all.
+A signature is required after `export`, and for a function that is defined by [pattern matching][concept-pattern-matching].
 
 `=` says that both sides are the same thing, for good.
 This is not a variable that can be assigned a new value later, and a second signature for the same name is an error.
@@ -177,8 +179,8 @@ floorArea = area tiles 8
 ## Names
 
 Names are case-sensitive.
-Functions and their parameters start with a lower-case letter, and types with a capital.
-By convention, names of several words are written in [camelCase][wiki-camel-case], as in `floorArea`.
+Types start with a capital letter, and parameters with a lower-case letter.
+By convention, functions start with a lower-case letter too, and names of several words are written in [camelCase][wiki-camel-case], as in `floorArea`.
 A name can contain `'`, which is often used for a variant of something, as in `area'`.
 
 A parameter that is not used can be written as `_`.
@@ -220,11 +222,29 @@ The [Modules concept][concept-modules] covers this in full.
 :t area -- => Main.area : Integer -> Integer -> Integer
 ```
 
+## Printing
+
+The exercises return values, and the tests look at them, so nothing has to be printed.
+A program of its own starts with an action called `main`:
+
+```idris
+main : IO ()
+main = putStrLn "Hello from Idris"
+```
+
+```idris
+:exec main -- => Hello from Idris
+```
+
+The [IO concept][concept-io] explains the type `IO ()`, and how a program reads and prints.
+
 [concept-currying]: https://exercism.org/tracks/idris/concepts/currying
 [concept-generics]: https://exercism.org/tracks/idris/concepts/generics
 [concept-interactive-editing]: https://exercism.org/tracks/idris/concepts/interactive-editing
+[concept-io]: https://exercism.org/tracks/idris/concepts/io
 [concept-modules]: https://exercism.org/tracks/idris/concepts/modules
 [concept-numbers]: https://exercism.org/tracks/idris/concepts/numbers
+[concept-pattern-matching]: https://exercism.org/tracks/idris/concepts/pattern-matching
 [concept-strings]: https://exercism.org/tracks/idris/concepts/strings
 [concept-tuples]: https://exercism.org/tracks/idris/concepts/tuples
 [ref-docs-documenting]: https://idris2.readthedocs.io/en/latest/reference/documenting.html

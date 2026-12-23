@@ -43,4 +43,23 @@ runStateT 10 (withdraw 3) -- => Right (7, ())
 runStateT 10 (withdraw 30) -- => Left "only 10 left"
 ```
 
-`EitherT` does the same for errors: `EitherT String IO a` is a computation in `IO` that may stop with a message.
+## Errors
+
+`EitherT` adds errors to another monad.
+`EitherT String IO a` is a computation in `IO` that may stop with a message, and `throwE` stops it:
+
+```idris
+import Control.Monad.Error.Either
+
+enter : Nat -> EitherT String IO ()
+enter age = do
+  putStrLn "Checking the ticket"
+  when (age < 18) (throwE "too young")
+  putStrLn "Come in"
+```
+
+```idris
+:exec runEitherT (enter 12) >>= printLn
+-- => Checking the ticket
+-- => Left "too young"
+```

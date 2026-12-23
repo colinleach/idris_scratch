@@ -23,6 +23,13 @@ crates -- => 7
 price -- => 7.0
 ```
 
+Where nothing else decides, `the` says which type you want.
+It takes a type and a value, and returns the value:
+
+```idris
+the Double 7 -- => 7.0
+```
+
 ### Arithmetic
 
 `+`, `-` and `*` work on both types, as long as both sides have the same one.
@@ -30,6 +37,13 @@ price -- => 7.0
 
 ```idris
 price / 2 -- => 3.5
+```
+
+`/` does not work on an `Integer`, and the message calls this `Fractional`:
+
+```idris
+half : Integer
+half = crates / 2 -- Error: Can't find an implementation for Fractional Integer.
 ```
 
 For `Integer`, `div` gives the whole part of a division, and `mod` the remainder:

@@ -194,11 +194,13 @@ An implementation should follow these rules, so that `do` blocks behave as they 
 - One value inside: [`map`][concept-functors].
 - Several values that do not depend on each other: `<*>`.
 - Steps that depend on earlier results: `>>=` or `do`.
+- Steps that need the abilities of two monads at once, such as state and errors: [monad transformers][concept-monad-transformers].
 
 [concept-applicatives]: https://exercism.org/tracks/idris/concepts/applicatives
 [concept-functors]: https://exercism.org/tracks/idris/concepts/functors
 [concept-io]: https://exercism.org/tracks/idris/concepts/io
 [concept-list-comprehensions]: https://exercism.org/tracks/idris/concepts/list-comprehensions
+[concept-monad-transformers]: https://exercism.org/tracks/idris/concepts/monad-transformers
 [concept-state]: https://exercism.org/tracks/idris/concepts/state
 [ref-docs-do]: https://idris2.readthedocs.io/en/latest/tutorial/interfaces.html#monads-and-do-notation
 [wiki-monad]: https://en.wikipedia.org/wiki/Monad_(functional_programming)

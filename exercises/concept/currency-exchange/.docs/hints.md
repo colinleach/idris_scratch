@@ -5,6 +5,8 @@
 - The Idris documentation has a section about the [types of number][ref-docs-primitive].
 - The type signatures say which arguments and results are `Integer`, and which are `Double`.
 - If the message is `Mismatch between: Integer and Double.`, a number of one type is used where the other is needed.
+- If the message is `Can't find an implementation for Fractional Integer.`, `/` is used on an `Integer`, or its result is needed as one.
+  Convert the numbers first, and divide afterwards.
 - A function that you wrote for an earlier task can be called in a later one.
 
 ## 1. Estimate the value after exchange

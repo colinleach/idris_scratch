@@ -62,7 +62,7 @@ bowlRule 0 start -- => Left "no stones left"
 
 ## 2. Apply two rules
 
-Define the function `bothRules`.
+Define the function `bothRules`, whose type is in the stub.
 It takes two rules and a game.
 It applies the first rule to the game, and the second to the game that the first one returns.
 If a rule is broken, the result is its message, and no further rule is applied.
@@ -74,7 +74,7 @@ bothRules allowed koRule start -- => Left "this repeats an earlier position"
 
 ## 3. Apply all the rules
 
-Define the function `applyRules`.
+Define the function `applyRules`, whose type is in the stub.
 It takes four functions and a game, and applies the functions one after another:
 
 1. `pointRule` checks that there is no stone on the point yet;

@@ -83,7 +83,7 @@ Define the function `pickStarship`, of type `List String -> IO (Maybe String)`.
 It takes a list of registry numbers, and gives one of them at random, in a `Just`.
 If the list is empty, it gives `Nothing`.
 
-The list is an argument, so Idris cannot know that it is not empty, and `rndSelect` does not accept it.
+The list is an argument, so Idris cannot know that it is not empty, and `rndSelect starships` does not compile.
 
 ```idris
 :exec pickStarship ["NCC-1701"] >>= printLn -- => Just "NCC-1701"

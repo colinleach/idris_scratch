@@ -5,6 +5,7 @@
 Idris is a compiled, statically typed, purely functional language: programs are built from functions and from values that never change.
 
 In this syllabus, `-- => ...` after an expression shows its result.
+`-- Error: ...` marks a mistake, and shows part of the compiler's message.
 
 ### Definitions
 
@@ -19,7 +20,8 @@ height = width + 5
 ```
 
 Read `:` as "has the type".
-The signature is compulsory.
+Always write the signature.
+Idris can work out some types by itself, but not all, and a definition marked `export` must have one.
 
 A name keeps its value: this is not a variable that can be changed later.
 A definition can use only the names defined above it in the file.
@@ -70,8 +72,12 @@ Multiplication comes first, and parentheses change the order:
 `--` starts a comment that runs to the end of the line.
 A longer comment goes between `{-` and `-}`.
 
-Names of functions start with a lower-case letter, and names of types with a capital.
-By convention, names of several words are written like `floorArea`.
+Names of types start with a capital letter, and names of parameters with a lower-case letter.
+By convention, functions start with a lower-case letter too, and names of several words are written like `floorArea`.
+A name can contain `'`, as in `area'`.
+
+Some words have a meaning of their own in Idris, so they cannot be used as names.
+`open`, `proof`, `total` and `prefix` are easy to choose by accident, and the message is often only `Couldn't parse declaration.`
 
 ### The exercise file
 
@@ -88,9 +94,15 @@ expectedMinutesInOven = ?expectedMinutesInOven_rhs
 The first line gives the name of the file's *module*.
 `export` lets the tests use the definition that follows.
 Leave both as they are.
+You can add definitions of your own, and they do not need `export`.
 
 A name that starts with `?` is a *hole*: a part of the program that is not written yet.
 Replace each hole with your own code.
 A program that reaches a hole stops, with a message such as `Encountered unimplemented hole`, so work through the tasks in order.
 The tests run in the same order, so you also see the results of the tasks before the hole.
 Where a test fails, `left` is your result, and `right` is the expected one.
+
+### Trying things out
+
+If you have installed Idris, `pack repl src/Lasagna.idr` starts the *REPL* with your file loaded.
+Type an expression there, such as `2 + 3`, to see its value, and `:q` to leave.

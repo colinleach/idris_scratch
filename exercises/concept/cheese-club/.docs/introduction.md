@@ -34,8 +34,20 @@ addTwice : Integer -> Integer -> Integer
 addTwice step n = applyTwice (\m => m + step) n
 ```
 
+Two parameters are separated by a comma:
+
+```idris
+(\x, y => x * x + y) 3 4 -- => 13
+```
+
 There is a shorter form when a lambda only applies an operator: `(* 2)` means `\n => n * 2`, and `(> 5)` means `\n => n > 5`.
 This does not work for subtraction, since `(- 1)` is a negative number.
+
+An operator alone in parentheses is an ordinary function of two arguments, which can be passed on like any other:
+
+```idris
+(+) 3 4 -- => 7
+```
 
 ### Working on lists
 

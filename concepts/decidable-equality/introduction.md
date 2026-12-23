@@ -7,8 +7,8 @@
 
 The result of `decEq x y` has the type `Dec (x = y)`, with two constructors:
 
-- `Yes proof`, with a proof that `x = y`;
-- `No proof`, with a proof that this is impossible.
+- `Yes same`, where `same` is a proof that `x = y`;
+- `No different`, where `different` is a proof that this is impossible.
 
 ```idris
 import Data.Vect
@@ -61,6 +61,8 @@ DecEq Face where
 ```
 
 `Yes Refl` is accepted only where both sides are the same.
+
+`\case` is a lambda that matches on its argument at once: `\case Refl impossible` is short for `\x => case x of Refl impossible`.
 
 `No` needs a function that takes a proof of `Round = Square`.
 There is no such proof, so the function has no case to deal with, and `\case Refl impossible` says just that.

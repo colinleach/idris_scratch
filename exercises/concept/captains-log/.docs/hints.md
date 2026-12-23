@@ -35,8 +35,13 @@
 ## 6. Pick a starship
 
 - Deal with the empty list first.
-- For any other list, choose a random position.
+- There are two ways to deal with any other list.
+- The first is to match on it with `::`.
+  `rndSelect` accepts a list that is written with `::`, since it cannot be empty.
+  Its result still has to be put into a `Just`.
+- The second is to choose a random position.
   The first position is 0, so think about the last one.
+  The type of the number has to be written here, as in task 2.
 - `drop` leaves out the elements before a position, and the [Lists concept][concept-lists] shows how to get the first element of what is left.
 - `cast` converts between `Nat` and `Int32`, in both directions.
 

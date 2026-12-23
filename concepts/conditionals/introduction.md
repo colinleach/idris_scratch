@@ -52,6 +52,9 @@ groupPrice 10 -- => 80
 The conditions are tried from the top, and the first one that is `True` decides.
 So the second condition does not need to check that there are at least `5` people.
 
+If an `if` takes several lines, indent all of them further than the start of the definition.
+An `else` in the first column gives the message `Expected 'else'.`
+
 If the result is a `Bool`, there is no need for an `if`, because the condition is already the answer:
 
 ```idris

@@ -28,6 +28,8 @@ lazyPick wanted x = if wanted then x else 0
 -- => 0
 ```
 
+`:exec printLn (...)` runs an expression as a program, and prints its value, as the [IO concept][concept-io] explains.
+
 The argument is worked out, although it is not needed.
 With a lazy argument, it is not:
 
@@ -47,15 +49,17 @@ Above, `double 3` becomes `Delay (double 3)`, since `lazyPick` expects a `Lazy I
 
 The functions `delay` and `force` do the same by hand.
 
-## `if` and `&&` are ordinary functions
+## `&&` is an ordinary function
 
-Most languages need special rules for these, because they must not work out every part.
+Most languages need special rules for `&&` and `||`, because they must not always work out the right side.
 In Idris, the types say so:
 
 ```text
 (&&) : Bool -> Lazy Bool -> Bool
-ifThenElse : Bool -> Lazy a -> Lazy a -> a
+(||) : Bool -> Lazy Bool -> Bool
 ```
+
+`if` is a part of the language, but the prelude also has a function that does the same, `ifThenElse`, of type `Bool -> Lazy a -> Lazy a -> a`.
 
 You can write such functions yourself:
 
@@ -150,6 +154,7 @@ For data that is meant to be endless there is another type, `Inf`, in the [Strea
 `Data.List.Lazy` has the type `LazyList`, a list whose tail is lazy, with the usual functions such as `map` and `filter`.
 It is useful to go through many candidates and stop at the first that fits, without making a list of them all.
 
+[concept-io]: https://exercism.org/tracks/idris/concepts/io
 [concept-maybe]: https://exercism.org/tracks/idris/concepts/maybe
 [concept-recursive-types]: https://exercism.org/tracks/idris/concepts/recursive-types
 [concept-streams]: https://exercism.org/tracks/idris/concepts/streams

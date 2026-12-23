@@ -23,6 +23,7 @@
 ## 4. Make a deck
 
 - This has the same form as the previous task, but nothing has to be decided about a card.
+- `Data.Vect` also has a function that makes a vector from a list, if you would rather look for it.
 
 ## 5. Describe a deck
 

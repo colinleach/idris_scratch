@@ -29,6 +29,7 @@ Each definition has one of three levels of visibility, which goes before its sig
 | `public export` | use the name and the type, and see the definition |
 
 For most functions, `export` is right.
+`public export` is for a definition that is part of what you promise to others, such as a limit that they can rely on.
 
 For a type, the choice matters more:
 

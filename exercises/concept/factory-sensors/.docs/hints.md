@@ -6,6 +6,7 @@
 - The [Type-Level Functions concept][concept-type-level-functions] shows functions whose types depend on an argument.
 - Match on the sensor first.
   Before that, Idris does not know what type a reading has.
+- If the message is only `Couldn't parse declaration.`, a parameter may have the name of a keyword, such as `open`.
 
 ## 1. Know the ideal
 

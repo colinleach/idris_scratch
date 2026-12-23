@@ -1,5 +1,7 @@
 module PasswordChecker
 
+import Data.String
+
 public export
 data Rule
   = TooShort
@@ -34,7 +36,7 @@ checkPassword password =
 export
 hidePassword : Either Rule String -> Either Rule String
 hidePassword (Left rule) = Left rule
-hidePassword (Right password) = Right (pack (map (\_ => '*') (unpack password)))
+hidePassword (Right password) = Right (replicate (length password) '*')
 
 ruleText : Rule -> String
 ruleText TooShort = "needs at least 12 characters"

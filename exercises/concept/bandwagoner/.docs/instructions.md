@@ -32,7 +32,8 @@ record Team where
 Leave these definitions as they are.
 
 `formerPlayer` tells whether the coach used to be a player.
-Note that `Coach` and `Team` both have a field `name`.
+`Coach` and `Team` both have a field `name`, which is not a problem.
+Idris chooses by the type of the value, so `name` works after a dot for both of them.
 
 ## 1. Create a coach
 

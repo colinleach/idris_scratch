@@ -58,6 +58,26 @@ In the branch for `Yes`, the proof `ok` is available, and `auto` finds it.
 
 An ordinary `if load <= 5` would not do, since it does not give a proof.
 
+A pattern can supply a proof too.
+Here, `x :: xs` shows that the list is not empty:
+
+```idris
+import Data.List
+
+leader : (names : List String) -> {auto 0 ok : NonEmpty names} -> String
+leader (name :: _) = "led by \{name}"
+
+team : List String -> String
+team [] = "no team"
+team (x :: xs) = leader (x :: xs)
+```
+
+```idris
+team ["Ada", "Bo"] -- => "led by Ada"
+```
+
+With `team names = leader names` as the last clause, Idris would not find the proof.
+
 ### Any condition
 
 `So` works for every condition that can be calculated, and `choose` is the check that gives its proof:

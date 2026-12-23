@@ -34,12 +34,12 @@ After a generator, a condition decides which values are kept:
 With two generators, every value of the first is combined with every value of the second:
 
 ```idris
-seats : List (Char, Integer)
-seats = [(row, seat) | row <- ['A', 'B'], seat <- [1..2]]
+seats : List (String, Integer)
+seats = [(row, seat) | row <- ["A", "B"], seat <- [1..2]]
 ```
 
 ```idris
-seats -- => [('A', 1), ('A', 2), ('B', 1), ('B', 2)]
+seats -- => [("A", 1), ("A", 2), ("B", 1), ("B", 2)]
 ```
 
 The last generator changes fastest.
@@ -60,4 +60,10 @@ available = [name | (name, count) <- stock, count > 0]
 available -- => ["tea", "cocoa"]
 ```
 
-`let` gives a name to a value that is needed more than once, as in `[area | side <- [1..5], let area = side * side, area > 5]`.
+### Names for values
+
+`let` gives a name to a value that is needed more than once:
+
+```idris
+[area | side <- [1..5], let area = side * side, area > 5] -- => [9, 16, 25]
+```

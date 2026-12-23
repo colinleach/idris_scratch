@@ -122,6 +122,8 @@ isSummer _ = False
 
 The [Interfaces concept][concept-interfaces] shows how to provide `==` and `show`.
 
+Your editor can write one equation for each constructor, as the [Interactive Editing concept][concept-interactive-editing] shows.
+
 ## The long form
 
 There is a second way to write a type, which gives the full type of each constructor:
@@ -144,6 +146,7 @@ For a type with a single constructor and several named parts, use a [record][con
 
 [concept-generics]: https://exercism.org/tracks/idris/concepts/generics
 [concept-indexed-types]: https://exercism.org/tracks/idris/concepts/indexed-types
+[concept-interactive-editing]: https://exercism.org/tracks/idris/concepts/interactive-editing
 [concept-interfaces]: https://exercism.org/tracks/idris/concepts/interfaces
 [concept-pattern-matching]: https://exercism.org/tracks/idris/concepts/pattern-matching
 [concept-records]: https://exercism.org/tracks/idris/concepts/records

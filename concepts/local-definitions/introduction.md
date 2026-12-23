@@ -20,6 +20,7 @@ framedArea width height border =
 framedArea 3 4 1 -- => 30
 ```
 
+Names in a `let` need no type signature.
 Each definition can use the ones above it.
 They must all start in the same column, since Idris uses the indentation to see where the group ends.
 

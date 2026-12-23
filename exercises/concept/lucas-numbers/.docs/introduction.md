@@ -56,9 +56,28 @@ takeBefore (> 20) (iterate (* 2) 1) -- => [1, 2, 4, 8, 16]
 ```
 
 `takeBefore` takes elements until one fits the condition.
+If none ever does, it never finishes.
+
+`x :: xs` is also a pattern, and it is the only one that is needed, since a stream is never empty:
+
+```idris
+label : Stream Integer -> Stream String
+label (x :: xs) = "no. \{show x}" :: label xs
+```
+
+```idris
+take 2 (label (countFrom 5)) -- => ["no. 5", "no. 6"]
+```
 
 ### Total, but without an end
 
 A function that makes a stream can be total, even though it never comes to an end.
 It only has to give the next element after a finite time, every time.
 Idris checks this by looking for the recursive call directly after a `::`.
+Inside another function call, such as a `map`, it is not accepted:
+
+```idris
+total
+doubling : Stream Integer
+doubling = 1 :: map (* 2) doubling -- Error: doubling is not total
+```
