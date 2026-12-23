@@ -21,3 +21,10 @@ clearBits value mask = value .&. complement mask
 export
 isBitSet : Bits8 -> Fin 8 -> Bool
 isBitSet value position = shiftR value position .&. 1 == 1
+
+export
+decrypt : Bits8 -> Bits8 -> Bits8
+decrypt value key =
+  if isBitSet value 0
+    then shiftBack (flipBits value key) 1
+    else shiftBack value 1

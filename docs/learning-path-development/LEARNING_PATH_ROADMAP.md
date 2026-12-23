@@ -277,7 +277,7 @@ Whether its exercise is written too is recorded in `config.json`, and shown in `
 - **Prerequisites**: `conditionals`
 - **Teaches**: `Bits8` and the other fixed-width types, hexadecimal and binary literals, `.&.`, `.|.` and `xor`, `complement`, and `shiftL` and `shiftR`.
   `about.md` also covers `testBit`, `setBit` and `popCount`, the type of a shift, and wrapping around.
-- **Concept Exercise**: *Secrets* (`secrets`, existing story, from `julia/secrets`): shift, set, flip and clear bits.
+- **Concept Exercise**: *Secrets* (`secrets`, existing story, from `julia/secrets`): shift, set, flip and clear bits, and decrypt a message.
 
 ### `modules` ✅
 

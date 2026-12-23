@@ -70,3 +70,30 @@ It returns `True` if the bit at that position is 1, and `False` if it is 0.
 isBitSet 0b0101 2 -- => True
 isBitSet 0b0101 1 -- => False
 ```
+
+## 6. Decrypt a value
+
+Now you can put the steps together.
+Each value of the message hides one character, and you and your friend share a key, which is a mask.
+
+Your friend started with the code of the character, and moved its bits one place to the left.
+That left the rightmost bit free, as a marker:
+
+- if the marker is 0, nothing else was done;
+- if the marker is 1, the bits were flipped as well, with the key as the mask.
+
+Define the function `decrypt`, of type `Bits8 -> Bits8 -> Bits8`.
+It takes a value and the key.
+If the marker of the value is 1, it first flips the bits of the value with the key.
+In both cases, it then moves the bits one place back to the right, so that the marker disappears.
+Use your functions from tasks 1, 3 and 5.
+
+```idris
+decrypt 0b10010000 0b01010100 -- => 72
+decrypt 0b10000111 0b01010100 -- => 105
+```
+
+In binary, the results are `0b01001000` and `0b01101001`.
+They are the codes of the letters `H` and `i`.
+
+The last test decrypts the whole message from your friend.

@@ -28,5 +28,12 @@
 - After a shift, the interesting bit is the rightmost one.
 - A mask with a single 1 then keeps only that bit, and the result is a number that you can compare.
 
+## 6. Decrypt a value
+
+- The marker is the bit at position 0, and it decides between two results, as in the [Conditionals concept][concept-conditionals].
+- The order matters: the key fits the value as it is before the shift.
+- An argument that is itself a function call needs parentheses.
+
 [concept-bitwise-operations]: https://exercism.org/tracks/idris/concepts/bitwise-operations
+[concept-conditionals]: https://exercism.org/tracks/idris/concepts/conditionals
 [ref-api-bits]: https://idris-lang.github.io/Idris2/base/docs/Data.Bits.html

@@ -619,11 +619,11 @@ Four Suggestions needed no change, as the material had it already:
 - `coordinate-transformation` and `guardians-scale`: the instructions already say which types are in the stub;
 - the point about the REPL in `fin`: the introduction of `basics` explains it now.
 
-Larger changes, which wait for the user's decision:
+The user decided on the larger changes separately, on the same day:
 
-- `secrets`: a new task that combines the operations, and decrypts a message;
-- `bottomless-stair`: leaving out `toBinary` or `commonDivisor`;
-- `arrays`: moving the sieve out of `about.md`.
+- `secrets` has a new sixth task, which combines the operations, and decrypts a message;
+- `bottomless-stair` keeps `toBinary` and `commonDivisor`;
+- `arrays` keeps the sieve in `about.md`.
 
 In `config.json`, the key feature "Multithreaded" became "Total functions", since six features are needed, and "Type classes" became "Interfaces".
 The Nits are not applied, except for a few that fitted into a sentence that a Suggestion changed, such as `'` in names.

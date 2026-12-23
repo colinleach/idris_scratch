@@ -21,3 +21,7 @@ clearBits value mask = ?clearBits_rhs
 export
 isBitSet : Bits8 -> Fin 8 -> Bool
 isBitSet value position = ?isBitSet_rhs
+
+export
+decrypt : Bits8 -> Bits8 -> Bits8
+decrypt value key = ?decrypt_rhs
