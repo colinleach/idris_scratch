@@ -477,6 +477,66 @@
           "monoids"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "go",
+        "name": "Go",
+        "uuid": "8c4c69b4-7167-44be-b2b6-b148213dcad2",
+        "concepts": [
+          "monads"
+        ],
+        "prerequisites": [
+          "applicatives"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "riddle-guardian",
+        "name": "Riddle Guardian",
+        "uuid": "7d403e18-f3ff-4c96-9eaf-0cfd6b5d43ff",
+        "concepts": [
+          "io"
+        ],
+        "prerequisites": [
+          "monads"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "election-day",
+        "name": "Election Day",
+        "uuid": "57ce8ca2-15e8-43e4-94e1-db71e0e6ee62",
+        "concepts": [
+          "mutable-references"
+        ],
+        "prerequisites": [
+          "io"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "captains-log",
+        "name": "Captain's Log",
+        "uuid": "263c2e75-b12e-4487-8edb-a7b901598464",
+        "concepts": [
+          "randomness"
+        ],
+        "prerequisites": [
+          "io"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "relic-tags",
+        "name": "Relic Tags",
+        "uuid": "3c8f30c3-4603-48f0-b06d-4fbb6cff7f7d",
+        "concepts": [
+          "state"
+        ],
+        "prerequisites": [
+          "monads"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [

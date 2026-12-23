@@ -1,0 +1,6 @@
+package go-test
+depends = go
+  , tester
+main = Main
+executable = "go-test"
+sourcedir = "src"

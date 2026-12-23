@@ -133,19 +133,19 @@ monoids -->|applicatives| applicatives["hoist-manifest"]
 style applicatives fill:#0f0
 
 applicatives -->|monads| monads["go"]
-style monads fill:#cfc
+style monads fill:#0f0
 
 monads -->|io| io["riddle-guardian"]
-style io fill:#cfc
+style io fill:#0f0
 
 io -->|mutable-references| mutable-references["election-day"]
-style mutable-references fill:#cfc
+style mutable-references fill:#0f0
 
 io -->|randomness| randomness["captains-log"]
-style randomness fill:#cfc
+style randomness fill:#0f0
 
 monads -->|state| state["relic-tags"]
-style state fill:#cfc
+style state fill:#0f0
 
 recursive-types -->|laziness| laziness["endless-scroll"]
 generics -->|laziness| laziness["endless-scroll"]

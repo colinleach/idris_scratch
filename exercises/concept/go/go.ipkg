@@ -1,0 +1,4 @@
+package go
+depends = contrib
+modules = Go
+sourcedir = "src"

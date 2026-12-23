@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "src/RiddleGuardian.idr"
+    ],
+    "test": [
+      "test/src/Main.idr"
+    ],
+    "exemplar": [
+      ".meta/Exemplar.idr"
+    ]
+  },
+  "forked_from": [
+    "lean/riddle-guardian"
+  ],
+  "blurb": "Learn about IO by writing a guardian that asks riddles and checks the answers."
+}

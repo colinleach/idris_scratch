@@ -1,0 +1,10 @@
+[custom.all.captains-log]
+type = "local"
+path = "."
+ipkg = "captains-log.ipkg"
+test = "test/test.ipkg"
+
+[custom.all.captains-log-test]
+type = "local"
+path = "test"
+ipkg = "test.ipkg"

@@ -1,0 +1,10 @@
+[custom.all.riddle-guardian]
+type = "local"
+path = "."
+ipkg = "riddle-guardian.ipkg"
+test = "test/test.ipkg"
+
+[custom.all.riddle-guardian-test]
+type = "local"
+path = "test"
+ipkg = "test.ipkg"

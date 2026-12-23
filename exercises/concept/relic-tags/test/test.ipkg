@@ -1,0 +1,6 @@
+package relic-tags-test
+depends = relic-tags
+  , tester
+main = Main
+executable = "relic-tags-test"
+sourcedir = "src"

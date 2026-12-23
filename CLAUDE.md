@@ -88,6 +88,7 @@ All of these were checked on Idris 0.8.0. They matter in docs, exemplars and tes
 - `area 3 -4` is a subtraction: write `area 3 (-4)`.
 - A lower-case name in a type signature that is not defined is an implicit argument, so a misspelled type such as `integer` gives a confusing error.
   A lower-case constant used in a type is taken as a new variable, too: start its name with a capital letter, or qualify it.
+- `>>` needs a first step with the result `()`: write `>>= \_ =>` after any other.
 - `export` hides the definition of a function from the type checker in other modules, and the constructors of a type; `public export` shows them.
 - `Data.SortedMap` and `Data.SortedSet` are in `base`; `System.Random` is in `contrib`.
 
@@ -112,6 +113,9 @@ It writes `results.json` **version 1**: one status for the whole run, and one me
 - **A hole that is reached stops the whole program**: the run is a `fail`, and the message starts with `Encountered unimplemented hole Lasagna.preparationTime_rhs`.
   `test "..." (assertEq actual expected)` evaluates `actual` while the list of tests is being built, so one hole hides every result.
   The tests of concept exercises use a helper with a `Lazy` argument instead, `testEq` in `lasagna`, so that the results of the tasks before the hole are shown.
+  For an action, `testIO` in `election-day` does the same.
+- **The tests cannot supply input or capture output**, so functions in `IO` that speak or listen take the actions to use as arguments, as in `riddle-guardian`.
+- What a module hides can be tested with a `failing` block, as in `secure-treasure-chest`, the only exercise whose stub gives `error`: its first task is to choose the modifiers.
 
 ## Writing Markdown docs
 

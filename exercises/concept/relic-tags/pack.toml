@@ -1,0 +1,10 @@
+[custom.all.relic-tags]
+type = "local"
+path = "."
+ipkg = "relic-tags.ipkg"
+test = "test/test.ipkg"
+
+[custom.all.relic-tags-test]
+type = "local"
+path = "test"
+ipkg = "test.ipkg"

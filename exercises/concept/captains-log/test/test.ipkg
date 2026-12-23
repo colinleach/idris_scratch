@@ -1,0 +1,6 @@
+package captains-log-test
+depends = captains-log
+  , tester
+main = Main
+executable = "captains-log-test"
+sourcedir = "src"

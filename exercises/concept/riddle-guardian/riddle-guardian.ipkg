@@ -1,0 +1,4 @@
+package riddle-guardian
+depends = contrib
+modules = RiddleGuardian
+sourcedir = "src"

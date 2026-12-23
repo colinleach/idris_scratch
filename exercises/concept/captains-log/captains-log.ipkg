@@ -1,0 +1,4 @@
+package captains-log
+depends = contrib
+modules = CaptainsLog
+sourcedir = "src"

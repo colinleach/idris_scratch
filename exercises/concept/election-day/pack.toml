@@ -1,0 +1,10 @@
+[custom.all.election-day]
+type = "local"
+path = "."
+ipkg = "election-day.ipkg"
+test = "test/test.ipkg"
+
+[custom.all.election-day-test]
+type = "local"
+path = "test"
+ipkg = "test.ipkg"

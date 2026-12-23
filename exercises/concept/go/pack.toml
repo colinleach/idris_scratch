@@ -1,0 +1,10 @@
+[custom.all.go]
+type = "local"
+path = "."
+ipkg = "go.ipkg"
+test = "test/test.ipkg"
+
+[custom.all.go-test]
+type = "local"
+path = "test"
+ipkg = "test.ipkg"

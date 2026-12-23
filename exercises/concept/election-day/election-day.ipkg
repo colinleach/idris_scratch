@@ -1,0 +1,4 @@
+package election-day
+depends = contrib
+modules = ElectionDay
+sourcedir = "src"

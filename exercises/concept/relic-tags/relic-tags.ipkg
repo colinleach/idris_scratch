@@ -1,0 +1,4 @@
+package relic-tags
+depends = contrib
+modules = RelicTags
+sourcedir = "src"

@@ -1,0 +1,6 @@
+package riddle-guardian-test
+depends = riddle-guardian
+  , tester
+main = Main
+executable = "riddle-guardian-test"
+sourcedir = "src"

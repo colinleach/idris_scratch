@@ -1,0 +1,6 @@
+package election-day-test
+depends = election-day
+  , tester
+main = Main
+executable = "election-day-test"
+sourcedir = "src"
