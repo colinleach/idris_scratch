@@ -9,7 +9,7 @@ Pale green boxes have the concept's docs written, bright green boxes have the ex
 The diagram is generated from `LEARNING_PATH_ROADMAP.md`, which is the source of truth, by the `flowchart` Claude Code skill.
 Don't edit it by hand.
 
-Docs-only concepts have no exercise, so they don't appear, and arrows from them are left out: `interactive-editing`, `views`.
+Docs-only concepts have no exercise, so they don't appear, and arrows from them are left out: `monad-transformers`, `arrays`, `interactive-editing`, `views`.
 
 ```mermaid
 graph TD

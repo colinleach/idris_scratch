@@ -174,14 +174,46 @@ repeat' (S k) action = do
 
 Idris has no special syntax for this function, because it needs none.
 
-## More
+## Files
+
+[`System.File`][ref-api-file] reads and writes files.
+A file may be missing, or may not be yours to read, so the result is an [`Either`][concept-either] with a `FileError`:
+
+```idris
+import System.File
+
+showFile : String -> IO ()
+showFile path = do
+  Right text <- readFile path
+    | Left error => putStrLn "Cannot read \{path}: \{show error}"
+  putStr text
+```
+
+```idris
+:exec showFile "missing.txt" -- => Cannot read missing.txt: File Not Found
+```
+
+The line that starts with `|` says what to do when the pattern before it does not fit.
+
+`writeFile path text` replaces the content of a file, and `appendFile path text` adds to its end.
+Their result is an `Either FileError ()`, which has to be handled too:
+
+```idris
+save : String -> IO ()
+save text = do
+  Right () <- writeFile "notes.txt" text
+    | Left error => printLn error
+  putStrLn "saved"
+```
+
+## The rest of the system
 
 [`System`][ref-api-system] has actions for the program's arguments, for waiting, and for ending the program.
-`System.File` reads and writes files, with results such as `Either FileError String`, since files can be missing.
-This syllabus does not cover files.
 
+[concept-either]: https://exercism.org/tracks/idris/concepts/either
 [concept-monads]: https://exercism.org/tracks/idris/concepts/monads
 [concept-totality]: https://exercism.org/tracks/idris/concepts/totality
+[ref-api-file]: https://idris-lang.github.io/Idris2/base/docs/System.File.ReadWrite.html
 [ref-api-system]: https://idris-lang.github.io/Idris2/base/docs/System.html
 [ref-docs-io]: https://idris2.readthedocs.io/en/latest/tutorial/typesfuns.html#i-o
 [wiki-pure]: https://en.wikipedia.org/wiki/Pure_function

@@ -95,6 +95,8 @@ To return a linear value together with an ordinary one, use a type of your own, 
 
 A linear function type is written like the one of `visit`, with the quantity in the argument: `(1 ticket : Ticket) -> a`.
 
+Arrays that can be changed inside a pure function are another use, in the [Arrays concept][concept-arrays].
+
 The module `Data.Linear`, in the package `linear`, has more tools.
 The test runner of this track does not use that package.
 
@@ -142,6 +144,7 @@ Matching on it is not possible either, except where only one constructor could f
 Rust has a related idea, in which a value has one owner, and cannot be used after it has been moved.
 There, a value may be dropped without being used; a linear value in Idris may not.
 
+[concept-arrays]: https://exercism.org/tracks/idris/concepts/arrays
 [concept-implicit-arguments]: https://exercism.org/tracks/idris/concepts/implicit-arguments
 [concept-modules]: https://exercism.org/tracks/idris/concepts/modules
 [concept-proof-arguments]: https://exercism.org/tracks/idris/concepts/proof-arguments

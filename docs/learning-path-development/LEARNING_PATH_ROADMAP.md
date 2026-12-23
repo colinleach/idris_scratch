@@ -31,13 +31,19 @@ Claude made these choices on 2026-12-23, when the user asked for the syllabus to
 None is hard to change before the exercises are written.
 
 - **Start of the syllabus**: a single line, `basics`, `booleans`, `numbers`, then `conditionals`, as on the user's OCaml, Ballerina, Free Pascal, D and Fortran tracks.
-- **Size**: 52 concepts with an exercise, and 2 that are docs only.
+- **Size**: 52 concepts with an exercise, and 4 that are docs only.
   This is larger than the user's other tracks, because of the 8 concepts about dependent types.
 - **Two new stories**: *Harvest Festival* for `monoids`, and *Cloakroom* for `quantities`.
   No existing story was found for either.
 - **Lean's stories**: eleven exercises come from the Lean track, where they are chapters of one long adventure.
   Each needs a new opening that stands alone.
-- **Left out**: exceptions and files, `Control.App`, the foreign function interface, arrays, concurrency, elaborator reflection, and monad transformers.
+- **Left out**, with the reasons:
+  - *Foreign function interface*: it is mostly about C or Scheme, depends on the backend, and is hard to test in the runner.
+  - *Concurrency*: `System.Concurrency` is low-level, its support differs between backends, and tests could be unreliable.
+  - *Exceptions*: errors are values, which `either`, `applicatives`, `monads` and `monad-transformers` cover.
+    `Control.App` has exceptions, but is a whole system of its own.
+  - *Files*: a section in `io` covers them, since tests would need files on disk.
+  - *Elaborator reflection*: too advanced, apart from deriving `Show`, in `interfaces`.
 
 ## Concepts
 
@@ -329,6 +335,13 @@ Whether its exercise is written too is recorded in `config.json`, and shown in `
 - **Teaches**: `Control.Monad.State`, `State`, `get`, `put` and `modify`, `runState`, `evalState` and `execState`, and `traverse` with state.
 - **Concept Exercise**: *Relic Tags* (`relic-tags`, existing story, from `lean/relic-tags`): number finds with a stamp that moves on by itself.
 
+### `monad-transformers` ✅
+
+- **Prerequisites**: `state`, `io`
+- **Teaches**: `StateT` around `IO` and `Either`, `runStateT`, `lift`, `EitherT` with `throwE` and `catchE`, and how the order of the layers changes the result of an error.
+  `about.md` also covers `MonadState` and `MonadError`, the other transformers, and when not to use one.
+- **Concept Exercise**: None: docs only
+
 ### `laziness` ✅
 
 - **Prerequisites**: `recursive-types`, `generics`, `natural-numbers`
@@ -406,6 +419,14 @@ Whether its exercise is written too is recorded in `config.json`, and shown in `
 - **Teaches**: The quantities `0`, `1` and unrestricted, erased arguments, linear arguments used exactly once, linear functions in types, and the errors for using a value too often or not at all.
   `about.md` also covers erasure of implicit arguments, resource protocols, `LPair`, and `Data.Linear`.
 - **Concept Exercise**: *Cloakroom* (`cloakroom`, new story): run a cloakroom where no ticket can be lost or used twice.
+
+### `arrays` ✅
+
+- **Prerequisites**: `quantities`, `mutable-references`
+- **Teaches**: `IOArray` in short, and `LinArray` from `contrib` in detail: why arrays are linear, `newArray`, `write`, `mread` and `toIArray`, helper functions, and loops.
+  `about.md` also covers counting, a sieve, the usual error messages and what they mean, looking at quantities with a hole, and how an array can leak out of `newArray`.
+- **Concept Exercise**: None: docs only
+- **Note**: Students have found linear arrays hard to learn, so the docs are longer than most (the user, 2026-12-23).
 
 ### `interactive-editing` ✅
 

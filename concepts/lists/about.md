@@ -130,10 +130,13 @@ There is no `xs[3]`.
 If you find that you need one, look for a way to go through the list from the start instead.
 For a collection with a known length and safe indexing, see the [Vectors][concept-vectors] and [Fin][concept-fin] concepts.
 
+The [Arrays concept][concept-arrays] covers real arrays, which are rarely needed in Idris.
+
 ## Working through a list
 
 To do something with every element, write a [recursive function][concept-recursion], or use [`map` and `filter`][concept-higher-order-functions].
 
+[concept-arrays]: https://exercism.org/tracks/idris/concepts/arrays
 [concept-fin]: https://exercism.org/tracks/idris/concepts/fin
 [concept-higher-order-functions]: https://exercism.org/tracks/idris/concepts/higher-order-functions
 [concept-proof-arguments]: https://exercism.org/tracks/idris/concepts/proof-arguments

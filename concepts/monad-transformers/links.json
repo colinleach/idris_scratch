@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://idris-lang.github.io/Idris2/base/docs/Control.Monad.State.State.html",
+    "description": "Control.Monad.State.State, which defines StateT"
+  },
+  {
+    "url": "https://idris-lang.github.io/Idris2/base/docs/Control.Monad.Error.Either.html",
+    "description": "Control.Monad.Error.Either, which defines EitherT"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Monad_transformer",
+    "description": "Monad transformer, on Wikipedia"
+  }
+]

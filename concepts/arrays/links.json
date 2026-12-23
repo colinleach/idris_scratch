@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://idris-lang.github.io/Idris2/contrib/docs/Data.Linear.Array.html",
+    "description": "Data.Linear.Array, the library module"
+  },
+  {
+    "url": "https://idris-lang.github.io/Idris2/base/docs/Data.IOArray.html",
+    "description": "Data.IOArray, the library module"
+  },
+  {
+    "url": "https://idris2.readthedocs.io/en/latest/tutorial/multiplicities.html#linearity",
+    "description": "Linearity, in A Crash Course in Idris 2"
+  }
+]

@@ -128,12 +128,15 @@ execState [1, 2, 3] swapTop -- => [2, 1, 3]
 
 If the state has several parts, use a [record][concept-records], and change one field with `modify { field := value }`.
 
+To use a state together with `IO` or with errors, see the [Monad Transformers concept][concept-monad-transformers].
+
 ## State or a reference?
 
 An [`IORef`][concept-mutable-references] changes a place in memory, and needs `IO`.
 `State` only looks like it, and can be used and tested like any other pure code.
 
 [concept-folds]: https://exercism.org/tracks/idris/concepts/folds
+[concept-monad-transformers]: https://exercism.org/tracks/idris/concepts/monad-transformers
 [concept-monads]: https://exercism.org/tracks/idris/concepts/monads
 [concept-mutable-references]: https://exercism.org/tracks/idris/concepts/mutable-references
 [concept-records]: https://exercism.org/tracks/idris/concepts/records

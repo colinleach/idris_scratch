@@ -99,6 +99,8 @@ Each call of `makeCounter` makes a separate counter.
 
 `_ <- next` carries out an action and ignores its result.
 
+For a whole row of changing values, see the [Arrays concept][concept-arrays].
+
 ## Do you need one?
 
 In a language with loops, a changing variable is the usual way to add up a list.
@@ -120,6 +122,7 @@ Try these first:
 
 References are worth it when different parts of an interactive program share something that changes, or when an outside library calls back into your code.
 
+[concept-arrays]: https://exercism.org/tracks/idris/concepts/arrays
 [concept-folds]: https://exercism.org/tracks/idris/concepts/folds
 [concept-io]: https://exercism.org/tracks/idris/concepts/io
 [concept-recursion]: https://exercism.org/tracks/idris/concepts/recursion

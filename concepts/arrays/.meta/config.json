@@ -1,0 +1,7 @@
+{
+  "blurb": "Rows of values that can be changed in place: in IO, and in pure functions with linear arrays.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

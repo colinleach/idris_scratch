@@ -1,0 +1,7 @@
+{
+  "blurb": "Combining the abilities of several monads, such as a state together with IO or with errors.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

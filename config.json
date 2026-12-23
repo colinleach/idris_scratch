@@ -729,6 +729,11 @@
       "name": "State"
     },
     {
+      "uuid": "d7b6e328-a12f-43d4-a9e9-8a52ae9d3e56",
+      "slug": "monad-transformers",
+      "name": "Monad Transformers"
+    },
+    {
       "uuid": "bc4de868-de6d-4fb4-a600-7b500f74b186",
       "slug": "laziness",
       "name": "Laziness"
@@ -782,6 +787,11 @@
       "uuid": "8eb2d193-5e9e-40e4-a67d-4ffb061001d4",
       "slug": "quantities",
       "name": "Quantities"
+    },
+    {
+      "uuid": "dd5db6d1-ee11-4fbc-b5de-16270cb66f83",
+      "slug": "arrays",
+      "name": "Arrays"
     },
     {
       "uuid": "893c145d-2536-4b78-a9a1-43b1086f9bbe",
