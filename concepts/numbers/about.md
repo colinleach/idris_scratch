@@ -83,7 +83,7 @@ mod (-7) 2 -- => 1
 In Java and JavaScript, `-7 % 2` is `-1`, while in Python it is `1`.
 When the divisor is negative, Python differs as well: `7 % -2` is `-1` there, and `mod 7 (-2)` is `1` here.
 
-Dividing an `Integer` by zero stops the program with an error.
+Dividing an `Integer` by zero stops the program with an error, while the REPL shows an expression that is not finished.
 Dividing a `Double` by zero gives infinity, or "not a number" for `0 / 0`.
 
 ### `Nat` and subtraction

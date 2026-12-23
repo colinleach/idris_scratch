@@ -19,7 +19,7 @@ toLower 'X' -- => 'x'
 
 For strings, `toUpper` and `toLower` need `import Data.String`, but for characters they do not.
 
-These functions know only the ASCII characters, so `isAlpha 'é'` is `False`.
+These functions know only the ASCII letters, so `isAlpha 'é'` is `False`.
 
 `==`, `<=` and the other comparisons work on characters too, in the order of their codes:
 

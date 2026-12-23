@@ -45,6 +45,8 @@ lengths [] = []
 lengths (word :: words) = length word :: lengths words
 ```
 
+Function calls come first, so no parentheses are needed around `length word`.
+
 ```idris
 lengths ["fig", "banana", "kiwi"] -- => [3, 6, 4]
 ```

@@ -13,7 +13,7 @@
 
 ## 2. Convert a coordinate
 
-- `substr`, from the [Strings concept][concept-strings], takes a part of a string.
+- `substr`, from the [Strings concept][concept-strings], takes a part of a string, and needs no import.
 - A comma between the two parts, inside parentheses, makes a pair.
 
 ## 3. Compare two entries

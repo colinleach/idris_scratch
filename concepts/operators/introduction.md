@@ -23,6 +23,7 @@ The first line is compulsory, and says how to read an expression without parenth
 - `infix` does not group at all, so `a == b == c` is an error;
 - the number is the *precedence*, where a higher number binds more tightly: `*` has 9, `+` has 8, and `==` has 6;
 - `export` lets other modules use the operator in this way.
+  The function needs an `export` of its own, if other modules should call it.
 
 ## Arithmetic for your own type
 

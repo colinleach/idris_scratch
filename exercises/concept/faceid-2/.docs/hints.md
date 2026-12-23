@@ -19,7 +19,7 @@
 ## 3. Open the door
 
 - `enter` needs two proofs, so there are two comparisons, and each `Yes` has one of the proofs.
-- Take both faces apart with a pattern first, so that Idris can see what their parts are.
+- It may help to take both faces apart with a pattern first, to have names for their parts.
 - The [Proof Arguments concept][concept-proof-arguments] shows how Idris finds a proof by itself.
 
 ## 4. Check a code

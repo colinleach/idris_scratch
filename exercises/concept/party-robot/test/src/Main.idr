@@ -19,7 +19,7 @@ tests =
   , testEq "1. welcome a guest with two names"          (welcome "Xuan Jing") "Welcome to my party, Xuan Jing!"
   , testEq "2. birthday of a grown-up"                  (happyBirthday "Frank" 58) "Happy birthday Frank! You are now 58 years old!"
   , testEq "2. birthday of a child"                     (happyBirthday "Qwerty" 9) "Happy birthday Qwerty! You are now 9 years old!"
-  , testEq "3. short name and small table number"       (guestLine "Frank" 27) "Frank       |  27"
+  , testEq "3. short name and small table number"        (guestLine "Frank" 27) "Frank       |  27"
   , testEq "3. table number of one digit"               (guestLine "Christiane" 4) "Christiane  |   4"
   , testEq "3. name and number that fill their columns" (guestLine "Maximilianus" 1234) "Maximilianus|1234"
   , testEq "4. directions to a table with two digits"

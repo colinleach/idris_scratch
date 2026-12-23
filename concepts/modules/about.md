@@ -91,7 +91,7 @@ A type whose constructors are hidden is an [*abstract type*][wiki-adt].
 Other modules can hold and pass on its values, but only your functions can make them or look inside:
 
 ```idris
-namespace Counter
+namespace Clicker
   export
   data Counter = MkCounter Nat
 
@@ -116,7 +116,7 @@ Outside, there is no way to set the counter back, or to make one that starts at 
 
 ```idris
 cheat : Counter
-cheat = MkCounter 100 -- Error: Name Main.Counter.MkCounter is private.
+cheat = MkCounter 100 -- Error: Name Main.Clicker.MkCounter is private.
 ```
 
 You can also change how a counter is stored later, without breaking any code that uses it.

@@ -89,6 +89,7 @@ Define the function `rainyEvening`, of type `Nat -> Nat -> Couple`.
 It takes the numbers of the two hooks on which the coats of a couple hang at first.
 The two coats are handed in, and then both are moved to the dry rail.
 The result is the couple with the new tickets.
+Use `handInBoth`.
 
 ```idris
 rainyEvening 7 8 -- => MkCouple (MkTicket 107) (MkTicket 108)

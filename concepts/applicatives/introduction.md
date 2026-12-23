@@ -50,7 +50,7 @@ The first example shows where it comes from.
 `half 6` is `Just 3`, so `(+) <$> half 6` is `Just (3 +)`: a function that still needs one number, inside a `Just`.
 Then `<*>` applies that function to the `4` in `Just 4`.
 
-An implementation needs a clause for every combination of the two arguments.
+An implementation has to cover every combination of the two arguments.
 This is what `<*>` does for a type like `Maybe`, with other names:
 
 ```idris

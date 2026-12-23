@@ -63,6 +63,8 @@ any (> 5) [3, 8] -- => True
 all (> 5) [3, 8] -- => False
 ```
 
+For an empty list, `any` gives `False`, and `all` gives `True`.
+
 `find`, from `Data.List`, returns the first element that fits, in a `Maybe`:
 
 ```idris

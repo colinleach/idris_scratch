@@ -121,6 +121,12 @@ If you test with `isJust` and then need the value, use pattern matching instead,
 half 10 == Just 5 -- => True
 ```
 
+`<` and `>` work in the same way, and `Nothing` is smaller than any `Just`:
+
+```idris
+Nothing < Just 0 -- => True
+```
+
 ## Several steps
 
 A function that takes two `Maybe` values can match on both:

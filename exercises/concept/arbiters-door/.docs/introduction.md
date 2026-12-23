@@ -71,6 +71,6 @@ plusZero' (S k) = rewrite plusZero' k in Refl
 ```idris
 import Data.Vect
 
-addNothing : {n : Nat} -> Vect n a -> Vect (n + 0) a
+addNothing : Vect n a -> Vect (n + 0) a
 addNothing xs = rewrite plusZero n in xs
 ```

@@ -135,7 +135,11 @@ drop 2 rgb -- => [0]
 insertAt 1 9 rgb -- => [255, 9, 128, 0]
 deleteAt 0 rgb -- => [128, 0]
 last rgb -- => 0
+init rgb -- => [255, 128]
+snoc rgb 9 -- => [255, 128, 0, 9]
 ```
+
+`init` leaves out the last element, and `snoc` adds one at the end, which is `::` from the other side.
 
 The type of `take` is `(n : Nat) -> Vect (n + m) a -> Vect n a`.
 So there have to be at least `n` elements, and `take 5 rgb` is an error.

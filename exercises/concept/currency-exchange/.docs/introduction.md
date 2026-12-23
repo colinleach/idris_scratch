@@ -89,4 +89,4 @@ ceiling 3.2 -- => 4.0
 
 You will also meet `Nat`, the type of whole numbers that are never negative.
 Its values are written like any other whole number, and `cast` converts them too.
-`-` does not work on a `Nat`: use `minus`, as in `minus 7 3`, which stops at `0`.
+`-` does not work on a `Nat`: use `minus`, which stops at `0`, so `minus 3 7` is `0`.

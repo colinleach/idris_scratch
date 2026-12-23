@@ -78,9 +78,9 @@ An action can hold on to a reference that nobody else can reach:
 makeCounter : IO (IO Integer)
 makeCounter = do
   ref <- newIORef 0
-  pure $ do
+  pure (do
     modifyIORef ref (+ 1)
-    readIORef ref
+    readIORef ref)
 
 useCounter : IO ()
 useCounter = do
@@ -110,7 +110,7 @@ In Idris it would work, but would be longer, slower to understand, and stuck in 
 sumWithRef : List Integer -> IO Integer
 sumWithRef numbers = do
   sum <- newIORef 0
-  for_ numbers $ \n => modifyIORef sum (+ n)
+  for_ numbers (\n => modifyIORef sum (+ n))
   readIORef sum
 ```
 

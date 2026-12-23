@@ -133,7 +133,7 @@ askUntil password = do
 
 ## Keep actions at the edge
 
-There is no function that turns an `IO String` into a `String`.
+There is no safe function that turns an `IO String` into a `String`.
 Everything that uses the result of an action is an action itself.
 
 This has an advantage: the type of a function shows whether it can have effects.
@@ -212,12 +212,14 @@ save text = do
 
 [`System`][ref-api-system] has actions for the program's arguments, for waiting, and for ending the program.
 
+Random numbers come from `IO` as well, as in the [Randomness concept][concept-randomness].
 To combine `IO` with another ability, such as state, see the [Monad Transformers concept][concept-monad-transformers].
 
 [concept-either]: https://exercism.org/tracks/idris/concepts/either
 [concept-monad-transformers]: https://exercism.org/tracks/idris/concepts/monad-transformers
 [concept-monads]: https://exercism.org/tracks/idris/concepts/monads
 [concept-natural-numbers]: https://exercism.org/tracks/idris/concepts/natural-numbers
+[concept-randomness]: https://exercism.org/tracks/idris/concepts/randomness
 [concept-totality]: https://exercism.org/tracks/idris/concepts/totality
 [ref-api-file]: https://idris-lang.github.io/Idris2/base/docs/System.File.ReadWrite.html
 [ref-api-system]: https://idris-lang.github.io/Idris2/base/docs/System.html

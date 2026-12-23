@@ -605,7 +605,7 @@ The results in the rows for reviewers are as they reported them.
 
 ## Decisions
 
-On 2026-12-23, the user decided to apply the Must Fix items and all Suggestions, but not the Nits.
+On 2026-12-23, the user decided to apply the Must Fix items and all Suggestions, and later the Nits too.
 
 Applied on the same day:
 
@@ -626,4 +626,11 @@ The user decided on the larger changes separately, on the same day:
 - `arrays` keeps the sieve in `about.md`.
 
 In `config.json`, the key feature "Multithreaded" became "Total functions", since six features are needed, and "Type classes" became "Interfaces".
-The Nits are not applied, except for a few that fitted into a sentence that a Suggestion changed, such as `'` in names.
+
+The Nits are applied, except for these:
+
+- `dependent-pairs` keeps `fin` as its prerequisite, although it does not use it.
+  This is a decision in the exercise's `design.md`: `fin` is the easier way to use a length, so it comes first.
+- Nits that only describe an exercise, and ask for no change, or for a new design: the one-line tasks of `tracks-on-tracks-on-tracks`, the nested tuples and the likeness to `fizzBuzz` in `tisbury-treasure-hunt`, the nine equations in `faceid-2`, and the lack of implicit type variables in `lillys-lasagna-leftovers`.
+
+The test of `captains-log` for a range that is too long by one now finds it in more than 99% of runs, with 45000 numbers instead of 2000.

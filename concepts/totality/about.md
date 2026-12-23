@@ -3,7 +3,7 @@
 A function is [*total*][wiki-total] if it gives an answer for every possible argument.
 That takes two things:
 
-1. it is *covering*: some clause fits every argument;
+1. it is *covering*: for every argument, some equation fits;
 2. it is *terminating*: it always finishes.
 
 Idris checks the first for every function, as you know from [pattern matching][concept-pattern-matching].
@@ -37,7 +37,7 @@ And it is right: `countDown (-1)` never reaches `0`.
 ## How Idris decides
 
 No program can tell for *every* function whether it finishes, which is the famous [halting problem][wiki-halting].
-So Idris follows a simple rule: in every recursive call, some argument must be a *smaller part* of what was matched.
+So Idris follows a rule, which is roughly this: in every recursive call, some argument must be a *smaller part* of what was matched.
 
 - In `sumTo (S k)`, `k` is a part of `S k`.
 - For a list `x :: xs`, `xs` is a part of it.

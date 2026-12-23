@@ -12,6 +12,8 @@ Both ends are included, and a second value sets the step:
 [1, 3..9] -- => [1, 3, 5, 7, 9]
 ```
 
+If the end is smaller than the start, the range counts down, so `[1..0]` is `[1, 0]`, and not empty.
+
 ### Comprehensions
 
 A *list comprehension* describes a list by how its elements are made:

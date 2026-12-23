@@ -121,9 +121,9 @@ Adder : Nat -> Type
 Adder Z = Integer
 Adder (S k) = Integer -> Adder k
 
-addAll : (count : Nat) -> (total' : Integer) -> Adder count
-addAll Z total' = total'
-addAll (S k) total' = \n => addAll k (total' + n)
+addAll : (count : Nat) -> (soFar : Integer) -> Adder count
+addAll Z soFar = soFar
+addAll (S k) soFar = \n => addAll k (soFar + n)
 ```
 
 ```idris

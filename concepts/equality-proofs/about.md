@@ -144,7 +144,7 @@ Now it can be told:
 import Data.Nat
 import Data.Vect
 
-flipped : {n, m : Nat} -> Vect n a -> Vect m a -> Vect (m + n) a
+flipped : Vect n a -> Vect m a -> Vect (m + n) a
 flipped xs ys = rewrite plusCommutative m n in xs ++ ys
 ```
 

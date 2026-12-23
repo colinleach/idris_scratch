@@ -5,7 +5,7 @@ A pure function can take the old value as an extra argument, and return the new 
 
 ```idris
 nextId : Nat -> (Nat, String)
-nextId n = (S n, "id-\{show n}")
+nextId n = (n + 1, "id-\{show n}")
 
 twoIds : Nat -> (Nat, (String, String))
 twoIds n =
@@ -23,7 +23,7 @@ import Control.Monad.State
 freshId : State Nat String
 freshId = do
   n <- get
-  put (S n)
+  put (n + 1)
   pure "id-\{show n}"
 
 twoFresh : State Nat (String, String)

@@ -66,7 +66,7 @@ Both are in the [Conditionals concept][concept-conditionals].
 ## Only `Bool` will do
 
 `&&`, `||` and `not` work only on `Bool`.
-Numbers, strings and lists do not count as true or false, as they do in Python and JavaScript:
+Numbers and strings do not count as true or false, as they do in Python and JavaScript:
 
 ```idris
 oops : Bool

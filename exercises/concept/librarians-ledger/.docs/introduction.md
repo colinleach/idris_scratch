@@ -52,7 +52,6 @@ sumAndCount [3, 4, 5] -- => (12, 3)
 ```
 
 `sumAndCount` has no parameter on the left, because `foldl step (0, 0)` is a function that waits for the list.
-`where` holds definitions that only the function above it can use.
 
 ### `foldr`
 

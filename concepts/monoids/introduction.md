@@ -37,6 +37,8 @@ MkStats 2 10 <+> MkStats 3 7 -- => MkStats 5 10
 MkStats 2 10 <+> neutral -- => MkStats 2 10
 ```
 
+Beside an operator, patterns such as `MkStats c l` need no parentheses.
+
 The grouping should not matter: `(a <+> b) <+> c` has to equal `a <+> (b <+> c)`.
 
 ## Combining a whole list

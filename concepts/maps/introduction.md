@@ -24,7 +24,7 @@ values prices -- => [5, 4, 3]
 kvList prices -- => [("cocoa", 5), ("coffee", 4), ("tea", 3)]
 ```
 
-The keys are always in order.
+The keys are always in order, so their type must be one that can be compared with `<`.
 
 At the REPL, `prices` alone shows how the map is built inside, so use `kvList` to look at a map.
 

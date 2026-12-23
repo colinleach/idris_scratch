@@ -69,4 +69,4 @@ DecEq Face where
 `No` needs a function that takes a proof of `Round = Square`.
 There is no such proof, so the function has no case to deal with, and `\case Refl impossible` says just that.
 
-A wrong `==` compiles, but a wrong `decEq` does not.
+A wrong `==` compiles, but a `decEq` with a wrong `Yes` or `No` does not.

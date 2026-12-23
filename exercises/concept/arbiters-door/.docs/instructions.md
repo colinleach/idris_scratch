@@ -29,6 +29,7 @@ marks 0 _ = []
 marks (S count) mark = mark :: marks count mark
 ```
 
+`public export` lets the tests use the definitions, as well as the types.
 Leave them, and the types of the claims, as they are.
 
 If you load your module in the REPL and type the name of a proof, you see `Refl`, which is the only constructor of a proof of this kind.

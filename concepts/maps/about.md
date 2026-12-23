@@ -144,10 +144,12 @@ kvList (mergeWith (+) prices (fromList [("tea", 1), ("milk", 2)])) -- => [("coco
 Finding a key in a map takes a few steps, even among thousands, because the map is a balanced tree.
 In a list of pairs, every pair may have to be looked at.
 For a handful of fixed keys, a [record][concept-records] is better still: the compiler knows that every key is there.
+If only the keys matter, and not the values, use a [set][concept-sets].
 
 [concept-folds]: https://exercism.org/tracks/idris/concepts/folds
 [concept-function-composition]: https://exercism.org/tracks/idris/concepts/function-composition
 [concept-maybe]: https://exercism.org/tracks/idris/concepts/maybe
 [concept-ordering]: https://exercism.org/tracks/idris/concepts/ordering
 [concept-records]: https://exercism.org/tracks/idris/concepts/records
+[concept-sets]: https://exercism.org/tracks/idris/concepts/sets
 [ref-api-sortedmap]: https://idris-lang.github.io/Idris2/base/docs/Data.SortedMap.html

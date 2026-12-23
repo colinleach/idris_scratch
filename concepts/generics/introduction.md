@@ -61,12 +61,10 @@ contents (Delayed 3 "books") -- => Just "books"
 A function can change what is inside, and so the type:
 
 ```idris
-convert : (a -> b) -> Delivery a -> Delivery b
-convert f (Arrived item) = Arrived (f item)
-convert f (Delayed days item) = Delayed days (f item)
-convert _ Lost = Lost
+both : (a -> b) -> (a, a) -> (b, b)
+both f (x, y) = (f x, f y)
 ```
 
 ```idris
-convert show (Arrived 42) -- => Arrived "42"
+both show (1, 2) -- => ("1", "2")
 ```

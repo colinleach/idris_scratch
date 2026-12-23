@@ -13,7 +13,7 @@ It was started on 2026-12-23.
   The user has reviewed `lasagna`, and accepted it for now; the others are not reviewed by a person yet.
   Claude reviewed all of them on 2026-12-23, with small deliberate errors in the exemplars to test the tests, and applied the findings.
 - Nine agents reviewed the whole syllabus on 2026-12-23, eight of them as students; `syllabus-review.md` has their findings.
-  The Must Fix items and the Suggestions are applied.
+  The findings are applied, except for a few that the report lists under *Decisions*.
 - On 2026-12-23, every example in the docs passed `bin/check-concept-docs`, both locally and with `--docker`, and every link passed `bin/check-links`.
   The docs have not been read by a person yet.
 
@@ -29,7 +29,7 @@ It was started on 2026-12-23.
 - **Changes to the original stories** (2026-12-23, by Claude): each exercise's `.meta/design.md` lists them, under *Notes for maintainers*.
   The largest are the new names `Good`, `Unsure` and `Bad` in `valentines-day`, since Idris's prelude already has `Yes`, `No` and `Maybe`, and a distance in whole meters in `party-robot`.
 - **`testEq` in the tests of concept exercises** (2026-12-23, by Claude): it delays each test, so that a hole does not hide the results of the tasks before it.
-- **Findings of the student review** (2026-12-23, by the user): apply the Must Fix items and all Suggestions, but not the Nits.
+- **Findings of the student review** (2026-12-23, by the user): apply the Must Fix items and all Suggestions, and later the Nits too.
   Of the larger changes, `secrets` gets a sixth task, while `bottomless-stair` keeps all its tasks, and `arrays` keeps the sieve.
 
 ## The test runner
@@ -47,7 +47,6 @@ Checked on 2026-12-23 against the `exercism/idris-test-runner` image (Idris 0.8.
 - **Holes inside proofs**: the tests of `arbiters-door` find a proof that is a hole, but not a hole inside `cong`, `sym` or `trans`, as in `cong S ?rest`, because the proofs there are erased.
 - **The test runner** (needed before going live, confirmed by the user on 2026-12-23): students need a result for each test, and a `task_id`.
   This needs version 3 of the results, so a change to `exercism/idris-test-runner`, and perhaps to `tester`.
-- **Nits from the student review**: those in `syllabus-review.md` are not applied.
 - **Hidden definitions in `secure-treasure-chest`**: the tests find a visible definition of `createChest`, but not of the other three functions, and the instructions say so.
 - No practice exercise has `practices` or `prerequisites`.
 - *Harvest Festival* and *Cloakroom* are new stories, so they need icons, as the Lean stories may too.

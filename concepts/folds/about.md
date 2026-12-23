@@ -127,17 +127,20 @@ Use these where they fit: a name says more than a lambda.
 ## No list, no result
 
 A fold always needs a first value.
-Sometimes there is no good one, such as for the largest element of an empty list.
+Sometimes there is no good one, such as for the longest word in an empty list.
 Then use the first element, and return a [`Maybe`][concept-maybe]:
 
 ```idris
-largest : List Integer -> Maybe Integer
-largest [] = Nothing
-largest (x :: xs) = Just (foldl max x xs)
+longest : List String -> Maybe String
+longest [] = Nothing
+longest (word :: words) = Just (foldl longer word words)
+  where
+    longer : String -> String -> String
+    longer a b = if length b > length a then b else a
 ```
 
 ```idris
-largest [3, 9, 4] -- => Just 9
+longest ["fig", "banana", "kiwi"] -- => Just "banana"
 ```
 
 ## Fold, `map` or recursion?
@@ -147,12 +150,13 @@ largest [3, 9, 4] -- => Just 9
 - If the function has to stop early, or looks at several elements at a time, write a recursive function.
 
 Folds are not only for lists.
-The types of `foldl` and `foldr` mention [`Foldable`][ref-api-foldable], an [interface][concept-interfaces] for everything that holds elements in some order, such as `Maybe` and vectors.
+The types of `foldl` and `foldr` mention [`Foldable`][ref-api-foldable], an [interface][concept-interfaces] for everything that holds elements in some order, such as `Maybe` and [vectors][concept-vectors].
 
 [concept-higher-order-functions]: https://exercism.org/tracks/idris/concepts/higher-order-functions
 [concept-interfaces]: https://exercism.org/tracks/idris/concepts/interfaces
 [concept-maybe]: https://exercism.org/tracks/idris/concepts/maybe
 [concept-recursion]: https://exercism.org/tracks/idris/concepts/recursion
 [concept-tuples]: https://exercism.org/tracks/idris/concepts/tuples
+[concept-vectors]: https://exercism.org/tracks/idris/concepts/vectors
 [ref-api-foldable]: https://idris-lang.github.io/Idris2/prelude/docs/Prelude.Interfaces.html#Prelude.Interfaces.Foldable
 [wiki-fold]: https://en.wikipedia.org/wiki/Fold_(higher-order_function)

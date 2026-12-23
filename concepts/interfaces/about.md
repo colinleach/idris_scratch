@@ -51,7 +51,7 @@ Describable Bool where
   size _ = 1
 ```
 
-Leaving out a method is an error.
+Leaving out a method is an error, unless it has a default definition, as shown below.
 
 ## Constraints
 
@@ -161,6 +161,8 @@ Describable a => Describable (List a) where
 describe [MkDog "Rex", MkDog "Fido"] -- => "a dog called Rex, then a dog called Fido, then nothing"
 ```
 
+`sum`, from the [Folds concept][concept-folds], adds up the numbers in a list.
+
 ## Interfaces that build on others
 
 An interface can demand another one:
@@ -213,6 +215,7 @@ show (Forward 3) -- => "Forward 3"
 
 `base` can derive `Show`, `Functor`, `Foldable` and `Traversable`, but not `Eq` or `Ord`.
 
+[concept-folds]: https://exercism.org/tracks/idris/concepts/folds
 [concept-operators]: https://exercism.org/tracks/idris/concepts/operators
 [concept-ordering]: https://exercism.org/tracks/idris/concepts/ordering
 [ref-api-deriving]: https://idris-lang.github.io/Idris2/base/docs/Deriving.Show.html

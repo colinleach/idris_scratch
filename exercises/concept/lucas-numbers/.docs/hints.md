@@ -2,7 +2,7 @@
 
 ## General
 
-- The library documentation describes more functions for streams, in [`Data.Stream`][ref-api-data-stream].
+- The library documentation describes `take`, `takeBefore`, `head` and `tail` in [the prelude][ref-api-prelude-types], and more functions for streams in [`Data.Stream`][ref-api-data-stream].
 - The [Streams concept][concept-streams] shows how to make a stream, and how to take elements from it.
 
 ## 1. Add up two numbers, again and again
@@ -34,3 +34,4 @@
 [concept-numbers]: https://exercism.org/tracks/idris/concepts/numbers
 [concept-streams]: https://exercism.org/tracks/idris/concepts/streams
 [ref-api-data-stream]: https://idris-lang.github.io/Idris2/base/docs/Data.Stream.html
+[ref-api-prelude-types]: https://idris-lang.github.io/Idris2/prelude/docs/Prelude.Types.html

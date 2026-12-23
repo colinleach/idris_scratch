@@ -17,7 +17,8 @@ randomPrice : IO Double
 randomPrice = randomRIO (0.5, 9.5)
 ```
 
-It works for only two types, `Double` and `Int32`, which holds whole numbers of 32 bits.
+It works for only two types, `Double` and `Int32`.
+An `Int32` is a whole number of 32 bits.
 Use `cast` or `show` to convert the result.
 
 `rollDie` is not a number, but an action that gives one.
@@ -42,8 +43,8 @@ It needs `import Data.List` as well:
 ```idris
 import Data.List
 
-randomColour : IO String
-randomColour = rndSelect ["red", "green", "blue"]
+randomColor : IO String
+randomColor = rndSelect ["red", "green", "blue"]
 ```
 
 The list must not be empty, and Idris checks this when it compiles, so the list has to be written out, or defined with `public export` or in the same file.

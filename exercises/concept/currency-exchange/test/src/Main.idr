@@ -27,6 +27,7 @@ tests =
   , testClose "1. exchange at a high rate"               (exchangeMoney 700000 10) 70000
   , testClose "1. exchange at a rate below one"          (exchangeMoney 100 0.25) 400
   , testClose "1. exchange an amount with a fraction"    (exchangeMoney 127.5 1.2) 106.25
+  , testClose "1. exchange at a rate with two decimals"  (exchangeMoney 127.5 1.25) 102
   , testClose "2. change after spending a little"        (getChange 463000 5000) 458000
   , testClose "2. change with a fraction"                (getChange 127.5 120) 7.5
   , testClose "2. no change after spending everything"   (getChange 1250 1250) 0
@@ -45,7 +46,7 @@ tests =
   , testEq    "6. value too small for one bill"          (exchangeableValue 100000 10.61 10 1000000) 0
   , testEq    "6. value at a rate below one"             (exchangeableValue 1500 0.1 10 100) 13600
   , testEq    "6. value with no fee"                     (exchangeableValue 100 0.5 0 20) 200
-  , testEq    "6. value just below another bill"        (exchangeableValue 124.9 1 25 10) 90
+  , testEq    "6. value just below another bill"         (exchangeableValue 124.9 1 25 10) 90
   ]
 
 export

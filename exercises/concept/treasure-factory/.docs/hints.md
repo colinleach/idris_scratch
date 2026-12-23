@@ -23,7 +23,7 @@
 
 ## 4. Sell a chest
 
-- The two parts of the chest belong into the string in the other order.
+- The two parts of the chest go into the string in the other order.
 
 ## 5. Describe any chest
 

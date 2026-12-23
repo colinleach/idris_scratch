@@ -54,6 +54,12 @@ dune.pages -- => 412
 The updates come first, in braces, with `:=`, and the record second.
 Several updates are separated by commas.
 
+The new value can be calculated from the old one:
+
+```idris
+{ pages := dune.pages + 10 } dune -- => MkBook "Dune" "Frank Herbert" 422
+```
+
 ### Records in records
 
 A field can be a record itself, and dots can follow each other:

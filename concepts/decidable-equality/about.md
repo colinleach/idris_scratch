@@ -92,7 +92,7 @@ mistake = Yes Refl -- Error: Mismatch between:
 There is no proof of `Round = Square`, so the function has no case to deal with.
 `\case Refl impossible` says just that.
 
-A wrong `==` compiles, but a wrong `decEq` does not.
+A wrong `==` compiles, but a `decEq` with a wrong `Yes` or `No` does not.
 
 ### Types with fields
 

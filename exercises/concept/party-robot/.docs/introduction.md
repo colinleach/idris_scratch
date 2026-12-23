@@ -31,6 +31,7 @@ If you forget it, the message is `Can't find an implementation for Interpolation
 ### Padding
 
 `padLeft` and `padRight`, from `Data.String`, add characters until a string has a given length.
+They take the length, the character and the string.
 The character to add goes in single quotes:
 
 ```idris
@@ -48,7 +49,7 @@ padRight 8 '.' "Tea" -- => "Tea....."
 The name says where the characters are added.
 A string that is already long enough does not change.
 
-`replicate` repeats a character:
+`replicate`, from the same module, repeats a character:
 
 ```idris
 replicate 5 '=' -- => "====="

@@ -75,7 +75,7 @@ starships = ["NCC-1228", "NCC-1476", "NCC-3978", "NCC-5011", "NCC-7039"]
 tests : List Test
 tests =
   [ testIO "1. every planetary class is possible, and no other" (different 2000 randomPlanetClass) planets
-  , testIO "2. registry numbers are right"         (firstWrong isRegistryNumber 2000 randomRegistryNumber) Nothing
+  , testIO "2. registry numbers are right"         (firstWrong isRegistryNumber 45000 randomRegistryNumber) Nothing
   , testIO "2. there are low registry numbers"     (sometimes (< "NCC-1100") 3000 randomRegistryNumber) True
   , testIO "2. there are high registry numbers"    (sometimes (> "NCC-9900") 3000 randomRegistryNumber) True
   , testIO "3. stardates are in the first season"  (firstWrong (\date => date >= 41000 && date <= 42000) 2000 randomStardate) Nothing

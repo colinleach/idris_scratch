@@ -34,7 +34,8 @@ elem 5 primes -- => True
 
 `length` returns a `Nat`, and `elem` tells whether a value is in the list.
 
-An empty list has no first element, so `head'`, from the module `Data.List`, returns a `Maybe`:
+An empty list has no first element, so `head'`, from the module `Data.List`, returns a `Maybe`.
+The `'` is a part of its name:
 
 ```idris
 import Data.List

@@ -47,6 +47,17 @@ export PATH="$HOME/.pack/bin:$PATH"
 pack info
 ```
 
+The `export` line works only for the current terminal.
+To make it permanent, add it to the file that your shell reads when it starts, such as `~/.bashrc` or `~/.zshrc`.
+
+### Windows
+
+Install a Linux distribution with the [Windows Subsystem for Linux][], and follow the instructions for Linux there.
+
+### Editors
+
+The Idris documentation lists [plugins for several editors][], which can show types, split cases and fill holes.
+
 ### Troubleshooting
 
 See Pack's detailed [installation instructions][].
@@ -58,4 +69,6 @@ Stefan Höck provides Ubuntu-based [Docker images][] with Pack installed.
 [Pack]: https://github.com/stefan-hoeck/idris2-pack
 [Homebrew]: https://brew.sh
 [installation instructions]: https://github.com/stefan-hoeck/idris2-pack/blob/main/INSTALL.md
+[Windows Subsystem for Linux]: https://learn.microsoft.com/en-us/windows/wsl/install
+[plugins for several editors]: https://idris2.readthedocs.io/en/latest/tutorial/interactive.html
 [Docker images]: https://github.com/stefan-hoeck/idris2-pack/pkgs/container/idris2-pack

@@ -96,7 +96,7 @@ snd (evensOf [1, 2, 4]) -- => [2, 4]
 
 The type of `snd pair` is `Vect (fst pair) Integer`.
 
-To carry on with a certain length, compare it with the one you need, as in the [Decidable Equality concept][concept-decidable-equality], or use `toVect` on the list.
+To carry on with a certain length, compare it with the one you need, as in the [Decidable Equality concept][concept-decidable-equality], or turn the vector into a list with `toList`, and use `toVect` with the length that you need.
 
 ## Changing the first part
 

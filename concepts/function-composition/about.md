@@ -37,15 +37,15 @@ slug' title =
 slug' "  Learning Idris " -- => "learning-idris"
 ```
 
-This is called a *pipeline*, and exists in F#, Elm and Elixir too.
+This is called a *pipeline*, and exists in F# and Elm too.
 Each step is a function that still needs one argument.
 [Partial application][concept-currying] provides such functions: `map dashForSpace` waits for a list.
 
-This works because functions in Idris take the data they work on as the last argument.
+This works because most functions in the library take the data they work on as the last argument.
 
 ## `$`: fewer parentheses
 
-`f $ x` means `f x` too, but `$` binds more weakly than any other operator.
+`f $ x` means `f x` too, but no operator binds more weakly than `$`.
 So everything to the right of it is worked out first, and no parentheses are needed:
 
 ```idris

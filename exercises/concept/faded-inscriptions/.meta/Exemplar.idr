@@ -23,7 +23,7 @@ fairText : String -> String
 fairText text =
   case unpack text of
     [] => ""
-    first :: rest => pack (toUpper first :: rest) ++ "."
+    (first :: rest) => pack (toUpper first :: rest) ++ "."
 
 export
 fairCopy : Functor f => f String -> f String

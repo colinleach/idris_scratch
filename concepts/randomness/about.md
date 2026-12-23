@@ -63,8 +63,8 @@ withProbability p = do
 ```idris
 import Data.List
 
-randomColour : IO String
-randomColour = rndSelect ["red", "green", "blue"]
+randomColor : IO String
+randomColor = rndSelect ["red", "green", "blue"]
 ```
 
 It needs `import Data.List` as well.

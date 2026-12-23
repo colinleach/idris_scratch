@@ -21,13 +21,13 @@ Literals can be written in binary, octal and hexadecimal too:
 mask : Bits8
 mask = 0b00001111
 
-colour : Bits32
-colour = 0xFF8800
+color : Bits32
+color = 0xFF8800
 ```
 
 ```idris
 mask -- => 15
-colour -- => 16746496
+color -- => 16746496
 ```
 
 A result that does not fit wraps around, without any error:
@@ -125,7 +125,7 @@ tooFar = shiftL b 9 -- Error: Can't find an implementation for So
 
 For an amount that is known only when the program runs, Idris needs a proof that it is small enough.
 The [Proof Arguments concept][concept-proof-arguments] shows what that means.
-A simple way around it is to shift by `1` repeatedly:
+A simple way around it is to shift by `1` repeatedly, with [recursion][concept-recursion] on a [natural number][concept-natural-numbers]:
 
 ```idris
 shiftLeftBy : Nat -> Bits8 -> Bits8
@@ -151,6 +151,8 @@ popCount a -- => 2
 `testBit` tells whether a bit is `1`, and `popCount` counts how many are.
 
 [concept-booleans]: https://exercism.org/tracks/idris/concepts/booleans
+[concept-natural-numbers]: https://exercism.org/tracks/idris/concepts/natural-numbers
 [concept-proof-arguments]: https://exercism.org/tracks/idris/concepts/proof-arguments
+[concept-recursion]: https://exercism.org/tracks/idris/concepts/recursion
 [ref-api-bits]: https://idris-lang.github.io/Idris2/base/docs/Data.Bits.html
 [wiki-binary]: https://en.wikipedia.org/wiki/Binary_number

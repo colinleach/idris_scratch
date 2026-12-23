@@ -18,4 +18,4 @@ Its features are influenced by Haskell and ML, and include:
 - Extensible syntax
 - Cumulative universes
 - Totality checking
-- [Hugs](http://www.haskell.org/hugs/) style interactive environment
+- An interactive environment (REPL), to try out expressions and ask about types

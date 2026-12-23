@@ -46,6 +46,7 @@ deliveryCost pricePerKilo distance = cost 5 + cost 12
 deliveryCost 2 10 -- => 60
 ```
 
+This is the price for two parcels, of 5 and 12 kilos.
 Definitions in a `where` can use the parameters of the function above it, as `cost` does here.
 
 Names from a `let` or a `where` do not exist outside the function.

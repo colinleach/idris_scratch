@@ -49,8 +49,12 @@ Define the function `tradeCard`, of type `String -> String -> SortedSet String -
 It takes the card that you give away, the card that you get, and your collection.
 If the trade is a good one, it returns the collection after the trade, and otherwise `Nothing`.
 
-The trade of `"Phiery"` for `"Garilord"` changes `mine` into a collection of `"Garilord"`, `"Newthree"` and `"Scientuna"`.
-For `"Phiery"` and `"Scientuna"`, the result is `Nothing`, since `"Scientuna"` is in the collection already.
+```idris
+tradeCard "Phiery" "Garilord" mine == Just (fromList ["Garilord", "Newthree", "Scientuna"]) -- => True
+tradeCard "Phiery" "Scientuna" mine == Nothing -- => True
+```
+
+The second trade is not a good one, since `"Scientuna"` is in the collection already.
 
 ## 4. Count the cards that they do not have
 

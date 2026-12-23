@@ -42,12 +42,12 @@ take 3 [1, 3..] -- => [1, 3, 5]
 A function with more arguments can carry along whatever the next element depends on:
 
 ```idris
-fibonacci : Integer -> Integer -> Stream Integer
-fibonacci a b = a :: fibonacci b (a + b)
+factorials : Integer -> Integer -> Stream Integer
+factorials n product = product :: factorials (n + 1) (product * n)
 ```
 
 ```idris
-take 8 (fibonacci 0 1) -- => [0, 1, 1, 2, 3, 5, 8, 13]
+take 7 (factorials 1 1) -- => [1, 1, 2, 6, 24, 120, 720]
 ```
 
 ## Using streams
@@ -74,7 +74,7 @@ If no element fits, they never finish.
 `Data.Stream` has more functions:
 
 ```idris
-index 10 (fibonacci 0 1) -- => 55
+index 10 (factorials 1 1) -- => 3628800
 take 3 (drop 100 (countFrom 1)) -- => [101, 102, 103]
 take 3 (zipWith (+) (countFrom 1) (repeat 10)) -- => [11, 12, 13]
 take 4 (scanl (+) 0 (countFrom 1)) -- => [0, 1, 3, 6]

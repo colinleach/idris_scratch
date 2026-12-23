@@ -76,11 +76,15 @@ Num Vector where
 Neg Vector where
   negate (MkVector a b) = MkVector (negate a) (negate b)
   MkVector a b - MkVector c d = MkVector (a - c) (b - d)
+
+Abs Vector where
+  abs (MkVector a b) = MkVector (abs a) (abs b)
 ```
 
 ```idris
 MkVector 1 2 + MkVector 10 20 -- => MkVector 11 22
 MkVector 1 2 - MkVector 10 20 -- => MkVector -9 -18
+abs (MkVector (-9) 18) -- => MkVector 9 18
 sum [MkVector 1 2, MkVector 3 4] -- => MkVector 4 6
 ```
 

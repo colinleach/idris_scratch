@@ -10,7 +10,9 @@
 ## 1. Check how many birds visited today
 
 - Match the empty list and a list with a first element separately, as in the [Lists concept][concept-lists].
+- A pattern with `::` needs parentheses.
 - The result is a `Maybe`, so the count needs a `Just`.
+- `head'` does the same, but only after `import Data.List`.
 
 ## 2. Increment today's count
 

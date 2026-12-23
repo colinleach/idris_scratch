@@ -10,9 +10,9 @@ Every list is either `[]` or `x :: xs`, and `xs` is a shorter list.
 That gives most recursive functions on lists their form:
 
 ```idris
-total' : List Integer -> Integer
-total' [] = 0
-total' (x :: xs) = x + total' xs
+product' : List Integer -> Integer
+product' [] = 1
+product' (x :: xs) = x * product' xs
 ```
 
 - The *base case* gives the answer for the empty list directly.
@@ -21,16 +21,16 @@ total' (x :: xs) = x + total' xs
 Each call waits for the next one, until the base case is reached:
 
 ```text
-total' [3, 4, 5]
-3 + total' [4, 5]
-3 + (4 + total' [5])
-3 + (4 + (5 + total' []))
-3 + (4 + (5 + 0))
-12
+product' [3, 4, 5]
+3 * product' [4, 5]
+3 * (4 * product' [5])
+3 * (4 * (5 * product' []))
+3 * (4 * (5 * 1))
+60
 ```
 
 ```idris
-total' [3, 4, 5] -- => 12
+product' [3, 4, 5] -- => 60
 ```
 
 To write such a function, ask two questions.
@@ -81,16 +81,16 @@ hasNegative [3, -4, 5] -- => True
 
 ## Changing only the front
 
-A function that needs only the first element needs no recursion:
+A function that needs only the first elements needs no recursion:
 
 ```idris
-addToFirst : Integer -> List Integer -> List Integer
-addToFirst n [] = [n]
-addToFirst n (x :: xs) = x + n :: xs
+swapFront : List Integer -> List Integer
+swapFront (x :: y :: rest) = y :: x :: rest
+swapFront short = short
 ```
 
 ```idris
-addToFirst 1 [5, 6] -- => [6, 6]
+swapFront [5, 6, 7] -- => [6, 5, 7]
 ```
 
 ## Accumulators
@@ -129,7 +129,7 @@ The name `go` is a common choice for such a helper.
 
 In `totalFrom`, the recursive call is the last thing that happens, with nothing left to do afterwards.
 This is a [*tail call*][wiki-tail-call], and the usual backends of Idris turn it into a loop that needs no extra memory.
-In `total'`, the addition still has to wait for the result, so the memory needed grows with the list.
+In `product'`, the multiplication still has to wait for the result, so the memory needed grows with the list.
 
 For lists of an ordinary size this does not matter, so write the version that is easier to read.
 

@@ -28,7 +28,7 @@ isDigit 'x' -- => False
 isSpace ' ' -- => True
 ```
 
-They know only the 128 characters of [ASCII][wiki-ascii], and so `isAlpha 'é'` is `False`:
+They know only the letters of [ASCII][wiki-ascii], and so `isAlpha 'é'` is `False`:
 
 ```idris
 isAlpha 'é' -- => False
@@ -148,7 +148,8 @@ capitalize s =
 capitalize "hello" -- => "Hello"
 ```
 
-`strUncons` splits a string into its first character and the rest, without a list:
+`strUncons` splits a string into its first character and the rest, without a list.
+The two parts are in a [tuple][concept-tuples]:
 
 ```idris
 strUncons "abc" -- => Just ('a', "bc")
@@ -167,4 +168,5 @@ ord 'é' -- => 233
 
 [concept-higher-order-functions]: https://exercism.org/tracks/idris/concepts/higher-order-functions
 [concept-lists]: https://exercism.org/tracks/idris/concepts/lists
+[concept-tuples]: https://exercism.org/tracks/idris/concepts/tuples
 [wiki-ascii]: https://en.wikipedia.org/wiki/ASCII

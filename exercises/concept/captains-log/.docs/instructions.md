@@ -19,7 +19,7 @@ Define `randomPlanetClass`, of type `IO Char`.
 It gives one of the planetary classes at random.
 
 ```text
-Main> :exec randomPlanetClass >>= printLn
+CaptainsLog> :exec randomPlanetClass >>= printLn
 'K'
 ```
 
@@ -34,7 +34,7 @@ Define `randomRegistryNumber`, of type `IO String`.
 It gives a random registry number.
 
 ```text
-Main> :exec randomRegistryNumber >>= printLn
+CaptainsLog> :exec randomRegistryNumber >>= printLn
 "NCC-1947"
 ```
 
@@ -49,7 +49,7 @@ Define `randomStardate`, of type `IO Double`.
 It gives a random stardate between these two.
 
 ```text
-Main> :exec randomStardate >>= printLn
+CaptainsLog> :exec randomStardate >>= printLn
 41458.15721310934
 ```
 
@@ -61,7 +61,7 @@ Define `randomRoundedStardate`, of type `IO Double`.
 It gives a random stardate from 41000.0 to 42000.0 with only one decimal place.
 
 ```text
-Main> :exec randomRoundedStardate >>= printLn
+CaptainsLog> :exec randomRoundedStardate >>= printLn
 41732.6
 ```
 
@@ -71,7 +71,7 @@ Define `randomLogEntry`, of type `IO String`.
 It gives an entry with a random rounded stardate, a random registry number and a random planetary class, exactly in this form:
 
 ```text
-Main> :exec randomLogEntry >>= putStrLn
+CaptainsLog> :exec randomLogEntry >>= putStrLn
 Stardate 41732.6: met NCC-1947 at a class K planet.
 ```
 

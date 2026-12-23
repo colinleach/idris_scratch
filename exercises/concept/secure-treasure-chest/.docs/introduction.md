@@ -44,7 +44,7 @@ Other modules can hold and pass on its values, but only your functions can make 
 This example puts one into a `namespace`, which is like a module inside a file, with the same rules:
 
 ```idris
-namespace Counter
+namespace Clicker
   export
   data Counter = MkCounter Nat
 
@@ -69,5 +69,5 @@ Outside, there is no way to make a counter that starts at 100:
 
 ```idris
 cheat : Counter
-cheat = MkCounter 100 -- Error: Name Main.Counter.MkCounter is private.
+cheat = MkCounter 100 -- Error: Name Main.Clicker.MkCounter is private.
 ```

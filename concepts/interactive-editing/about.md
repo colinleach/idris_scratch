@@ -20,8 +20,8 @@ At the REPL, `:t` shows what the hole needs, below the line, and what there is t
 
 ```text
 Main> :t rest
-   name : String
    count : Nat
+   name : String
 ------------------------------
 rest : String
 ```
