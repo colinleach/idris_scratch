@@ -1,0 +1,6 @@
+package endless-scroll-test
+depends = endless-scroll
+  , tester
+main = Main
+executable = "endless-scroll-test"
+sourcedir = "src"

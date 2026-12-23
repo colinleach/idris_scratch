@@ -1,0 +1,10 @@
+[custom.all.seven-lanterns]
+type = "local"
+path = "."
+ipkg = "seven-lanterns.ipkg"
+test = "test/test.ipkg"
+
+[custom.all.seven-lanterns-test]
+type = "local"
+path = "test"
+ipkg = "test.ipkg"

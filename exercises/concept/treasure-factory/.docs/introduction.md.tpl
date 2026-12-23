@@ -1,0 +1,3 @@
+# Introduction
+
+%{concept:indexed-types}

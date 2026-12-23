@@ -1,0 +1,10 @@
+[custom.all.elyses-enchantments]
+type = "local"
+path = "."
+ipkg = "elyses-enchantments.ipkg"
+test = "test/test.ipkg"
+
+[custom.all.elyses-enchantments-test]
+type = "local"
+path = "test"
+ipkg = "test.ipkg"

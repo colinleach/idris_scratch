@@ -1,0 +1,6 @@
+package treasure-factory-test
+depends = treasure-factory
+  , tester
+main = Main
+executable = "treasure-factory-test"
+sourcedir = "src"

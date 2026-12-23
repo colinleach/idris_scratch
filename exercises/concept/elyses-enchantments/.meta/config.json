@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "src/ElysesEnchantments.idr"
+    ],
+    "test": [
+      "test/src/Main.idr"
+    ],
+    "exemplar": [
+      ".meta/Exemplar.idr"
+    ]
+  },
+  "forked_from": [
+    "r/elyses-enchantments"
+  ],
+  "blurb": "Learn about vectors by doing magic tricks with a deck of cards whose size is part of its type."
+}

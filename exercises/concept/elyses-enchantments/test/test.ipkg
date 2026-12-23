@@ -1,0 +1,6 @@
+package elyses-enchantments-test
+depends = elyses-enchantments
+  , tester
+main = Main
+executable = "elyses-enchantments-test"
+sourcedir = "src"

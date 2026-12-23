@@ -1,0 +1,4 @@
+package treasure-factory
+depends = contrib
+modules = TreasureFactory
+sourcedir = "src"

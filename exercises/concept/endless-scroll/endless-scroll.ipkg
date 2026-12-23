@@ -1,0 +1,4 @@
+package endless-scroll
+depends = contrib
+modules = EndlessScroll
+sourcedir = "src"

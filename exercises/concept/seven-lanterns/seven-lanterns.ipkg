@@ -1,0 +1,4 @@
+package seven-lanterns
+depends = contrib
+modules = SevenLanterns
+sourcedir = "src"

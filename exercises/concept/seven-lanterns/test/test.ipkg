@@ -1,0 +1,6 @@
+package seven-lanterns-test
+depends = seven-lanterns
+  , tester
+main = Main
+executable = "seven-lanterns-test"
+sourcedir = "src"

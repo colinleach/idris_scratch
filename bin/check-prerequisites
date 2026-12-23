@@ -90,6 +90,17 @@ FEATURES = {
     "mutable-references": r"\bIORef\b",
     "randomness": r"\b(?:randomRIO|rndSelect)\b",
     "state": r"\b(?:State|runState|evalState|execState)\b",
+    "laziness": r"\bLazy\b",
+    "streams": r"\bStream\b",
+    "vectors": r"\bVect\b",
+    "fin": r"\b(?:finS|natToFin|integerToFin|replaceAt|updateAt)\b",
+    "indexed-types": r"-> Type where",
+    "type-level-functions": r"-> Type$|^\w+ : Type$",
+    "dependent-pairs": r"\*\*",
+    "equality-proofs": r"\bRefl\b|\brewrite\b",
+    "proof-arguments": r"\{auto",
+    "decidable-equality": r"\b[dD]ecEq\b",
+    "quantities": r"\((?:0|1) \w+ :",
     "maybe": r"\b(?:Maybe|Just|Nothing|fromMaybe)\b",
 }
 

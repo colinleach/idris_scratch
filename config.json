@@ -537,6 +537,70 @@
           "monads"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "endless-scroll",
+        "name": "Endless Scroll",
+        "uuid": "9e5833e3-93e5-465d-b033-0466abf11240",
+        "concepts": [
+          "laziness"
+        ],
+        "prerequisites": [
+          "recursive-types",
+          "generics",
+          "natural-numbers"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "lucas-numbers",
+        "name": "Lucas Numbers",
+        "uuid": "ec28dcbf-c54f-411c-aa13-19111d9a743e",
+        "concepts": [
+          "streams"
+        ],
+        "prerequisites": [
+          "laziness",
+          "totality"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "elyses-enchantments",
+        "name": "Elyse's Enchantments",
+        "uuid": "b47b1f3a-f7b6-4c70-9ff2-30b3fb0bd39b",
+        "concepts": [
+          "vectors"
+        ],
+        "prerequisites": [
+          "natural-numbers",
+          "implicit-arguments"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "seven-lanterns",
+        "name": "Seven Lanterns",
+        "uuid": "301110fb-8979-4d4b-bf22-57019f659087",
+        "concepts": [
+          "fin"
+        ],
+        "prerequisites": [
+          "vectors"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "treasure-factory",
+        "name": "Treasure Factory",
+        "uuid": "dc98704f-162d-4153-9ba9-ef00c54d6f32",
+        "concepts": [
+          "indexed-types"
+        ],
+        "prerequisites": [
+          "vectors"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [

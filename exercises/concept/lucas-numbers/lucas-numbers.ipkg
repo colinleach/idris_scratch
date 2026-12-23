@@ -1,0 +1,4 @@
+package lucas-numbers
+depends = contrib
+modules = LucasNumbers
+sourcedir = "src"

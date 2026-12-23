@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "src/TreasureFactory.idr"
+    ],
+    "test": [
+      "test/src/Main.idr"
+    ],
+    "exemplar": [
+      ".meta/Exemplar.idr"
+    ]
+  },
+  "forked_from": [
+    "elm/treasure-factory"
+  ],
+  "blurb": "Learn about indexed types by building treasure chests that cannot be sold before they are checked."
+}

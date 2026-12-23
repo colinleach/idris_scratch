@@ -1,0 +1,6 @@
+package lucas-numbers-test
+depends = lucas-numbers
+  , tester
+main = Main
+executable = "lucas-numbers-test"
+sourcedir = "src"

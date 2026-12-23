@@ -1,0 +1,4 @@
+package elyses-enchantments
+depends = contrib
+modules = ElysesEnchantments
+sourcedir = "src"

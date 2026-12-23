@@ -1,0 +1,10 @@
+[custom.all.treasure-factory]
+type = "local"
+path = "."
+ipkg = "treasure-factory.ipkg"
+test = "test/test.ipkg"
+
+[custom.all.treasure-factory-test]
+type = "local"
+path = "test"
+ipkg = "test.ipkg"

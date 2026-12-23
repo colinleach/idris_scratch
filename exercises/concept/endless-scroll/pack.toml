@@ -1,0 +1,10 @@
+[custom.all.endless-scroll]
+type = "local"
+path = "."
+ipkg = "endless-scroll.ipkg"
+test = "test/test.ipkg"
+
+[custom.all.endless-scroll-test]
+type = "local"
+path = "test"
+ipkg = "test.ipkg"
