@@ -727,6 +727,36 @@
       "uuid": "92f78bc1-44a1-4303-988e-7c481bd584d6",
       "slug": "state",
       "name": "State"
+    },
+    {
+      "uuid": "bc4de868-de6d-4fb4-a600-7b500f74b186",
+      "slug": "laziness",
+      "name": "Laziness"
+    },
+    {
+      "uuid": "df142196-d83e-4ef8-9250-e1543068460e",
+      "slug": "streams",
+      "name": "Streams"
+    },
+    {
+      "uuid": "cca44f61-ed10-4a0f-99a9-c2194135020c",
+      "slug": "vectors",
+      "name": "Vectors"
+    },
+    {
+      "uuid": "caad9fb1-9afd-4a2d-80cb-22064be37182",
+      "slug": "fin",
+      "name": "Fin"
+    },
+    {
+      "uuid": "32398fe4-5014-4888-b72c-2776329a571a",
+      "slug": "indexed-types",
+      "name": "Indexed Types"
+    },
+    {
+      "uuid": "ac929b1d-8224-4895-b5d2-af968b8ddf0a",
+      "slug": "type-level-functions",
+      "name": "Type-Level Functions"
     }
   ],
   "key_features": [

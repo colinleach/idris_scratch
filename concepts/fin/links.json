@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://idris2.readthedocs.io/en/latest/tutorial/typesfuns.html#the-finite-sets",
+    "description": "The Finite Sets, in A Crash Course in Idris 2"
+  },
+  {
+    "url": "https://github.com/idris-community/idris2-tutorial/blob/main/src/Tutorial/Dependent.md",
+    "description": "Dependent Types, in Functional Programming in Idris 2"
+  },
+  {
+    "url": "https://idris-lang.github.io/Idris2/base/docs/Data.Fin.html",
+    "description": "Data.Fin, the library module"
+  }
+]

@@ -1,0 +1,10 @@
+[
+  {
+    "url": "https://github.com/idris-community/idris2-tutorial/blob/main/src/Tutorial/Dependent.md",
+    "description": "Dependent Types, in Functional Programming in Idris 2"
+  },
+  {
+    "url": "https://idris2.readthedocs.io/en/latest/tutorial/interp.html",
+    "description": "The Well-Typed Interpreter, in A Crash Course in Idris 2"
+  }
+]

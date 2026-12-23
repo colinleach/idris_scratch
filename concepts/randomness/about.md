@@ -111,6 +111,24 @@ randomPlate = do
 
 `the Int32` is needed where nothing else says which type of number is wanted.
 
+## Without `IO`
+
+A pure function cannot give a random number, but it can calculate the next pseudorandom number from the last one:
+
+```idris
+nextSeed : Bits32 -> Bits32
+nextSeed seed = seed * 1103515245 + 12345
+```
+
+```idris
+nextSeed 1 -- => 1103527590
+nextSeed (nextSeed 1) -- => 2524885223
+```
+
+The first number is called the *seed*.
+The same seed always gives the same numbers, which helps to repeat a simulation exactly.
+Each seed has to be passed on to the next step, a job for the [State monad][concept-state].
+
 ## Testing
 
 A test cannot know the result in advance, but it can check what must always be true:
@@ -132,5 +150,6 @@ Put the rules of a game into ordinary functions that take the numbers as argumen
 [concept-functors]: https://exercism.org/tracks/idris/concepts/functors
 [concept-io]: https://exercism.org/tracks/idris/concepts/io
 [concept-proof-arguments]: https://exercism.org/tracks/idris/concepts/proof-arguments
+[concept-state]: https://exercism.org/tracks/idris/concepts/state
 [ref-api-random]: https://idris-lang.github.io/Idris2/contrib/docs/System.Random.html
 [wiki-prng]: https://en.wikipedia.org/wiki/Pseudorandom_number_generator

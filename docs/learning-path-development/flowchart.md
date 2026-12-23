@@ -149,18 +149,24 @@ style state fill:#cfc
 
 recursive-types -->|laziness| laziness["endless-scroll"]
 generics -->|laziness| laziness["endless-scroll"]
+style laziness fill:#cfc
 
 laziness -->|streams| streams["lucas-numbers"]
 totality -->|streams| streams["lucas-numbers"]
+style streams fill:#cfc
 
 natural-numbers -->|vectors| vectors["elyses-enchantments"]
 implicit-arguments -->|vectors| vectors["elyses-enchantments"]
+style vectors fill:#cfc
 
 vectors -->|fin| fin["seven-lanterns"]
+style fin fill:#cfc
 
 vectors -->|indexed-types| indexed-types["treasure-factory"]
+style indexed-types fill:#cfc
 
 indexed-types -->|type-level-functions| type-level-functions["factory-sensors"]
+style type-level-functions fill:#cfc
 
 fin -->|dependent-pairs| dependent-pairs["elyses-transformative-enchantments"]
 

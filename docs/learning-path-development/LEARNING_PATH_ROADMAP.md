@@ -329,42 +329,42 @@ Whether its exercise is written too is recorded in `config.json`, and shown in `
 - **Teaches**: `Control.Monad.State`, `State`, `get`, `put` and `modify`, `runState`, `evalState` and `execState`, and `traverse` with state.
 - **Concept Exercise**: *Relic Tags* (`relic-tags`, existing story, from `lean/relic-tags`): number finds with a stamp that moves on by itself.
 
-### `laziness`
+### `laziness` ✅
 
 - **Prerequisites**: `recursive-types`, `generics`
 - **Teaches**: Strict evaluation, `Lazy`, `Delay` and `Force` being inserted automatically, lazy arguments, and lazy fields in a data type.
-  `about.md` also covers why `if` and `&&` can be ordinary functions, `Data.List.Lazy`, and values being computed once.
+  `about.md` also covers why `if` and `&&` can be ordinary functions, `Data.List.Lazy`, and lazy values being computed again at each use.
 - **Concept Exercise**: *Endless Scroll* (`endless-scroll`, existing story, from `lean/endless-scroll`): read a scroll that is written only as it is unrolled.
 
-### `streams`
+### `streams` ✅
 
 - **Prerequisites**: `laziness`, `totality`
 - **Teaches**: `Stream`, `Inf`, `iterate`, `repeat` and `cycle`, `take` from a stream, corecursion, and productive functions being total.
   `about.md` also covers `Data.Stream`, `unfoldr`, infinite processes, and ranges such as `[1..]`.
 - **Concept Exercise**: *Lucas Numbers* (`lucas-numbers`, existing story, from `elixir/lucas-numbers`): generate the Lucas numbers without end.
 
-### `vectors`
+### `vectors` ✅
 
 - **Prerequisites**: `natural-numbers`, `implicit-arguments`
 - **Teaches**: `Data.Vect`, a type that mentions a value, `Vect n a`, `[]` and `::`, `head` and `tail` needing `S n`, `map` and `zipWith` keeping the length, `++` adding lengths, and writing functions on vectors.
   `about.md` also covers `replicate`, `fromList`, impossible cases being left out, and common type errors.
 - **Concept Exercise**: *Elyse's Enchantments* (`elyses-enchantments`, existing story, from `r/elyses-enchantments`): add, remove and change cards in a deck whose size is part of its type.
 
-### `fin`
+### `fin` ✅
 
 - **Prerequisites**: `vectors`
 - **Teaches**: `Data.Fin`, `Fin n`, `FZ` and `FS`, literals, `index`, `replaceAt` and `updateAt`, and `natToFin` and `integerToFin` giving a `Maybe`.
   `about.md` also covers `finToNat`, `last`, `allFins`, arithmetic on `Fin`, and why there is no value of type `Fin 0`.
 - **Concept Exercise**: *Seven Lanterns* (`seven-lanterns`, existing story, from `lean/seven-lanterns`): look after a ring of seven lanterns, without ever asking for an eighth.
 
-### `indexed-types`
+### `indexed-types` ✅
 
 - **Prerequisites**: `vectors`
 - **Teaches**: The long form of `data`, types with an index, constructors that fix the index, types that describe the state of a thing, and functions that accept only some states.
   `about.md` also covers `Vect` as an example, parameters and indices, and well-typed expressions.
 - **Concept Exercise**: *Treasure Factory* (`treasure-factory`, existing story, from `elm/treasure-factory`): build treasure chests that cannot be sold before they are checked.
 
-### `type-level-functions`
+### `type-level-functions` ✅
 
 - **Prerequisites**: `indexed-types`
 - **Teaches**: Types as values, functions that return a type, result types that depend on an argument, type synonyms, and `public export` for such functions.
