@@ -1,0 +1,39 @@
+#!/usr/bin/env bash
+# Run an exercise's tests in the real test runner's Docker image, in a temporary
+# directory, and print results.json.
+#
+# Usage: bin/test-exercise exercises/{practice,concept}/<slug> [SOLUTION.idr | --stub]
+#
+# The default solution is the example (practice) or the exemplar (concept).
+# Exits with 0 only if the status is "pass".
+
+set -euo pipefail
+
+die() { echo "$*" >&2; exit 2; }
+(( $# == 1 || $# == 2 )) || die "usage: $0 exercises/{practice,concept}/<slug> [SOLUTION.idr | --stub]"
+
+exercise=${1%/}
+config=${exercise}/.meta/config.json
+[[ -f ${config} ]] || die "${config} not found"
+stub=$(jq -r '.files.solution[0]' "${config}")
+case "${2:-}" in
+  "")     solution=${exercise}/$(jq -r '(.files.exemplar // .files.example)[0]' "${config}") ;;
+  --stub) solution=${exercise}/${stub} ;;
+  *)      solution=$2 ;;
+esac
+[[ -f ${solution} ]] || die "${solution} not found"
+
+work=$(mktemp -d)
+trap 'rm -rf "${work}"' EXIT
+cp -r "${exercise}/." "${work}"
+rm -rf "${work}/build" "${work}/test/build"
+cp "${solution}" "${work}/${stub}"
+
+# The files that the image writes belong to root, so it removes them itself,
+# and the result comes back on standard output.
+result=$(docker run --rm --network none --mount type=bind,src="${work}",dst=/mnt/exercise,ro \
+  --entrypoint sh exercism/idris-test-runner -c \
+  'cp -r /mnt/exercise /solution && bin/run.sh "$0" /solution /solution >&2 && cat /solution/results.json' \
+  "$(basename "${exercise}")" 2>/dev/null)
+jq -r '"status: \(.status)", (.message // empty)' <<< "${result}"
+[[ $(jq -r .status <<< "${result}") == pass ]]

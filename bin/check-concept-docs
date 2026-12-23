@@ -1,0 +1,156 @@
+#!/usr/bin/env python3
+"""Compile and run every Idris example in the concept docs.
+
+Run from the repository root:
+
+    bin/check-concept-docs [-j N] [--docker] [-v] [CONCEPT ...]   # default: every concept
+    bin/check-concept-docs FILE.md ...                            # or single files
+
+Each Markdown file is checked by itself, with the `idris` code blocks taken in
+order. There are three kinds of block:
+
+- A *definition block* is source code. All of them are joined into one module,
+  with the `import` lines moved to the top, and the module must compile without
+  errors or warnings.
+- An *expression block* has a line with `-- => `. Each line is typed at the REPL,
+  and must print exactly what follows the `-- => `. More lines of output go on
+  lines of their own that start with `-- => `. A line without a result is run,
+  but must not be an error.
+- An *error block* has a line with `-- Error: `. Its code must fail to compile,
+  with a message that contains what follows, ignoring line breaks.
+
+A block marked as anything else, such as `text`, is not checked.
+
+With --docker, everything runs in the test runner's image rather than locally.
+"""
+
+import argparse
+import re
+import subprocess
+import sys
+import tempfile
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
+IMAGE = "exercism/idris-test-runner"
+CONCEPTS = Path("concepts")
+BLOCK = re.compile(r"^```idris\n(.*?)^```$", re.MULTILINE | re.DOTALL)
+RESULT = re.compile(r"^(.*?)\s*-- => (.*)$")
+ERROR = re.compile(r"^\s*(.*?)\s*-- Error: (.*)$", re.MULTILINE)
+MARK = "@@next@@"
+
+
+def run(directory, stdin, docker):
+    args = ["-p", "contrib", "--no-banner", "--no-color", "--console-width", "0", "Main.idr"]
+    if docker:
+        # Read-only, since the build files that the image writes would belong to root.
+        command = ["docker", "run", "--rm", "-i", "--network", "none", "--memory", "3g",
+                   "--mount", f"type=bind,src={directory},dst=/docs,ro", "--entrypoint", "sh", IMAGE,
+                   "-c", 'mkdir /work && cp /docs/Main.idr /work && cd /work && exec idris2 "$@"', "sh"] + args
+    else:
+        command = ["idris2"] + args
+    try:
+        done = subprocess.run(command, cwd=directory, input=stdin, text=True, timeout=120,
+                              stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
+    except subprocess.TimeoutExpired:
+        return "timed out after 120 seconds"
+    return done.stdout
+
+
+def clean(output):
+    """The REPL's answer to one input, without its prompts and build messages."""
+    output = re.sub(r"^\d+/\d+: Building .*\n", "", output.strip("\n") + "\n", flags=re.MULTILINE)
+    return re.sub(r"Main>\s*$", "", re.sub(r"^(?:Main> )+", "", output)).strip()
+
+
+def indent(code):
+    return "".join("  " + line if line.strip() else line for line in code.splitlines(True))
+
+
+def parse(text):
+    """Return the module's source, and a list of (line number, input, expected output)."""
+    imports, body, inputs = [], [], []
+    for m in BLOCK.finditer(text):
+        code, first = m.group(1), text.count("\n", 0, m.start()) + 2
+        if "-- => " in code:
+            for number, line in enumerate(code.splitlines(), first):
+                result = RESULT.match(line)
+                if result and not result.group(1).strip():
+                    if inputs:
+                        inputs[-1][2].append(result.group(2))
+                elif result:
+                    inputs.append((number, result.group(1).strip(), [result.group(2)]))
+                elif line.strip():
+                    inputs.append((number, line.strip(), []))
+            continue
+        error = ERROR.search(code)
+        lines = code.splitlines(True)
+        imports += [line.strip() for line in lines if line.startswith("import ")]
+        rest = "".join(line for line in lines if not line.startswith("import "))
+        if error:
+            body.append(f"-- line {first}\nfailing {quote(error.group(2))}\n" + indent(rest) + "\n")
+        else:
+            body.append(f"-- line {first}\n{rest}\n")
+    source = "module Main\n\n" + "\n".join(dict.fromkeys(imports)) + "\n\n" + "\n".join(body)
+    return source, inputs
+
+
+def quote(message):
+    return '"' + message.strip().replace("\\", "\\\\").replace('"', '\\"') + '"'
+
+
+def check(path, docker):
+    source, inputs = parse(path.read_text())
+    problems = []
+    with tempfile.TemporaryDirectory() as directory:
+        Path(directory).chmod(0o755)
+        (Path(directory) / "Main.idr").write_text(source)
+        stdin = f':exec putStrLn "{MARK}"\n'
+        for _, text, _ in inputs:
+            stdin += f'{text}\n:exec putStrLn "{MARK}"\n'
+        output = run(directory, stdin, docker)
+    parts = [clean(part) for part in output.split(MARK)]
+    if len(parts) != len(inputs) + 2:
+        return [f"{path}: the session ended early:\n{output}"], source, len(inputs)
+    if parts[0]:
+        problems.append(f"{path}: the definitions do not compile cleanly:\n{parts[0]}")
+        if "Error" in parts[0]:
+            return problems, source, len(inputs)
+    for (number, text, expected), got in zip(inputs, parts[1:]):
+        want = "\n".join(expected)
+        failed = re.search(r"^(?:Error:|Couldn't parse|Warning:)", got, re.MULTILINE)
+        if (expected and got != want) or (not expected and failed):
+            problems.append(f"{path}:{number}: {text}\n    docs:  {want}\n    idris: {got}")
+    return problems, source, len(inputs)
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("names", nargs="*")
+    parser.add_argument("-j", type=int, default=6)
+    parser.add_argument("--docker", action="store_true")
+    parser.add_argument("-v", action="store_true", help="show the generated module of a file that fails")
+    args = parser.parse_args()
+    if not args.names:
+        args.names = sorted(p.name for p in CONCEPTS.iterdir())
+    paths = []
+    for name in args.names:
+        found = [Path(name)] if name.endswith(".md") else sorted((CONCEPTS / name).glob("*.md"))
+        if not found:
+            sys.exit(f"error: no Markdown files for {name}")
+        paths += found
+    failures = examples = 0
+    with ThreadPoolExecutor(args.j) as pool:
+        for path, (problems, source, count) in zip(paths, pool.map(lambda p: check(p, args.docker), paths)):
+            examples += count
+            if problems:
+                failures += 1
+                print("\n".join(problems))
+                if args.v:
+                    print("".join(f"{i:4} {line}\n" for i, line in enumerate(source.splitlines(), 1)))
+    print(f"{len(paths)} files, {examples} results checked, {failures} files with problems")
+    sys.exit(1 if failures else 0)
+
+
+if __name__ == "__main__":
+    main()
