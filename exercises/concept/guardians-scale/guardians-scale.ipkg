@@ -1,0 +1,4 @@
+package guardians-scale
+depends = contrib
+modules = GuardiansScale
+sourcedir = "src"

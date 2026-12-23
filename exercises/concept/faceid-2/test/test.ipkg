@@ -1,0 +1,6 @@
+package faceid-2-test
+depends = faceid-2
+  , tester
+main = Main
+executable = "faceid-2-test"
+sourcedir = "src"

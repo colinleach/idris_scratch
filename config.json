@@ -601,6 +601,81 @@
           "vectors"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "factory-sensors",
+        "name": "Factory Sensors",
+        "uuid": "2e7f085e-a223-4922-9b6a-8b2363766af6",
+        "concepts": [
+          "type-level-functions"
+        ],
+        "prerequisites": [
+          "indexed-types"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "elyses-transformative-enchantments",
+        "name": "Elyse's Transformative Enchantments",
+        "uuid": "316c3d58-aa70-4eea-8abe-2f11311c11d2",
+        "concepts": [
+          "dependent-pairs"
+        ],
+        "prerequisites": [
+          "fin"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "arbiters-door",
+        "name": "Arbiter's Door",
+        "uuid": "860cfcfd-8819-4ed0-9e92-ec6b178a543f",
+        "concepts": [
+          "equality-proofs"
+        ],
+        "prerequisites": [
+          "vectors",
+          "totality"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "guardians-scale",
+        "name": "Guardian's Scale",
+        "uuid": "554a1b9f-3a57-4fcf-9430-49e4affb892b",
+        "concepts": [
+          "proof-arguments"
+        ],
+        "prerequisites": [
+          "equality-proofs",
+          "either"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "faceid-2",
+        "name": "FaceID 2.0",
+        "uuid": "0d34302e-822d-47f3-9215-82c2f88ab76c",
+        "concepts": [
+          "decidable-equality"
+        ],
+        "prerequisites": [
+          "proof-arguments",
+          "interfaces"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "cloakroom",
+        "name": "Cloakroom",
+        "uuid": "cf2d59b2-d5d5-47a2-b0e8-48296b911a98",
+        "concepts": [
+          "quantities"
+        ],
+        "prerequisites": [
+          "implicit-arguments"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [

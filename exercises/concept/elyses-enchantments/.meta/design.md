@@ -30,6 +30,6 @@ Teach the `vectors` concept: a type that contains the length of a vector, and fu
 ## Notes for maintainers
 
 - The top of the deck is the first element here, and the last one in `r/elyses-enchantments`.
-- The original's tasks that use a position are left out.
+- The original's tasks that use a position or compare the size are left out.
   Tasks 4 and 7 are new.
 - The tests contain `failing` blocks, which check that the types do not accept a deck that is too small.

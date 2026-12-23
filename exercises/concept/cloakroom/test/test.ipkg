@@ -1,0 +1,6 @@
+package cloakroom-test
+depends = cloakroom
+  , tester
+main = Main
+executable = "cloakroom-test"
+sourcedir = "src"

@@ -1,0 +1,4 @@
+package cloakroom
+depends = contrib
+modules = Cloakroom
+sourcedir = "src"

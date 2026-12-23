@@ -1,0 +1,6 @@
+package guardians-scale-test
+depends = guardians-scale
+  , tester
+main = Main
+executable = "guardians-scale-test"
+sourcedir = "src"

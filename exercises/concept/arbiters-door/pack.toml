@@ -1,0 +1,10 @@
+[custom.all.arbiters-door]
+type = "local"
+path = "."
+ipkg = "arbiters-door.ipkg"
+test = "test/test.ipkg"
+
+[custom.all.arbiters-door-test]
+type = "local"
+path = "test"
+ipkg = "test.ipkg"

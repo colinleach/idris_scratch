@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "src/GuardiansScale.idr"
+    ],
+    "test": [
+      "test/src/Main.idr"
+    ],
+    "exemplar": [
+      ".meta/Exemplar.idr"
+    ]
+  },
+  "forked_from": [
+    "lean/guardians-scale"
+  ],
+  "blurb": "Learn about proof arguments by letting only light enough loads cross a bridge of glass."
+}

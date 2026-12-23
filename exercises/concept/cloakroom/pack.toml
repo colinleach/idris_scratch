@@ -1,0 +1,10 @@
+[custom.all.cloakroom]
+type = "local"
+path = "."
+ipkg = "cloakroom.ipkg"
+test = "test/test.ipkg"
+
+[custom.all.cloakroom-test]
+type = "local"
+path = "test"
+ipkg = "test.ipkg"

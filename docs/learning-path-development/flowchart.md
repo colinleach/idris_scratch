@@ -167,23 +167,23 @@ vectors -->|indexed-types| indexed-types["treasure-factory"]
 style indexed-types fill:#0f0
 
 indexed-types -->|type-level-functions| type-level-functions["factory-sensors"]
-style type-level-functions fill:#cfc
+style type-level-functions fill:#0f0
 
 fin -->|dependent-pairs| dependent-pairs["elyses-transformative-enchantments"]
-style dependent-pairs fill:#cfc
+style dependent-pairs fill:#0f0
 
 vectors -->|equality-proofs| equality-proofs["arbiters-door"]
 totality -->|equality-proofs| equality-proofs["arbiters-door"]
-style equality-proofs fill:#cfc
+style equality-proofs fill:#0f0
 
 equality-proofs -->|proof-arguments| proof-arguments["guardians-scale"]
 either -->|proof-arguments| proof-arguments["guardians-scale"]
-style proof-arguments fill:#cfc
+style proof-arguments fill:#0f0
 
 proof-arguments -->|decidable-equality| decidable-equality["faceid-2"]
 interfaces -->|decidable-equality| decidable-equality["faceid-2"]
-style decidable-equality fill:#cfc
+style decidable-equality fill:#0f0
 
 implicit-arguments -->|quantities| quantities["cloakroom"]
-style quantities fill:#cfc
+style quantities fill:#0f0
 ```

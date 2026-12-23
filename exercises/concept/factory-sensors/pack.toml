@@ -1,0 +1,10 @@
+[custom.all.factory-sensors]
+type = "local"
+path = "."
+ipkg = "factory-sensors.ipkg"
+test = "test/test.ipkg"
+
+[custom.all.factory-sensors-test]
+type = "local"
+path = "test"
+ipkg = "test.ipkg"

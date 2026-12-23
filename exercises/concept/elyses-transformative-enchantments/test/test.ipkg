@@ -1,0 +1,6 @@
+package elyses-transformative-enchantments-test
+depends = elyses-transformative-enchantments
+  , tester
+main = Main
+executable = "elyses-transformative-enchantments-test"
+sourcedir = "src"

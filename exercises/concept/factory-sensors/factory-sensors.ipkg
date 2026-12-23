@@ -1,0 +1,4 @@
+package factory-sensors
+depends = contrib
+modules = FactorySensors
+sourcedir = "src"

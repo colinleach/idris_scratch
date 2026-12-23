@@ -9,7 +9,7 @@ It was started on 2026-12-23.
 - The fork has its `CLAUDE.md`, skills and helper scripts in `bin/`, adapted from the J fork.
 - `LEARNING_PATH_ROADMAP.md` plans the concepts, and `flowchart.md` is generated from it.
 - The docs of all 56 concepts are written, and marked ✅ in the roadmap.
-- 46 concept exercises are written, from `lasagna` to `treasure-factory`, all with status `wip`.
+- All 52 planned concept exercises are written, from `lasagna` to `cloakroom`, with status `wip`.
   The user has reviewed `lasagna`, and accepted it for now; the others are not reviewed by a person yet.
 - On 2026-12-23, every example in the docs passed `bin/check-concept-docs`, both locally and with `--docker`, and every link passed `bin/check-links`.
   The docs have not been read by a person yet.
@@ -38,11 +38,10 @@ Checked on 2026-12-23 against the `exercism/idris-test-runner` image (Idris 0.8.
 
 ## Deferred work
 
-- **The concept exercises**: 6 of the 52 planned are still to be written, starting with `type-level-functions`.
-  `lasagna` sets the pattern for the rest.
+- **A review of the concept exercises** by a person: only `lasagna` has had one.
+- **Holes inside proofs**: the tests of `arbiters-door` find a proof that is a hole, but not a hole inside `cong`, `sym` or `trans`, as in `cong S ?rest`, because the proofs there are erased.
 - **The test runner** (needed before going live, confirmed by the user on 2026-12-23): students need a result for each test, and a `task_id`.
   This needs version 3 of the results, so a change to `exercism/idris-test-runner`, and perhaps to `tester`.
-- **`review-syllabus`**, the skill in the J fork that starts several agents to play students, was not adapted: its reviewers solve the exercises, so it can wait until there are some.
-- Introductions are written for the exercises as planned, and need another look when each is written.
+- **`review-syllabus`**, the skill in the J fork that starts several agents to play students, was not adapted: its reviewers solve the exercises, so it had to wait until there were some, which is now the case.
 - No practice exercise has `practices` or `prerequisites`.
 - *Harvest Festival* and *Cloakroom* are new stories, so they need icons, as the Lean stories may too.

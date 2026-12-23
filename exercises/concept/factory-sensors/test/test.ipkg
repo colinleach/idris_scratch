@@ -1,0 +1,6 @@
+package factory-sensors-test
+depends = factory-sensors
+  , tester
+main = Main
+executable = "factory-sensors-test"
+sourcedir = "src"

@@ -1,0 +1,10 @@
+[custom.all.guardians-scale]
+type = "local"
+path = "."
+ipkg = "guardians-scale.ipkg"
+test = "test/test.ipkg"
+
+[custom.all.guardians-scale-test]
+type = "local"
+path = "test"
+ipkg = "test.ipkg"

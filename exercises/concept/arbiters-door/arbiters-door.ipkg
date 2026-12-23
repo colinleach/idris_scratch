@@ -1,0 +1,4 @@
+package arbiters-door
+depends = contrib
+modules = ArbitersDoor
+sourcedir = "src"

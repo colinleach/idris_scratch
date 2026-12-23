@@ -88,6 +88,9 @@ All of these were checked on Idris 0.8.0. They matter in docs, exemplars and tes
 - `area 3 -4` is a subtraction: write `area 3 (-4)`.
 - A lower-case name in a type signature that is not defined is an implicit argument, so a misspelled type such as `integer` gives a confusing error.
   A lower-case constant used in a type is taken as a new variable, too: start its name with a capital letter, or qualify it.
+- The search for an `auto` proof stops at a depth of 50, so `LTE 130 130` is not found.
+  A module that calls a function with such an argument has to import the module of the proof itself, such as `Data.Nat`.
+- After matching on a linear tuple or list, its parts are not linear any more: use a data type whose constructor has `(1 x : a)` arguments.
 - `>>` needs a first step with the result `()`: write `>>= \_ =>` after any other.
 - `export` hides the definition of a function from the type checker in other modules, and the constructors of a type; `public export` shows them.
 - `Data.SortedMap` and `Data.SortedSet` are in `base`; `System.Random` is in `contrib`.

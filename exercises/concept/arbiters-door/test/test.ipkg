@@ -1,0 +1,6 @@
+package arbiters-door-test
+depends = arbiters-door
+  , tester
+main = Main
+executable = "arbiters-door-test"
+sourcedir = "src"

@@ -1,0 +1,4 @@
+package elyses-transformative-enchantments
+depends = contrib
+modules = ElysesTransformativeEnchantments
+sourcedir = "src"

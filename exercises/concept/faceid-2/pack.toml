@@ -1,0 +1,10 @@
+[custom.all.faceid-2]
+type = "local"
+path = "."
+ipkg = "faceid-2.ipkg"
+test = "test/test.ipkg"
+
+[custom.all.faceid-2-test]
+type = "local"
+path = "test"
+ipkg = "test.ipkg"

@@ -1,0 +1,4 @@
+package faceid-2
+depends = contrib
+modules = Faceid2
+sourcedir = "src"
