@@ -1,7 +1,7 @@
 {
-  "blurb": "Types with named fields: defining a record, making one, reading and updating its fields, and records inside records.",
   "authors": [
     "colinleach"
   ],
-  "contributors": []
+  "contributors": [],
+  "blurb": "Types with named fields: defining a record, making one, reading and updating its fields, and records inside records."
 }

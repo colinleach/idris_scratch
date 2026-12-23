@@ -1,7 +1,7 @@
 {
-  "blurb": "Comparing two values with an answer that comes with a proof: Dec, decEq, and implementing DecEq.",
   "authors": [
     "colinleach"
   ],
-  "contributors": []
+  "contributors": [],
+  "blurb": "Comparing two values with an answer that comes with a proof: Dec, decEq, and implementing DecEq."
 }

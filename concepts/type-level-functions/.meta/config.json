@@ -1,7 +1,7 @@
 {
-  "blurb": "Functions that return a type, and functions whose result type depends on an argument.",
   "authors": [
     "colinleach"
   ],
-  "contributors": []
+  "contributors": [],
+  "blurb": "Functions that return a type, and functions whose result type depends on an argument."
 }

@@ -1,7 +1,7 @@
 {
-  "blurb": "Any number of values of one type, in order: building lists, common functions, and matching on the empty list and on a head and a tail.",
   "authors": [
     "colinleach"
   ],
-  "contributors": []
+  "contributors": [],
+  "blurb": "Any number of values of one type, in order: building lists, common functions, and matching on the empty list and on a head and a tail."
 }

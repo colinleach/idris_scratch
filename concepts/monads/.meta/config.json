@@ -1,7 +1,7 @@
 {
-  "blurb": "Connecting steps that depend on each other, and that may fail, with >>= and do notation.",
   "authors": [
     "colinleach"
   ],
-  "contributors": []
+  "contributors": [],
+  "blurb": "Connecting steps that depend on each other, and that may fail, with >>= and do notation."
 }

@@ -1,7 +1,7 @@
 {
-  "blurb": "The number types Integer, Double and Nat: literals, arithmetic, the two kinds of division, and converting from one type to another with cast.",
   "authors": [
     "colinleach"
   ],
-  "contributors": []
+  "contributors": [],
+  "blurb": "The number types Integer, Double and Nat: literals, arithmetic, the two kinds of division, and converting from one type to another with cast."
 }

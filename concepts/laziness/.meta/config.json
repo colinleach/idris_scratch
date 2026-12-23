@@ -1,7 +1,7 @@
 {
-  "blurb": "Working out a value only when it is needed, with Lazy arguments and lazy fields in data types.",
   "authors": [
     "colinleach"
   ],
-  "contributors": []
+  "contributors": [],
+  "blurb": "Working out a value only when it is needed, with Lazy arguments and lazy fields in data types."
 }

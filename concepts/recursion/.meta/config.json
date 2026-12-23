@@ -1,7 +1,7 @@
 {
-  "blurb": "Functions that call themselves, in place of loops: base cases, recursive cases, building lists, and accumulators.",
   "authors": [
     "colinleach"
   ],
-  "contributors": []
+  "contributors": [],
+  "blurb": "Functions that call themselves, in place of loops: base cases, recursive cases, building lists, and accumulators."
 }

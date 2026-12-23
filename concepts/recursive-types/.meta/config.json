@@ -1,7 +1,7 @@
 {
-  "blurb": "Data types that refer to themselves, such as trees and expressions, and recursive functions that follow their shape.",
   "authors": [
     "colinleach"
   ],
-  "contributors": []
+  "contributors": [],
+  "blurb": "Data types that refer to themselves, such as trees and expressions, and recursive functions that follow their shape."
 }

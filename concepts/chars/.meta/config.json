@@ -1,7 +1,7 @@
 {
-  "blurb": "Single characters: testing and converting them, their codes, and turning strings into lists of characters and back.",
   "authors": [
     "colinleach"
   ],
-  "contributors": []
+  "contributors": [],
+  "blurb": "Single characters: testing and converting them, their codes, and turning strings into lists of characters and back."
 }

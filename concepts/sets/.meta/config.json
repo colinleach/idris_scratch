@@ -1,7 +1,7 @@
 {
-  "blurb": "Collections without duplicates with SortedSet: membership, union, intersection and difference.",
   "authors": [
     "colinleach"
   ],
-  "contributors": []
+  "contributors": [],
+  "blurb": "Collections without duplicates with SortedSet: membership, union, intersection and difference."
 }

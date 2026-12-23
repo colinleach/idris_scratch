@@ -9,7 +9,7 @@ It was started on 2026-12-23.
 - The fork has its `CLAUDE.md`, skills and helper scripts in `bin/`, adapted from the J fork.
 - `LEARNING_PATH_ROADMAP.md` plans the concepts, and `flowchart.md` is generated from it.
 - The docs of all 56 concepts are written, and marked ✅ in the roadmap.
-- One concept exercise is written: `lasagna`, with status `wip`, waiting for the user's review.
+- One concept exercise is written: `lasagna`, with status `wip`, which the user has reviewed and accepted for now.
 - On 2026-12-23, every example in the docs passed `bin/check-concept-docs`, both locally and with `--docker`, and every link passed `bin/check-links`.
   The docs have not been read by a person yet.
 
@@ -37,7 +37,7 @@ Checked on 2026-12-23 against the `exercism/idris-test-runner` image (Idris 0.8.
 
 - **The concept exercises**: 51 of the 52 planned are still to be written.
   `lasagna` sets the pattern for the rest.
-- **The test runner**: before the syllabus is published, students need a result for each test, and a `task_id`.
+- **The test runner** (needed before going live, confirmed by the user on 2026-12-23): students need a result for each test, and a `task_id`.
   This needs version 3 of the results, so a change to `exercism/idris-test-runner`, and perhaps to `tester`.
 - **`review-syllabus`**, the skill in the J fork that starts several agents to play students, was not adapted: its reviewers solve the exercises, so it can wait until there are some.
 - Introductions are written for the exercises as planned, and need another look when each is written.

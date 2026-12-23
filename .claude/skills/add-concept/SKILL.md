@@ -27,7 +27,7 @@ Under `concepts/<slug>/`:
 - `introduction.md`: the learner reads it before and during the exercise, so keep it short: only what the exercise needs.
   The exercises come later on this track, so write it for the exercise planned in the roadmap, and expect to revise it when that is written.
 - `links.json`: an array of `{"url": ..., "description": ...}` objects.
-- `.meta/config.json`: `blurb` (at most 350 characters), `authors` (GitHub usernames, `colinleach`) and `contributors` (may be empty).
+- `.meta/config.json`: `authors` (GitHub usernames, `colinleach`), `contributors` (may be empty) and `blurb` (at most 350 characters), in that order.
 
 Then add an entry to `concepts[]` in the top-level `config.json`, in syllabus order:
 

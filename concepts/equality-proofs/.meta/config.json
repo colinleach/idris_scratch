@@ -1,7 +1,7 @@
 {
-  "blurb": "Claims that two things are equal, written as types, and proved with Refl, induction, cong and rewrite.",
   "authors": [
     "colinleach"
   ],
-  "contributors": []
+  "contributors": [],
+  "blurb": "Claims that two things are equal, written as types, and proved with Refl, induction, cong and rewrite."
 }

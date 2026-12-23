@@ -1,7 +1,7 @@
 {
-  "blurb": "Describing what a program does to the world outside: printing, reading, putting actions in order, and keeping pure code apart.",
   "authors": [
     "colinleach"
   ],
-  "contributors": []
+  "contributors": [],
+  "blurb": "Describing what a program does to the world outside: printing, reading, putting actions in order, and keeping pure code apart."
 }

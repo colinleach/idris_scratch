@@ -1,7 +1,7 @@
 {
-  "blurb": "Changing the values inside a structure, such as a list, a Maybe or a type of your own, with map and the interface Functor.",
   "authors": [
     "colinleach"
   ],
-  "contributors": []
+  "contributors": [],
+  "blurb": "Changing the values inside a structure, such as a list, a Maybe or a type of your own, with map and the interface Functor."
 }

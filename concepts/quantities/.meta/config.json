@@ -1,7 +1,7 @@
 {
-  "blurb": "Saying how often an argument is used: exactly once, never when the program runs, or any number of times.",
   "authors": [
     "colinleach"
   ],
-  "contributors": []
+  "contributors": [],
+  "blurb": "Saying how often an argument is used: exactly once, never when the program runs, or any number of times."
 }

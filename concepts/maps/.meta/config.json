@@ -1,7 +1,7 @@
 {
-  "blurb": "Storing values under keys with SortedMap: building, looking up, inserting, deleting and updating.",
   "authors": [
     "colinleach"
   ],
-  "contributors": []
+  "contributors": [],
+  "blurb": "Storing values under keys with SortedMap: building, looking up, inserting, deleting and updating."
 }

@@ -1,7 +1,7 @@
 {
-  "blurb": "Pairs in which the type of the second part depends on the first value, for results whose length is not known in advance.",
   "authors": [
     "colinleach"
   ],
-  "contributors": []
+  "contributors": [],
+  "blurb": "Pairs in which the type of the second part depends on the first value, for results whose length is not known in advance."
 }

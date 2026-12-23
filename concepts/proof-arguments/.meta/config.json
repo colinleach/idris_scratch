@@ -1,7 +1,7 @@
 {
-  "blurb": "Functions that ask for a proof that their arguments are acceptable, and checks that give one.",
   "authors": [
     "colinleach"
   ],
-  "contributors": []
+  "contributors": [],
+  "blurb": "Functions that ask for a proof that their arguments are acceptable, and checks that give one."
 }

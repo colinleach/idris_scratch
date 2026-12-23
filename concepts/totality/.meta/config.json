@@ -1,7 +1,7 @@
 {
-  "blurb": "Functions that cover every case and always finish: the total keyword, how Idris checks it, and fuel for functions that it cannot check.",
   "authors": [
     "colinleach"
   ],
-  "contributors": []
+  "contributors": [],
+  "blurb": "Functions that cover every case and always finish: the total keyword, how Idris checks it, and fuel for functions that it cannot check."
 }

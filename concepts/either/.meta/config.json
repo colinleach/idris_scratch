@@ -1,7 +1,7 @@
 {
-  "blurb": "Results that can fail with a reason: Left for an error, Right for a result, and error types of your own.",
   "authors": [
     "colinleach"
   ],
-  "contributors": []
+  "contributors": [],
+  "blurb": "Results that can fail with a reason: Left for an error, Right for a result, and error types of your own."
 }

@@ -1,7 +1,7 @@
 {
-  "blurb": "Comparing values with ==, /=, < and friends, and choosing between results with if, then and else.",
   "authors": [
     "colinleach"
   ],
-  "contributors": []
+  "contributors": [],
+  "blurb": "Comparing values with ==, /=, < and friends, and choosing between results with if, then and else."
 }

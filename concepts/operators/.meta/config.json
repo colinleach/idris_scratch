@@ -1,7 +1,7 @@
 {
-  "blurb": "Defining operators with a precedence, and giving +, - and * a meaning for types of your own.",
   "authors": [
     "colinleach"
   ],
-  "contributors": []
+  "contributors": [],
+  "blurb": "Defining operators with a precedence, and giving +, - and * a meaning for types of your own."
 }

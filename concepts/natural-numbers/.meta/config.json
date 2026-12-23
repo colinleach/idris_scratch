@@ -1,7 +1,7 @@
 {
-  "blurb": "The numbers from 0 up as a data type with two constructors, Z and S: matching on them, recursion, minus, and conversion.",
   "authors": [
     "colinleach"
   ],
-  "contributors": []
+  "contributors": [],
+  "blurb": "The numbers from 0 up as a data type with two constructors, Z and S: matching on them, recursion, minus, and conversion."
 }

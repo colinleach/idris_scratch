@@ -1,7 +1,7 @@
 {
-  "blurb": "Splitting a program into files, importing names, and deciding what others can see with export and public export.",
   "authors": [
     "colinleach"
   ],
-  "contributors": []
+  "contributors": [],
+  "blurb": "Splitting a program into files, importing names, and deciding what others can see with export and public export."
 }

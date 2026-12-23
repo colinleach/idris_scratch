@@ -1,7 +1,7 @@
 {
-  "blurb": "Idris basics: definitions with type signatures, functions and how to call them, integer arithmetic, comments, holes, and the layout of an exercise file.",
   "authors": [
     "colinleach"
   ],
-  "contributors": []
+  "contributors": [],
+  "blurb": "Idris basics: definitions with type signatures, functions and how to call them, integer arithmetic, comments, holes, and the layout of an exercise file."
 }

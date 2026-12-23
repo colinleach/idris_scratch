@@ -1,7 +1,7 @@
 {
-  "blurb": "Lists whose length is part of their type, so that the compiler checks it: the first dependent type.",
   "authors": [
     "colinleach"
   ],
-  "contributors": []
+  "contributors": [],
+  "blurb": "Lists whose length is part of their type, so that the compiler checks it: the first dependent type."
 }

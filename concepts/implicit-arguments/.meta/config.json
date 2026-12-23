@@ -1,7 +1,7 @@
 {
-  "blurb": "Arguments that Idris works out by itself, passing arguments by name, and arguments with a default value.",
   "authors": [
     "colinleach"
   ],
-  "contributors": []
+  "contributors": [],
+  "blurb": "Arguments that Idris works out by itself, passing arguments by name, and arguments with a default value."
 }

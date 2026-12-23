@@ -1,7 +1,7 @@
 {
-  "blurb": "Data types whose constructors fix part of the type, to describe states and rule out wrong ones.",
   "authors": [
     "colinleach"
   ],
-  "contributors": []
+  "contributors": [],
+  "blurb": "Data types whose constructors fix part of the type, to describe states and rule out wrong ones."
 }

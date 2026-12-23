@@ -1,7 +1,7 @@
 {
-  "blurb": "Building text from values, with show, string interpolation and padding.",
   "authors": [
     "colinleach"
   ],
-  "contributors": []
+  "contributors": [],
+  "blurb": "Building text from values, with show, string interpolation and padding."
 }

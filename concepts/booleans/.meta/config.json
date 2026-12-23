@@ -1,7 +1,7 @@
 {
-  "blurb": "The values True and False, the operators && and ||, the function not, and how they combine.",
   "authors": [
     "colinleach"
   ],
-  "contributors": []
+  "contributors": [],
+  "blurb": "The values True and False, the operators && and ||, the function not, and how they combine."
 }
