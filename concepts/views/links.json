@@ -1,0 +1,10 @@
+[
+  {
+    "url": "https://idris2.readthedocs.io/en/latest/tutorial/views.html",
+    "description": "Views and the with rule, in A Crash Course in Idris 2"
+  },
+  {
+    "url": "https://idris-lang.github.io/Idris2/base/docs/Data.List.Views.html",
+    "description": "Data.List.Views, the library module"
+  }
+]

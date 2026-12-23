@@ -1,0 +1,10 @@
+[
+  {
+    "url": "https://idris2.readthedocs.io/en/latest/tutorial/interactive.html",
+    "description": "Interactive Editing, in A Crash Course in Idris 2"
+  },
+  {
+    "url": "https://idris2.readthedocs.io/en/latest/typedd/typedd.html",
+    "description": "Type-Driven Development with Idris: updates for Idris 2"
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://github.com/idris-community/idris2-tutorial/blob/main/src/Tutorial/Eq.md",
+    "description": "Propositional Equality, in Functional Programming in Idris 2"
+  },
+  {
+    "url": "https://idris2.readthedocs.io/en/latest/tutorial/theorems.html",
+    "description": "Theorem Proving, in A Crash Course in Idris 2"
+  },
+  {
+    "url": "https://idris2.readthedocs.io/en/latest/proofs/propositional.html",
+    "description": "Propositional equality, in the Idris documentation"
+  }
+]

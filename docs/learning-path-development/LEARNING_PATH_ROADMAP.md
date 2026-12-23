@@ -371,14 +371,14 @@ Whether its exercise is written too is recorded in `config.json`, and shown in `
   `about.md` also covers functions with a varying number of arguments, and types being erased.
 - **Concept Exercise**: *Factory Sensors* (`factory-sensors`, existing story, from `julia/factory-sensors`): read sensors that each give their own type of reading.
 
-### `dependent-pairs`
+### `dependent-pairs` ✅
 
 - **Prerequisites**: `fin`
 - **Teaches**: `(n ** Vect n a)`, why filtering a vector needs one, building and matching them, `_` for the first part, and `fst` and `snd`.
   `about.md` also covers `DPair`, `Exists` and `Subset`, and dependent records.
 - **Concept Exercise**: *Elyse's Transformative Enchantments* (`elyses-transformative-enchantments`, existing story, from `javascript/elyses-transformative-enchantments`): transform decks whose new size is known only when the trick is done.
 
-### `equality-proofs`
+### `equality-proofs` ✅
 
 - **Prerequisites**: `vectors`, `totality`
 - **Teaches**: `=` as a type, `Refl`, proofs by computation, proofs by induction, `cong`, `sym` and `trans`, and `rewrite`.
@@ -386,34 +386,34 @@ Whether its exercise is written too is recorded in `config.json`, and shown in `
 - **Concept Exercise**: *Arbiter's Door* (`arbiters-door`, existing story, from `lean/arbiters-door`): open a door that accepts no claim without a proof.
 - **Note**: The proofs are checked by the compiler, so the tests only need to use them.
 
-### `proof-arguments`
+### `proof-arguments` ✅
 
 - **Prerequisites**: `equality-proofs`, `maybe`
 - **Teaches**: Predicates as types, `LTE`, `NonEmpty` and `Elem`, `auto` implicit arguments, functions that ask for a proof, `So`, and building one with `isLTE` or `choose`.
   `about.md` also covers `Void`, `Not` and `absurd`, and writing a predicate of one's own.
 - **Concept Exercise**: *Guardian's Scale* (`guardians-scale`, existing story, from `lean/guardians-scale`): let only loads that are proved light enough cross a bridge.
 
-### `decidable-equality`
+### `decidable-equality` ✅
 
 - **Prerequisites**: `proof-arguments`, `interfaces`
 - **Teaches**: `Dec`, `Yes` and `No`, `DecEq` and `decEq`, using the proof in the `Yes` branch, the difference from `==`, and implementing `DecEq` for a small type.
   `about.md` also covers `isYes`, `with`, and `impossible`.
 - **Concept Exercise**: *FaceID 2.0* (`faceid-2`, existing story, from `csharp/faceid-2`): admit only faces that are proved to match.
 
-### `quantities`
+### `quantities` ✅
 
 - **Prerequisites**: `implicit-arguments`, `tuples`
 - **Teaches**: The quantities `0`, `1` and unrestricted, erased arguments, linear arguments used exactly once, linear functions in types, and the errors for using a value too often or not at all.
   `about.md` also covers erasure of implicit arguments, resource protocols, `LPair`, and `Data.Linear`.
 - **Concept Exercise**: *Cloakroom* (`cloakroom`, new story): run a cloakroom where no ticket can be lost or used twice.
 
-### `interactive-editing`
+### `interactive-editing` ✅
 
 - **Prerequisites**: `pattern-matching`, `lists`
 - **Teaches**: Holes as a way to work, looking at a hole's type and context with `:t`, splitting cases, adding clauses, searching for a definition, and the type, define, refine steps.
 - **Concept Exercise**: None: docs only
 
-### `views`
+### `views` ✅
 
 - **Prerequisites**: `decidable-equality`
 - **Teaches**: The `with` rule, matching on the result of an expression, views such as `SnocList` and `Data.List.Views`, recursion on a view, and writing a view.

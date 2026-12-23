@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://github.com/idris-community/idris2-tutorial/blob/main/src/Tutorial/Predicates.md",
+    "description": "Predicates and Proof Search, in Functional Programming in Idris 2"
+  },
+  {
+    "url": "https://idris2.readthedocs.io/en/latest/tutorial/miscellany.html#auto-implicit-arguments",
+    "description": "Auto implicit arguments, in A Crash Course in Idris 2"
+  },
+  {
+    "url": "https://idris-lang.github.io/Idris2/base/docs/Data.So.html",
+    "description": "Data.So, the library module"
+  }
+]

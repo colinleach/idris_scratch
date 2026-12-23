@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://idris2.readthedocs.io/en/latest/tutorial/typesfuns.html#dependent-pairs",
+    "description": "Dependent Pairs, in A Crash Course in Idris 2"
+  },
+  {
+    "url": "https://github.com/idris-community/idris2-tutorial/blob/main/src/Tutorial/DPair.md",
+    "description": "Sigma Types, in Functional Programming in Idris 2"
+  },
+  {
+    "url": "https://idris-lang.github.io/Idris2/base/docs/Data.DPair.html",
+    "description": "Data.DPair, the library module"
+  }
+]

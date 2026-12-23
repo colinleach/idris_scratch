@@ -169,15 +169,20 @@ indexed-types -->|type-level-functions| type-level-functions["factory-sensors"]
 style type-level-functions fill:#cfc
 
 fin -->|dependent-pairs| dependent-pairs["elyses-transformative-enchantments"]
+style dependent-pairs fill:#cfc
 
 vectors -->|equality-proofs| equality-proofs["arbiters-door"]
 totality -->|equality-proofs| equality-proofs["arbiters-door"]
+style equality-proofs fill:#cfc
 
 equality-proofs -->|proof-arguments| proof-arguments["guardians-scale"]
+style proof-arguments fill:#cfc
 
 proof-arguments -->|decidable-equality| decidable-equality["faceid-2"]
 interfaces -->|decidable-equality| decidable-equality["faceid-2"]
+style decidable-equality fill:#cfc
 
 implicit-arguments -->|quantities| quantities["cloakroom"]
 tuples -->|quantities| quantities["cloakroom"]
+style quantities fill:#cfc
 ```

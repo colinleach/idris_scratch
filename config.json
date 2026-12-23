@@ -757,6 +757,41 @@
       "uuid": "ac929b1d-8224-4895-b5d2-af968b8ddf0a",
       "slug": "type-level-functions",
       "name": "Type-Level Functions"
+    },
+    {
+      "uuid": "6291c2d8-abed-4091-99cb-066108bd7430",
+      "slug": "dependent-pairs",
+      "name": "Dependent Pairs"
+    },
+    {
+      "uuid": "561beb57-1c96-4da9-991c-835685852e41",
+      "slug": "equality-proofs",
+      "name": "Equality Proofs"
+    },
+    {
+      "uuid": "f70c61cb-8359-400f-90ff-1bb4356344bc",
+      "slug": "proof-arguments",
+      "name": "Proof Arguments"
+    },
+    {
+      "uuid": "d64ee790-a31e-4381-9992-cbf68c8a8715",
+      "slug": "decidable-equality",
+      "name": "Decidable Equality"
+    },
+    {
+      "uuid": "8eb2d193-5e9e-40e4-a67d-4ffb061001d4",
+      "slug": "quantities",
+      "name": "Quantities"
+    },
+    {
+      "uuid": "893c145d-2536-4b78-a9a1-43b1086f9bbe",
+      "slug": "interactive-editing",
+      "name": "Interactive Editing"
+    },
+    {
+      "uuid": "9b6eb5b8-3753-40cc-9361-98a6c7eb55b9",
+      "slug": "views",
+      "name": "Views"
     }
   ],
   "key_features": [

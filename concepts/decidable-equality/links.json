@@ -1,0 +1,10 @@
+[
+  {
+    "url": "https://github.com/idris-community/idris2-tutorial/blob/main/src/Tutorial/Eq.md",
+    "description": "Propositional Equality, in Functional Programming in Idris 2"
+  },
+  {
+    "url": "https://idris-lang.github.io/Idris2/base/docs/Decidable.Equality.html",
+    "description": "Decidable.Equality, the library module"
+  }
+]

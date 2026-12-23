@@ -148,8 +148,8 @@ Circle.area 2 -- => 12.0
 If the types differ, Idris chooses the right function by itself.
 Here they do not, so the namespace has to be given.
 
-Each data type and record has a namespace of its own for its constructors or fields.
-This is why two records can have fields with the same name.
+Each record has a namespace of its own for its fields, which is why two records can have fields with the same name.
+The constructors of a data type do not, so two types in one namespace cannot share a constructor name.
 
 ## Clashing names
 
