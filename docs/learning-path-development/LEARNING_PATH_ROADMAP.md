@@ -44,20 +44,20 @@ None is hard to change before the exercises are written.
 A ✅ marks a concept whose docs are written.
 Whether its exercise is written too is recorded in `config.json`, and shown in `flowchart.md`.
 
-### `basics`
+### `basics` ✅
 
 - **Prerequisites**: None
 - **Teaches**: Definitions with a type signature, function application without parentheses or commas, `Integer` with `+`, `-` and `*`, reading a type such as `Integer -> Integer -> Integer`, negative arguments, definitions having to come before their use, `--` and `{- -}` comments, holes such as `?area_rhs`, `module` and `export`.
   `about.md` also covers the REPL, `|||` documentation comments, and names.
 - **Concept Exercise**: *Lasagna* (`lasagna`, existing story, from `julia/lasagna`): compute preparation, remaining and total cooking times with simple functions.
 
-### `booleans`
+### `booleans` ✅
 
 - **Prerequisites**: `basics`
 - **Teaches**: `Bool`, `True` and `False`, `&&`, `||` and `not`, precedence, and short-circuit evaluation.
 - **Concept Exercise**: *Annalyn's Infiltration* (`annalyns-infiltration`, existing story, from `julia/annalyns-infiltration`): decide which rescue actions are possible.
 
-### `numbers`
+### `numbers` ✅
 
 - **Prerequisites**: `booleans`
 - **Teaches**: `Integer`, `Double` and `Nat`, literals taking their type from the context, no implicit conversion, `cast`, `/` for `Double`, `div` and `mod`, and `floor` and `ceiling`.
@@ -65,7 +65,7 @@ Whether its exercise is written too is recorded in `config.json`, and shown in `
 - **Concept Exercise**: *Currency Exchange* (`currency-exchange`, existing story, from `julia/currency-exchange`): work out exchanged values, numbers of bills and leftovers.
 - **Note**: The exercise must not need `if` or comparisons.
 
-### `conditionals`
+### `conditionals` ✅
 
 - **Prerequisites**: `numbers`
 - **Teaches**: `==`, `/=`, `<`, `>`, `<=` and `>=`, `if ... then ... else` as an expression, both branches having the same type, `else` being compulsory, `else if`, and `min` and `max`.

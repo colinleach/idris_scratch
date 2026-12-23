@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://idris2.readthedocs.io/en/latest/tutorial/typesfuns.html",
+    "description": "Types and Functions, in A Crash Course in Idris 2"
+  },
+  {
+    "url": "https://github.com/idris-community/idris2-tutorial/blob/main/src/Tutorial/Intro.md",
+    "description": "Introduction, in Functional Programming in Idris 2"
+  },
+  {
+    "url": "https://idris2.readthedocs.io/en/latest/tutorial/starting.html",
+    "description": "Getting Started, in A Crash Course in Idris 2"
+  }
+]

@@ -1,0 +1,10 @@
+[
+  {
+    "url": "https://idris-lang.github.io/Idris2/prelude/docs/Prelude.EqOrd.html",
+    "description": "Prelude.EqOrd, which defines the comparison operators"
+  },
+  {
+    "url": "https://idris2.readthedocs.io/en/latest/tutorial/typesfuns.html#more-expressions",
+    "description": "More Expressions, in A Crash Course in Idris 2"
+  }
+]

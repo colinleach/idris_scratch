@@ -522,6 +522,28 @@
       }
     ]
   },
+  "concepts": [
+    {
+      "uuid": "9c156749-db92-4628-aee8-1c6e50859fa8",
+      "slug": "basics",
+      "name": "Basics"
+    },
+    {
+      "uuid": "eafc61a9-566a-4ebc-9bd8-8b4a670631e3",
+      "slug": "booleans",
+      "name": "Booleans"
+    },
+    {
+      "uuid": "6b4fa9b8-6eb2-4e2e-bfbc-2b76efdf7d2a",
+      "slug": "numbers",
+      "name": "Numbers"
+    },
+    {
+      "uuid": "54054e5b-29ac-4ec8-af56-d98b264dd9a9",
+      "slug": "conditionals",
+      "name": "Conditionals"
+    }
+  ],
   "key_features": [
     {
       "title": "Dependently typed",

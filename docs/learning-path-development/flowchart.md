@@ -15,12 +15,16 @@ Docs-only concepts have no exercise, so they don't appear, and arrows from them 
 graph TD
 
 start(("Start")) -->|basics| basics["lasagna"]
+style basics fill:#cfc
 
 basics -->|booleans| booleans["annalyns-infiltration"]
+style booleans fill:#cfc
 
 booleans -->|numbers| numbers["currency-exchange"]
+style numbers fill:#cfc
 
 numbers -->|conditionals| conditionals["cars-assemble"]
+style conditionals fill:#cfc
 
 conditionals -->|local-definitions| local-definitions["expedition-rations"]
 

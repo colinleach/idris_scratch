@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://idris2.readthedocs.io/en/latest/tutorial/typesfuns.html#primitive-types",
+    "description": "Primitive Types, in A Crash Course in Idris 2"
+  },
+  {
+    "url": "https://idris-lang.github.io/Idris2/prelude/docs/Prelude.Num.html",
+    "description": "Prelude.Num, which defines the arithmetic operators"
+  },
+  {
+    "url": "https://0.30000000000000004.com/",
+    "description": "Why 0.1 + 0.2 is not 0.3"
+  }
+]

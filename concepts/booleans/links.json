@@ -1,0 +1,10 @@
+[
+  {
+    "url": "https://idris-lang.github.io/Idris2/prelude/docs/Prelude.Basics.html",
+    "description": "Prelude.Basics, which defines Bool and its operators"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Boolean_algebra",
+    "description": "Boolean algebra, on Wikipedia"
+  }
+]
