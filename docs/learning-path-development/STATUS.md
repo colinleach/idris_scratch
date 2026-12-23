@@ -38,7 +38,7 @@ Checked on 2026-12-23 against the `exercism/idris-test-runner` image (Idris 0.8.
 
 ## Deferred work
 
-- **The concept exercises**: 11 of the 52 planned are still to be written, starting with `monad-transformers`.
+- **The concept exercises**: 11 of the 52 planned are still to be written, starting with `laziness`.
   `lasagna` sets the pattern for the rest.
 - **The test runner** (needed before going live, confirmed by the user on 2026-12-23): students need a result for each test, and a `task_id`.
   This needs version 3 of the results, so a change to `exercism/idris-test-runner`, and perhaps to `tester`.
