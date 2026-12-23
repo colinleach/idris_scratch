@@ -43,6 +43,6 @@ Checked on 2026-12-23 against the `exercism/idris-test-runner` image (Idris 0.8.
 - **Holes inside proofs**: the tests of `arbiters-door` find a proof that is a hole, but not a hole inside `cong`, `sym` or `trans`, as in `cong S ?rest`, because the proofs there are erased.
 - **The test runner** (needed before going live, confirmed by the user on 2026-12-23): students need a result for each test, and a `task_id`.
   This needs version 3 of the results, so a change to `exercism/idris-test-runner`, and perhaps to `tester`.
-- **`review-syllabus`**, the skill in the J fork that starts several agents to play students, was not adapted: its reviewers solve the exercises, so it had to wait until there were some, which is now the case.
+- **A review by agents that play students**: the `review-syllabus` skill was adapted from the OCaml fork on 2026-12-23, and its tool is tested, but the review itself has not run yet.
 - No practice exercise has `practices` or `prerequisites`.
 - *Harvest Festival* and *Cloakroom* are new stories, so they need icons, as the Lean stories may too.
