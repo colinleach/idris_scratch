@@ -100,20 +100,20 @@ style either fill:#0f0
 
 generics -->|interfaces| interfaces["airport-robot"]
 records -->|interfaces| interfaces["airport-robot"]
-style interfaces fill:#cfc
+style interfaces fill:#0f0
 
 interfaces -->|ordering| ordering["blorkemon-cards"]
-style ordering fill:#cfc
+style ordering fill:#0f0
 
 interfaces -->|operators| operators["dead-reckoning"]
-style operators fill:#cfc
+style operators fill:#0f0
 
 interfaces -->|monoids| monoids["harvest-festival"]
 folds -->|monoids| monoids["harvest-festival"]
-style monoids fill:#cfc
+style monoids fill:#0f0
 
 folds -->|maps| maps["high-score-board"]
-style maps fill:#cfc
+style maps fill:#0f0
 
 maps -->|sets| sets["gotta-snatch-em-all"]
 style sets fill:#cfc

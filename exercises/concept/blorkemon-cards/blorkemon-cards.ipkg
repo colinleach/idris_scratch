@@ -1,0 +1,4 @@
+package blorkemon-cards
+depends = contrib
+modules = BlorkemonCards
+sourcedir = "src"

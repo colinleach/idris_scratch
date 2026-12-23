@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "src/HighScoreBoard.idr"
+    ],
+    "test": [
+      "test/src/Main.idr"
+    ],
+    "exemplar": [
+      ".meta/Exemplar.idr"
+    ]
+  },
+  "forked_from": [
+    "gleam/high-score-board"
+  ],
+  "blurb": "Learn about maps by keeping the scores of an arcade game."
+}

@@ -1,0 +1,10 @@
+[custom.all.blorkemon-cards]
+type = "local"
+path = "."
+ipkg = "blorkemon-cards.ipkg"
+test = "test/test.ipkg"
+
+[custom.all.blorkemon-cards-test]
+type = "local"
+path = "test"
+ipkg = "test.ipkg"

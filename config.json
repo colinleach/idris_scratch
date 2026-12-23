@@ -352,6 +352,68 @@
           "data-types"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "airport-robot",
+        "name": "Airport Robot",
+        "uuid": "0c934f32-b75c-4777-93ef-a104f854ff46",
+        "concepts": [
+          "interfaces"
+        ],
+        "prerequisites": [
+          "generics",
+          "records"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "blorkemon-cards",
+        "name": "Blorkemon Cards",
+        "uuid": "f426e994-b912-4e8c-8051-4d960cd3672a",
+        "concepts": [
+          "ordering"
+        ],
+        "prerequisites": [
+          "interfaces"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "dead-reckoning",
+        "name": "Dead Reckoning",
+        "uuid": "b6651318-18bf-4b99-8ef0-b0daf424975b",
+        "concepts": [
+          "operators"
+        ],
+        "prerequisites": [
+          "interfaces"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "harvest-festival",
+        "name": "Harvest Festival",
+        "uuid": "866af279-7c1f-4d87-9e3c-b3d067e5ccbc",
+        "concepts": [
+          "monoids"
+        ],
+        "prerequisites": [
+          "interfaces",
+          "folds"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "high-score-board",
+        "name": "High Score Board",
+        "uuid": "334eeb30-7afd-4305-b264-997b7929391b",
+        "concepts": [
+          "maps"
+        ],
+        "prerequisites": [
+          "folds"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [

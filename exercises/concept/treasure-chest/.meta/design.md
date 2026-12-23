@@ -30,6 +30,7 @@ Teach the `generics` concept: types with parameters, and functions that work for
 
 ## Notes for maintainers
 
-- The originals define the types themselves, and then only get the treasure.
-  Tasks 2 to 5 are new here, and follow the OCaml track's version.
-- The type `UnlockResult` of the originals is `Maybe` here.
+- In the originals, students define the types themselves.
+  Task 1 is in both, and returns a `Maybe`, as in `elm/treasure-chest`.
+- Task 2 is a more general form of `multiplyTreasure` in `elm/treasure-chest`.
+  Tasks 3 to 5 are in neither, and follow the OCaml track's version.

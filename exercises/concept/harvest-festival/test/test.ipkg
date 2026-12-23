@@ -1,0 +1,6 @@
+package harvest-festival-test
+depends = harvest-festival
+  , tester
+main = Main
+executable = "harvest-festival-test"
+sourcedir = "src"

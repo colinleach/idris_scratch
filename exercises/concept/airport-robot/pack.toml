@@ -1,0 +1,10 @@
+[custom.all.airport-robot]
+type = "local"
+path = "."
+ipkg = "airport-robot.ipkg"
+test = "test/test.ipkg"
+
+[custom.all.airport-robot-test]
+type = "local"
+path = "test"
+ipkg = "test.ipkg"

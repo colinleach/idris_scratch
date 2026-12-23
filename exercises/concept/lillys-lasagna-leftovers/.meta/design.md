@@ -30,4 +30,5 @@ Teach the `implicit-arguments` concept, through the form that is most useful by 
 
 - The stub gives all the signatures, since the tests need them to compile.
 - Tasks 3 and 5 have tests that fail if a default argument is not passed on.
+- The default time for a layer in task 1 is new, since a list needs no optional argument.
 - The style of task 2 replaces the keywords of the original.

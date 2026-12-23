@@ -1,0 +1,4 @@
+package airport-robot
+depends = contrib
+modules = AirportRobot
+sourcedir = "src"

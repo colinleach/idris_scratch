@@ -1,0 +1,6 @@
+package dead-reckoning-test
+depends = dead-reckoning
+  , tester
+main = Main
+executable = "dead-reckoning-test"
+sourcedir = "src"

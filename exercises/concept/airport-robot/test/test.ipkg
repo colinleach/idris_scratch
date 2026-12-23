@@ -1,0 +1,6 @@
+package airport-robot-test
+depends = airport-robot
+  , tester
+main = Main
+executable = "airport-robot-test"
+sourcedir = "src"

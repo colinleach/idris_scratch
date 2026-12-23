@@ -1,0 +1,10 @@
+[custom.all.dead-reckoning]
+type = "local"
+path = "."
+ipkg = "dead-reckoning.ipkg"
+test = "test/test.ipkg"
+
+[custom.all.dead-reckoning-test]
+type = "local"
+path = "test"
+ipkg = "test.ipkg"

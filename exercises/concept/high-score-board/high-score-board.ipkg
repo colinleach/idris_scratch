@@ -1,0 +1,4 @@
+package high-score-board
+depends = contrib
+modules = HighScoreBoard
+sourcedir = "src"

@@ -1,0 +1,4 @@
+package dead-reckoning
+depends = contrib
+modules = DeadReckoning
+sourcedir = "src"

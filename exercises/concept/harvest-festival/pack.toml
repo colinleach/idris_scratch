@@ -1,0 +1,10 @@
+[custom.all.harvest-festival]
+type = "local"
+path = "."
+ipkg = "harvest-festival.ipkg"
+test = "test/test.ipkg"
+
+[custom.all.harvest-festival-test]
+type = "local"
+path = "test"
+ipkg = "test.ipkg"

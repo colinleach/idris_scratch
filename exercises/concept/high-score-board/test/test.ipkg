@@ -1,0 +1,6 @@
+package high-score-board-test
+depends = high-score-board
+  , tester
+main = Main
+executable = "high-score-board-test"
+sourcedir = "src"

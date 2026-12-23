@@ -1,0 +1,4 @@
+package harvest-festival
+depends = contrib
+modules = HarvestFestival
+sourcedir = "src"

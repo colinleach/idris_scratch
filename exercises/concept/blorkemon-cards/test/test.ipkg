@@ -1,0 +1,6 @@
+package blorkemon-cards-test
+depends = blorkemon-cards
+  , tester
+main = Main
+executable = "blorkemon-cards-test"
+sourcedir = "src"

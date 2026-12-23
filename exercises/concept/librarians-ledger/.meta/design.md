@@ -28,5 +28,6 @@ Teach the `folds` concept: turning a list into one value with `foldl`, rather th
 
 ## Notes for maintainers
 
+- Tasks 2 and 5 come from `factor/librarians-ledger`, and the others follow the OCaml track's version.
 - The tests cannot tell a fold from recursion.
 - An account that overpays is limited in task 2 only, so tasks 4 and 5 stay simple.
