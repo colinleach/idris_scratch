@@ -8,10 +8,8 @@ description: Write a complete concept exercise for the Exercism Idris track, giv
 Full documentation is at <https://exercism.org/docs/building/tracks/concept-exercises>.
 Follow the Markdown, wording and link style in `CLAUDE.md`: in particular, no contractions.
 
-Once `exercises/concept/lasagna/` (concept `basics`) exists, it is the model for every concept exercise: read it before starting, and copy its structure.
-Until then, see `../ocaml_scratch/exercises/concept/lasagna/` for the docs and metadata, and `exercises/practice/two-fer/` for the Idris files.
-
-This skill was written before the first Idris concept exercise, so expect to correct it: update it, and `CLAUDE.md`, with what that exercise teaches you.
+`exercises/concept/lasagna/` (concept `basics`) is the model for every concept exercise: read it before starting, and copy its structure.
+If an exercise teaches you something that this skill or `CLAUDE.md` has wrong or leaves out, correct them.
 
 ## Before starting
 
@@ -45,10 +43,12 @@ In `exercises/concept/<slug>/`, where `<Pascal>` is the slug in `PascalCase`:
   The stub declares the types that the tests use, with `public export` when the tests need the constructors.
   A type that the tests use must exist before anything compiles, so a task cannot be to declare it.
 - `.meta/Exemplar.idr`: the reference solution, with the same `module` line as the stub, using only the concept and its prerequisites.
-- `test/src/Main.idr`, written by hand, in task order, like the tests of the practice exercises.
-  Start each test's name with its task, as in `test "1. expected minutes in the oven" (assertEq expectedMinutesInOven 40)`, since the runner reports no tasks.
+- `test/src/Main.idr`, written by hand, in task order.
+  Copy the helper `testEq` from `lasagna`, which delays each test's evaluation: with a plain `test "..." (assertEq ...)`, one hole anywhere hides every result.
+  Any other helper, such as one for `Bool` or `Double` results, needs a `Lazy` argument and the `pure ()` line too.
+  Start each test's name with its task, as in `testEq "1. expected minutes in the oven" expectedMinutesInOven 40`, since the runner reports no tasks.
   Aim for 3 or more tests per task, including the edge cases from the instructions.
-- `<slug>.ipkg`, `pack.toml` and `test/test.ipkg`, copied from a practice exercise and renamed.
+- `<slug>.ipkg`, `pack.toml` and `test/test.ipkg`, copied from `lasagna` and renamed.
 - `.docs/introduction.md.tpl`: `# Introduction`, a blank line, and `%{concept:<concept>}`.
   Generate `.docs/introduction.md` with `bin/configlet generate -e <slug> -u -y`; never edit it by hand.
 - `.docs/instructions.md`: a short story, then a `## N. Title` section per task.
@@ -67,6 +67,7 @@ Put trial solutions in the scratchpad, never in the exercise directory.
 
 1. The exemplar passes: `bin/test-exercise exercises/concept/<slug>`.
 2. The stub compiles: with `--stub`, the status is `fail`, with a message about an unimplemented hole, and not `error`.
+   With only the first tasks done, the results of those tasks are shown too.
 3. Wrong solutions fail: try a few plausible mistakes, and one correct solution written differently from the exemplar, which should pass.
    For a concept that the compiler checks, such as proofs, check that the mistake gives `error`.
 4. Each example in the instructions gives the result shown.

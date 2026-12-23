@@ -1,0 +1,6 @@
+package lasagna-test
+depends = lasagna
+  , tester
+main = Main
+executable = "lasagna-test"
+sourcedir = "src"

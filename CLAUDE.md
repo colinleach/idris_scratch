@@ -93,7 +93,7 @@ Each exercise is a directory, where `<Pascal>` is the slug in `PascalCase`:
 - `example/<Pascal>.idr` (practice) or `.meta/Exemplar.idr` (concept): the reference solution.
 - `.meta/config.json` (files and authors), `.meta/tests.toml` (practice only), `.meta/design.md` (concept only) and `.docs/`.
 
-There are no concept exercises yet.
+`exercises/concept/lasagna/` is the model for the concept exercises.
 
 ### The test runner
 
@@ -101,8 +101,9 @@ It writes `results.json` **version 1**: one status for the whole run, and one me
 
 - A compile error anywhere gives `error`, with the compiler's message.
 - A failed test gives `fail`, with everything that the test program printed.
-- **A hole that is reached stops the whole program**: the run is a `fail`, and the message is only `Encountered unimplemented hole Lasagna.preparationTime_rhs`.
-  So a student who has done only the first tasks does not see their results.
+- **A hole that is reached stops the whole program**: the run is a `fail`, and the message starts with `Encountered unimplemented hole Lasagna.preparationTime_rhs`.
+  `test "..." (assertEq actual expected)` evaluates `actual` while the list of tests is being built, so one hole hides every result.
+  The tests of concept exercises use a helper with a `Lazy` argument instead, `testEq` in `lasagna`, so that the results of the tasks before the hole are shown.
 
 ## Writing Markdown docs
 

@@ -89,4 +89,6 @@ Leave both as they are.
 
 A name that starts with `?` is a *hole*: a part of the program that is not written yet.
 Replace each hole with your own code.
-A program that reaches a hole stops, with a message such as `Encountered unimplemented hole`, so work through the tasks in order, and expect the tests to pass only when every hole is filled.
+A program that reaches a hole stops, with a message such as `Encountered unimplemented hole`, so work through the tasks in order.
+The tests run in the same order, so you also see the results of the tasks before the hole.
+Where a test fails, `left` is your result, and `right` is the expected one.

@@ -1,0 +1,10 @@
+[custom.all.lasagna]
+type = "local"
+path = "."
+ipkg = "lasagna.ipkg"
+test = "test/test.ipkg"
+
+[custom.all.lasagna-test]
+type = "local"
+path = "test"
+ipkg = "test.ipkg"

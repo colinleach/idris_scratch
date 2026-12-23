@@ -9,7 +9,7 @@ It was started on 2026-12-23.
 - The fork has its `CLAUDE.md`, skills and helper scripts in `bin/`, adapted from the J fork.
 - `LEARNING_PATH_ROADMAP.md` plans the concepts, and `flowchart.md` is generated from it.
 - The docs of all 56 concepts are written, and marked ✅ in the roadmap.
-  No concept exercise is written yet.
+- One concept exercise is written: `lasagna`, with status `wip`, waiting for the user's review.
 - On 2026-12-23, every example in the docs passed `bin/check-concept-docs`, both locally and with `--docker`, and every link passed `bin/check-links`.
   The docs have not been read by a person yet.
 
@@ -21,6 +21,8 @@ It was started on 2026-12-23.
 - **`string-formatting` and `local-definitions` before `pattern-matching`** (2026-12-23, by Claude): almost every later introduction uses `\{ }` in strings, `let` or `where`, so no student should be able to skip them.
 - **`arrays` and `monad-transformers`** (2026-12-23, agreed with the user): added as docs-only concepts, with most of the space for linear arrays, which students have found hard to learn.
 - **Checked code in docs** (2026-12-23, by Claude): results are written as `-- => 12`, and expected errors as `-- Error: ...`, so that `bin/check-concept-docs` can compile and run every example.
+- **Exercises started** (2026-12-23, by the user): `lasagna` first, then a pause for the user's review, then the rest one after another.
+- **`testEq` in the tests of concept exercises** (2026-12-23, by Claude): it delays each test, so that a hole does not hide the results of the tasks before it.
 
 ## The test runner
 
@@ -28,12 +30,13 @@ Checked on 2026-12-23 against the `exercism/idris-test-runner` image (Idris 0.8.
 
 - `results.json` is version 1: one status and one message for the whole run.
 - A solution with a hole compiles, but the program stops when it reaches the hole, and the message names only that hole.
+  With `testEq`, the message also has the results of the tests before it.
 - A function with a missing case is a compile error.
 
 ## Deferred work
 
-- **The concept exercises**: 52 are planned.
-  The first, `lasagna`, sets the pattern for the rest.
+- **The concept exercises**: 51 of the 52 planned are still to be written.
+  `lasagna` sets the pattern for the rest.
 - **The test runner**: before the syllabus is published, students need a result for each test, and a `task_id`.
   This needs version 3 of the results, so a change to `exercism/idris-test-runner`, and perhaps to `tester`.
 - **`review-syllabus`**, the skill in the J fork that starts several agents to play students, was not adapted: its reviewers solve the exercises, so it can wait until there are some.

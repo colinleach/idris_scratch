@@ -1,0 +1,4 @@
+package lasagna
+depends = contrib
+modules = Lasagna
+sourcedir = "src"
