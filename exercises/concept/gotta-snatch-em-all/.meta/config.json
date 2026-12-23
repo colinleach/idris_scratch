@@ -16,5 +16,6 @@
   "forked_from": [
     "gleam/gotta-snatch-em-all"
   ],
+  "icon": "character-study",
   "blurb": "Learn about sets by managing a collection of cards."
 }

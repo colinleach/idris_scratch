@@ -16,5 +16,6 @@
   "forked_from": [
     "gleam/high-school-sweetheart"
   ],
+  "icon": "high-school-sweethearts",
   "blurb": "Learn about function composition by putting the initials of two people into a heart."
 }

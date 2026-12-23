@@ -16,5 +16,6 @@
   "forked_from": [
     "elm/blorkemon-cards"
   ],
+  "icon": "character-study",
   "blurb": "Learn about ordering by comparing and sorting trading cards."
 }

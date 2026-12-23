@@ -16,5 +16,6 @@
   "forked_from": [
     "gleam/secure-treasure-chest"
   ],
+  "icon": "secret-agent",
   "blurb": "Learn about modules by hiding how a treasure chest is made."
 }

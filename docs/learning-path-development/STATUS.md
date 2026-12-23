@@ -49,4 +49,5 @@ Checked on 2026-12-23 against the `exercism/idris-test-runner` image (Idris 0.8.
   This needs version 3 of the results, so a change to `exercism/idris-test-runner`, and perhaps to `tester`.
 - **Hidden definitions in `secure-treasure-chest`**: the tests find a visible definition of `createChest`, but not of the other three functions, and the instructions say so.
 - No practice exercise has `practices` or `prerequisites`.
-- *Harvest Festival* and *Cloakroom* are new stories, so they need icons, as the Lean stories may too.
+- **Icons**: 11 exercises borrow an icon that another track uses for the same story, with `icon` in their `.meta/config.json`.
+  Another 15 have none, and need a request: `arbiters-door`, `bottomless-stair`, `cloakroom`, `dead-reckoning`, `endless-scroll`, `expedition-rations`, `faded-inscriptions`, `guardians-scale`, `harvest-festival`, `hoist-manifest`, `lucas-numbers`, `password-checker`, `relic-tags`, `riddle-guardian` and `seven-lanterns`.

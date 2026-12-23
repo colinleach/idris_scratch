@@ -16,5 +16,6 @@
   "forked_from": [
     "factor/librarians-ledger"
   ],
+  "icon": "library-fees",
   "blurb": "Learn about folds by looking after the accounts of a library's readers."
 }

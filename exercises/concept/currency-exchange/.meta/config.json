@@ -16,5 +16,6 @@
   "forked_from": [
     "julia/currency-exchange"
   ],
+  "icon": "hyperia-forex",
   "blurb": "Learn about numbers by helping Chandler exchange money on a trip."
 }

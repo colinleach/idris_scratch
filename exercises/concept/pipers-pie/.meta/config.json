@@ -16,5 +16,6 @@
   "forked_from": [
     "elm/pipers-pie"
   ],
+  "icon": "kitchen-calculator",
   "blurb": "Learn about natural numbers by calculating π for a perfect pie."
 }

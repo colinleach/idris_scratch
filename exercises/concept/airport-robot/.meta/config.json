@@ -16,5 +16,6 @@
   "forked_from": [
     "go/airport-robot"
   ],
+  "icon": "squeaky-clean",
   "blurb": "Learn about interfaces by teaching a robot to greet visitors in their own language."
 }

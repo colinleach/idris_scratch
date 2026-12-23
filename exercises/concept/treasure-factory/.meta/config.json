@@ -16,5 +16,6 @@
   "forked_from": [
     "elm/treasure-factory"
   ],
+  "icon": "tisbury-treasure-hunt",
   "blurb": "Learn about indexed types by building treasure chests that cannot be sold before they are checked."
 }

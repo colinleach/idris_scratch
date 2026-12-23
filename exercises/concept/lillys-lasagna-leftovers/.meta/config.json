@@ -16,5 +16,6 @@
   "forked_from": [
     "common-lisp/lillys-lasagna-leftovers"
   ],
+  "icon": "microwave",
   "blurb": "Learn about implicit arguments by making the lasagna functions easier to use."
 }

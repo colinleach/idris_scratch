@@ -627,6 +627,8 @@ The user decided on the larger changes separately, on the same day:
 
 In `config.json`, the key feature "Multithreaded" became "Total functions", since six features are needed, and "Type classes" became "Interfaces".
 
+The 11 icons that can be borrowed are set up, and the other 15 are not requested yet.
+
 The Nits are applied, except for these:
 
 - `dependent-pairs` keeps `fin` as its prerequisite, although it does not use it.

@@ -17,5 +17,6 @@
     "gleam/go",
     "elm/go"
   ],
+  "icon": "go-counting",
   "blurb": "Learn about monads by applying the rules of the game of Go, and stopping at the first broken one."
 }
