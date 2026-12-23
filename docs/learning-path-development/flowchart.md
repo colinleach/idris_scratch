@@ -1,0 +1,136 @@
+# Concept tree for the Idris syllabus
+
+Each box is a concept exercise, and each arrow is labelled with the concept that the exercise it points to teaches.
+An arrow comes from a prerequisite concept's exercise.
+Arrows implied by a longer path are left out: if C needs A and B, and B already needs A, only the arrow from B is drawn.
+
+Pale green boxes have the concept's docs written, bright green boxes have the exercise too, and white boxes are still planned.
+
+The diagram is generated from `LEARNING_PATH_ROADMAP.md`, which is the source of truth, by the `flowchart` Claude Code skill.
+Don't edit it by hand.
+
+Docs-only concepts have no exercise, so they don't appear, and arrows from them are left out: `interactive-editing`, `views`.
+
+```mermaid
+graph TD
+
+start(("Start")) -->|basics| basics["lasagna"]
+
+basics -->|booleans| booleans["annalyns-infiltration"]
+
+booleans -->|numbers| numbers["currency-exchange"]
+
+numbers -->|conditionals| conditionals["cars-assemble"]
+
+conditionals -->|local-definitions| local-definitions["expedition-rations"]
+
+conditionals -->|strings| strings["log-levels"]
+
+strings -->|string-formatting| string-formatting["party-robot"]
+
+strings -->|pattern-matching| pattern-matching["blackjack"]
+
+pattern-matching -->|data-types| data-types["valentines-day"]
+
+pattern-matching -->|tuples| tuples["tisbury-treasure-hunt"]
+
+data-types -->|maybe| maybe["pizza-slices"]
+
+maybe -->|lists| lists["tracks-on-tracks-on-tracks"]
+
+lists -->|recursion| recursion["bird-count"]
+
+recursion -->|natural-numbers| natural-numbers["pipers-pie"]
+
+natural-numbers -->|totality| totality["bottomless-stair"]
+
+lists -->|records| records["bandwagoner"]
+tuples -->|records| records["bandwagoner"]
+
+recursion -->|higher-order-functions| higher-order-functions["cheese-club"]
+
+higher-order-functions -->|chars| chars["squeaky-clean"]
+
+higher-order-functions -->|list-comprehensions| list-comprehensions["boutique-suggestions"]
+tuples -->|list-comprehensions| list-comprehensions["boutique-suggestions"]
+
+higher-order-functions -->|currying| currying["coordinate-transformation"]
+tuples -->|currying| currying["coordinate-transformation"]
+
+currying -->|function-composition| function-composition["high-school-sweetheart"]
+chars -->|function-composition| function-composition["high-school-sweetheart"]
+
+currying -->|folds| folds["librarians-ledger"]
+
+recursion -->|recursive-types| recursive-types["pizza-pricing"]
+
+higher-order-functions -->|generics| generics["treasure-chest"]
+
+generics -->|implicit-arguments| implicit-arguments["lillys-lasagna-leftovers"]
+
+chars -->|either| either["password-checker"]
+
+generics -->|interfaces| interfaces["airport-robot"]
+records -->|interfaces| interfaces["airport-robot"]
+string-formatting -->|interfaces| interfaces["airport-robot"]
+
+interfaces -->|ordering| ordering["blorkemon-cards"]
+
+interfaces -->|operators| operators["dead-reckoning"]
+
+interfaces -->|monoids| monoids["harvest-festival"]
+folds -->|monoids| monoids["harvest-festival"]
+
+folds -->|maps| maps["high-score-board"]
+string-formatting -->|maps| maps["high-score-board"]
+
+maps -->|sets| sets["gotta-snatch-em-all"]
+
+conditionals -->|bitwise-operations| bitwise-operations["secrets"]
+
+generics -->|modules| modules["secure-treasure-chest"]
+
+interfaces -->|functors| functors["faded-inscriptions"]
+either -->|functors| functors["faded-inscriptions"]
+
+functors -->|applicatives| applicatives["hoist-manifest"]
+monoids -->|applicatives| applicatives["hoist-manifest"]
+
+applicatives -->|monads| monads["go"]
+
+monads -->|io| io["riddle-guardian"]
+
+io -->|mutable-references| mutable-references["election-day"]
+
+io -->|randomness| randomness["captains-log"]
+
+monads -->|state| state["relic-tags"]
+
+recursive-types -->|laziness| laziness["endless-scroll"]
+generics -->|laziness| laziness["endless-scroll"]
+
+laziness -->|streams| streams["lucas-numbers"]
+totality -->|streams| streams["lucas-numbers"]
+
+natural-numbers -->|vectors| vectors["elyses-enchantments"]
+implicit-arguments -->|vectors| vectors["elyses-enchantments"]
+
+vectors -->|fin| fin["seven-lanterns"]
+
+vectors -->|indexed-types| indexed-types["treasure-factory"]
+
+indexed-types -->|type-level-functions| type-level-functions["factory-sensors"]
+
+fin -->|dependent-pairs| dependent-pairs["elyses-transformative-enchantments"]
+
+vectors -->|equality-proofs| equality-proofs["arbiters-door"]
+totality -->|equality-proofs| equality-proofs["arbiters-door"]
+
+equality-proofs -->|proof-arguments| proof-arguments["guardians-scale"]
+
+proof-arguments -->|decidable-equality| decidable-equality["faceid-2"]
+interfaces -->|decidable-equality| decidable-equality["faceid-2"]
+
+implicit-arguments -->|quantities| quantities["cloakroom"]
+tuples -->|quantities| quantities["cloakroom"]
+```
