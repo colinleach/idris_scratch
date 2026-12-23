@@ -1,0 +1,10 @@
+[custom.all.cheese-club]
+type = "local"
+path = "."
+ipkg = "cheese-club.ipkg"
+test = "test/test.ipkg"
+
+[custom.all.cheese-club-test]
+type = "local"
+path = "test"
+ipkg = "test.ipkg"

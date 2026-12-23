@@ -29,5 +29,6 @@ Teach the `recursion` concept: going through a list with a function that calls i
 
 ## Notes for maintainers
 
+- Task 6 is not in `elixir/bird-count`: it builds a new list.
 - The usual name `total` for task 4 is a keyword in Idris, so the function is `totalBirds`.
 - The tests cannot tell recursion from library functions, such as `sum`.

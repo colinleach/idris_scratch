@@ -1,0 +1,10 @@
+[custom.all.squeaky-clean]
+type = "local"
+path = "."
+ipkg = "squeaky-clean.ipkg"
+test = "test/test.ipkg"
+
+[custom.all.squeaky-clean-test]
+type = "local"
+path = "test"
+ipkg = "test.ipkg"

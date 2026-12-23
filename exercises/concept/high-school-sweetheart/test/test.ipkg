@@ -1,0 +1,6 @@
+package high-school-sweetheart-test
+depends = high-school-sweetheart
+  , tester
+main = Main
+executable = "high-school-sweetheart-test"
+sourcedir = "src"

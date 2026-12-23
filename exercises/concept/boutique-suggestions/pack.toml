@@ -1,0 +1,10 @@
+[custom.all.boutique-suggestions]
+type = "local"
+path = "."
+ipkg = "boutique-suggestions.ipkg"
+test = "test/test.ipkg"
+
+[custom.all.boutique-suggestions-test]
+type = "local"
+path = "test"
+ipkg = "test.ipkg"

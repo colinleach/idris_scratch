@@ -31,5 +31,6 @@ Teach the `records` concept: grouping named values in a type of one's own.
 
 ## Notes for maintainers
 
-- Task 5 is not in `fsharp/bandwagoner`: it updates a record inside a record.
+- The first task of `fsharp/bandwagoner` defines the types, which are given here.
+  Task 5 is not in the original: it updates a record inside a record.
 - The tests compare records as strings, so that students need no `Eq` or `Show`, and may still add them.

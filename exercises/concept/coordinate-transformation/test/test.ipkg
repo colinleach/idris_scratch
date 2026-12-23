@@ -1,0 +1,6 @@
+package coordinate-transformation-test
+depends = coordinate-transformation
+  , tester
+main = Main
+executable = "coordinate-transformation-test"
+sourcedir = "src"

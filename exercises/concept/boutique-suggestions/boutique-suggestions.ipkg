@@ -1,0 +1,4 @@
+package boutique-suggestions
+depends = contrib
+modules = BoutiqueSuggestions
+sourcedir = "src"

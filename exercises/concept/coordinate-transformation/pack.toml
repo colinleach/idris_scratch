@@ -1,0 +1,10 @@
+[custom.all.coordinate-transformation]
+type = "local"
+path = "."
+ipkg = "coordinate-transformation.ipkg"
+test = "test/test.ipkg"
+
+[custom.all.coordinate-transformation-test]
+type = "local"
+path = "test"
+ipkg = "test.ipkg"

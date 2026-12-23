@@ -1,0 +1,4 @@
+package squeaky-clean
+depends = contrib
+modules = SqueakyClean
+sourcedir = "src"

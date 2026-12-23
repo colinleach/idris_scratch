@@ -1,0 +1,4 @@
+package coordinate-transformation
+depends = contrib
+modules = CoordinateTransformation
+sourcedir = "src"

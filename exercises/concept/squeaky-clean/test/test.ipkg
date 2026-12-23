@@ -1,0 +1,6 @@
+package squeaky-clean-test
+depends = squeaky-clean
+  , tester
+main = Main
+executable = "squeaky-clean-test"
+sourcedir = "src"

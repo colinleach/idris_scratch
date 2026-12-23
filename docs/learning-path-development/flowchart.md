@@ -65,22 +65,22 @@ tuples -->|records| records["bandwagoner"]
 style records fill:#0f0
 
 recursion -->|higher-order-functions| higher-order-functions["cheese-club"]
-style higher-order-functions fill:#cfc
+style higher-order-functions fill:#0f0
 
 higher-order-functions -->|chars| chars["squeaky-clean"]
-style chars fill:#cfc
+style chars fill:#0f0
 
 higher-order-functions -->|list-comprehensions| list-comprehensions["boutique-suggestions"]
 tuples -->|list-comprehensions| list-comprehensions["boutique-suggestions"]
-style list-comprehensions fill:#cfc
+style list-comprehensions fill:#0f0
 
 higher-order-functions -->|currying| currying["coordinate-transformation"]
 tuples -->|currying| currying["coordinate-transformation"]
-style currying fill:#cfc
+style currying fill:#0f0
 
 currying -->|function-composition| function-composition["high-school-sweetheart"]
 chars -->|function-composition| function-composition["high-school-sweetheart"]
-style function-composition fill:#cfc
+style function-composition fill:#0f0
 
 currying -->|folds| folds["librarians-ledger"]
 style folds fill:#cfc

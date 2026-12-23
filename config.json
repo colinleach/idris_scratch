@@ -225,6 +225,69 @@
           "tuples"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "cheese-club",
+        "name": "Cheese Club",
+        "uuid": "3abbf301-4292-4fa7-bee5-ba9d4f57e143",
+        "concepts": [
+          "higher-order-functions"
+        ],
+        "prerequisites": [
+          "recursion"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "squeaky-clean",
+        "name": "Squeaky Clean",
+        "uuid": "7132e60e-a2c3-4d55-ba44-e08df8ae5397",
+        "concepts": [
+          "chars"
+        ],
+        "prerequisites": [
+          "higher-order-functions"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "boutique-suggestions",
+        "name": "Boutique Suggestions",
+        "uuid": "217a8244-d07e-443c-96a3-453187e39648",
+        "concepts": [
+          "list-comprehensions"
+        ],
+        "prerequisites": [
+          "higher-order-functions",
+          "tuples"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "coordinate-transformation",
+        "name": "Coordinate Transformation",
+        "uuid": "fb31e43f-ab31-43a5-8f84-dbe59344079c",
+        "concepts": [
+          "currying"
+        ],
+        "prerequisites": [
+          "higher-order-functions",
+          "tuples"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "high-school-sweetheart",
+        "name": "High School Sweetheart",
+        "uuid": "63bd5497-9cbd-4e07-afd7-fe07bdf7546c",
+        "concepts": [
+          "function-composition"
+        ],
+        "prerequisites": [
+          "currying",
+          "chars"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [

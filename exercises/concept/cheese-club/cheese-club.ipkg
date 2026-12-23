@@ -1,0 +1,4 @@
+package cheese-club
+depends = contrib
+modules = CheeseClub
+sourcedir = "src"

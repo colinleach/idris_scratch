@@ -1,0 +1,6 @@
+package boutique-suggestions-test
+depends = boutique-suggestions
+  , tester
+main = Main
+executable = "boutique-suggestions-test"
+sourcedir = "src"

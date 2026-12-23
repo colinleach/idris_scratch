@@ -1,0 +1,6 @@
+package cheese-club-test
+depends = cheese-club
+  , tester
+main = Main
+executable = "cheese-club-test"
+sourcedir = "src"

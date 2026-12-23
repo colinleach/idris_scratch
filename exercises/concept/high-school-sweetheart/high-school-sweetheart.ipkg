@@ -1,0 +1,4 @@
+package high-school-sweetheart
+depends = contrib
+modules = HighSchoolSweetheart
+sourcedir = "src"
