@@ -572,6 +572,36 @@
       "uuid": "97a7b32d-b57a-4065-a2fc-a08220c8d173",
       "slug": "tuples",
       "name": "Tuples"
+    },
+    {
+      "uuid": "61b3990e-fa83-4a8e-828b-58b0cc99d196",
+      "slug": "maybe",
+      "name": "Maybe"
+    },
+    {
+      "uuid": "f377dfc6-859c-4487-b069-faa2cd812452",
+      "slug": "lists",
+      "name": "Lists"
+    },
+    {
+      "uuid": "244ffed9-5e9c-48e3-8bac-02acac1d441f",
+      "slug": "recursion",
+      "name": "Recursion"
+    },
+    {
+      "uuid": "be53ff0a-76b9-4c46-ac0e-279942c75edb",
+      "slug": "natural-numbers",
+      "name": "Natural Numbers"
+    },
+    {
+      "uuid": "a8a842dc-e130-4893-b3a4-3b543d219fae",
+      "slug": "totality",
+      "name": "Totality"
+    },
+    {
+      "uuid": "fde55286-79c1-49af-b0d9-22e115e5749d",
+      "slug": "records",
+      "name": "Records"
     }
   ],
   "key_features": [

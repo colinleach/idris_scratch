@@ -1,0 +1,10 @@
+[
+  {
+    "url": "https://github.com/idris-community/idris2-tutorial/blob/main/src/Tutorial/Folds.md",
+    "description": "Recursion and Folds, in Functional Programming in Idris 2"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Recursion_(computer_science)",
+    "description": "Recursion, on Wikipedia"
+  }
+]

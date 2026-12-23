@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://idris2.readthedocs.io/en/latest/tutorial/theorems.html#totality-checking",
+    "description": "Totality Checking, in A Crash Course in Idris 2"
+  },
+  {
+    "url": "https://idris2.readthedocs.io/en/latest/tutorial/typesfuns.html#totality-and-covering",
+    "description": "Totality and Covering, in A Crash Course in Idris 2"
+  },
+  {
+    "url": "https://github.com/idris-community/idris2-tutorial/blob/main/src/Tutorial/Folds.md",
+    "description": "Recursion and Folds, in Functional Programming in Idris 2"
+  }
+]

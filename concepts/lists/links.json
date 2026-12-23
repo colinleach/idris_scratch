@@ -1,0 +1,10 @@
+[
+  {
+    "url": "https://idris2.readthedocs.io/en/latest/tutorial/typesfuns.html#list-and-vect",
+    "description": "List and Vect, in A Crash Course in Idris 2"
+  },
+  {
+    "url": "https://idris-lang.github.io/Idris2/base/docs/Data.List.html",
+    "description": "Data.List, the library module"
+  }
+]

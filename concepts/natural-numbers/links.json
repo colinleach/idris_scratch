@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://idris2.readthedocs.io/en/latest/tutorial/typesfuns.html#data-types",
+    "description": "Data Types, in A Crash Course in Idris 2"
+  },
+  {
+    "url": "https://idris-lang.github.io/Idris2/base/docs/Data.Nat.html",
+    "description": "Data.Nat, the library module"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Peano_axioms",
+    "description": "Peano axioms, on Wikipedia"
+  }
+]

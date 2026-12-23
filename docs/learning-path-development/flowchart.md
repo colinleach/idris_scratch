@@ -45,17 +45,23 @@ pattern-matching -->|tuples| tuples["tisbury-treasure-hunt"]
 style tuples fill:#cfc
 
 data-types -->|maybe| maybe["pizza-slices"]
+style maybe fill:#cfc
 
 maybe -->|lists| lists["tracks-on-tracks-on-tracks"]
+style lists fill:#cfc
 
 lists -->|recursion| recursion["bird-count"]
+style recursion fill:#cfc
 
 recursion -->|natural-numbers| natural-numbers["pipers-pie"]
+style natural-numbers fill:#cfc
 
 natural-numbers -->|totality| totality["bottomless-stair"]
+style totality fill:#cfc
 
 lists -->|records| records["bandwagoner"]
 tuples -->|records| records["bandwagoner"]
+style records fill:#cfc
 
 recursion -->|higher-order-functions| higher-order-functions["cheese-club"]
 

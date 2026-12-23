@@ -114,21 +114,21 @@ Whether its exercise is written too is recorded in `config.json`, and shown in `
   `about.md` also covers `()`, and longer tuples being nested pairs.
 - **Concept Exercise**: *Tisbury Treasure Hunt* (`tisbury-treasure-hunt`, existing story, from `fsharp/tisbury-treasure-hunt`): extract, match and combine treasure coordinates.
 
-### `maybe`
+### `maybe` ✅
 
 - **Prerequisites**: `data-types`
 - **Teaches**: `Maybe`, `Just` and `Nothing`, types that take a type, matching, `fromMaybe` and `maybe`, functions that may have no answer, and `parseInteger` and `parseDouble`.
   `about.md` also covers `isJust`, `<|>`, and laziness in the default.
 - **Concept Exercise**: *Pizza Slices* (`pizza-slices`, existing story, from `swift/pizza-slices`): compute the size of a slice when the input may be invalid.
 
-### `lists`
+### `lists` ✅
 
 - **Prerequisites**: `maybe`
 - **Teaches**: `List`, literals, `[]` and `::`, `++`, `length`, `reverse`, `elem`, `import Data.List`, matching on `[]`, `[x]` and `x :: xs`, and `head'` and `last'`.
   `about.md` also covers `take`, `drop`, `head` with its proof of non-emptiness, sharing, and the cost of each operation.
 - **Concept Exercise**: *Tracks on Tracks on Tracks* (`tracks-on-tracks-on-tracks`, existing story, from `fsharp/tracks-on-tracks-on-tracks`): build and query a list of languages.
 
-### `recursion`
+### `recursion` ✅
 
 - **Prerequisites**: `lists`
 - **Teaches**: Recursive functions on lists, base cases, building a list on the way back, accumulators and a helper in `where`, and recursion in place of loops.
@@ -136,21 +136,21 @@ Whether its exercise is written too is recorded in `config.json`, and shown in `
 - **Concept Exercise**: *Bird Count* (`bird-count`, existing story, from `elixir/bird-count`): total and query daily bird counts.
 - **Note**: The accumulator's helper can be a separate function, since `local-definitions` is not a prerequisite.
 
-### `natural-numbers`
+### `natural-numbers` ✅
 
 - **Prerequisites**: `recursion`
 - **Teaches**: `Z` and `S`, literals as shorthand for them, matching on `Z` and `S k`, recursion on a `Nat`, `minus`, and converting with `cast` and `integerToNat`.
   `about.md` also covers why `-` does not work, `S` and `Z` being efficient when compiled, and matching on two numbers at once.
 - **Concept Exercise**: *Piper's Pie* (`pipers-pie`, existing story, from `elm/pipers-pie`): compute factorials, double factorials and an approximation of π.
 
-### `totality`
+### `totality` ✅
 
 - **Prerequisites**: `natural-numbers`
 - **Teaches**: `total`, `covering` and `partial`, a total function covering every case and always finishing, the argument getting smaller, `%default total`, and fuel as a way to make a function total.
   `about.md` also covers `assert_total`, why proofs and types need it, and how Idris decides.
 - **Concept Exercise**: *Bottomless Stair* (`bottomless-stair`, existing story, from `lean/bottomless-stair`): solve riddles about digits and divisors with functions that always finish.
 
-### `records`
+### `records` ✅
 
 - **Prerequisites**: `lists`, `tuples`
 - **Teaches**: `record` declarations with a `constructor`, projections such as `team.name`, updating with `{ field := value }` and `{ field $= function }`, and matching on the constructor.
