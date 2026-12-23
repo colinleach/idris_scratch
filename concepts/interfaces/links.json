@@ -1,0 +1,10 @@
+[
+  {
+    "url": "https://idris2.readthedocs.io/en/latest/tutorial/interfaces.html",
+    "description": "Interfaces, in A Crash Course in Idris 2"
+  },
+  {
+    "url": "https://github.com/idris-community/idris2-tutorial/blob/main/src/Tutorial/Interfaces.md",
+    "description": "Interfaces, in Functional Programming in Idris 2"
+  }
+]

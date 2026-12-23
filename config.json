@@ -642,6 +642,46 @@
       "uuid": "a07c1867-ce99-45f7-943b-17d1be0a1a3e",
       "slug": "generics",
       "name": "Generics"
+    },
+    {
+      "uuid": "1aae633b-b632-4c20-b2d6-17db17784631",
+      "slug": "implicit-arguments",
+      "name": "Implicit Arguments"
+    },
+    {
+      "uuid": "244bcb8e-83fd-4204-bb91-18d0d15735e5",
+      "slug": "either",
+      "name": "Either"
+    },
+    {
+      "uuid": "3765f94e-6a4d-4564-bfe4-34d1d5321f3c",
+      "slug": "interfaces",
+      "name": "Interfaces"
+    },
+    {
+      "uuid": "a66db1af-d4a4-4373-9fe6-c9ad86db500f",
+      "slug": "ordering",
+      "name": "Ordering"
+    },
+    {
+      "uuid": "6b26588e-749b-432f-bbcf-bc10fe0e4c43",
+      "slug": "operators",
+      "name": "Operators"
+    },
+    {
+      "uuid": "ef8ff98e-89ff-4a86-9f32-488a5b85012b",
+      "slug": "monoids",
+      "name": "Monoids"
+    },
+    {
+      "uuid": "a0ba76ba-becb-464a-ad28-54261c3ebf21",
+      "slug": "maps",
+      "name": "Maps"
+    },
+    {
+      "uuid": "7d1ee0c1-17de-4dcb-9df3-732978e8a350",
+      "slug": "sets",
+      "name": "Sets"
     }
   ],
   "key_features": [

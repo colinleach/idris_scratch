@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://github.com/idris-community/idris2-tutorial/blob/main/src/Tutorial/Interfaces.md",
+    "description": "Interfaces, in Functional Programming in Idris 2"
+  },
+  {
+    "url": "https://idris-lang.github.io/Idris2/prelude/docs/Prelude.Interfaces.html",
+    "description": "Prelude.Interfaces, which defines Semigroup and Monoid"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Monoid",
+    "description": "Monoid, on Wikipedia"
+  }
+]

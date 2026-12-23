@@ -212,55 +212,55 @@ Whether its exercise is written too is recorded in `config.json`, and shown in `
   `about.md` also covers `Type` as the type of types, kinds such as `Type -> Type`, and phantom parameters.
 - **Concept Exercise**: *Treasure Chest* (`treasure-chest`, existing story, from `gleam/treasure-chest` and `elm/treasure-chest`): lock any kind of treasure in a chest.
 
-### `implicit-arguments`
+### `implicit-arguments` ✅
 
 - **Prerequisites**: `generics`
 - **Teaches**: Lower-case names in types as implicit arguments, writing them with `{ }`, passing them by name, using them in a definition, named explicit arguments, and default arguments.
   `about.md` also covers the quantity `0` of unbound implicits, `auto` implicits in short, and `_` for an argument that Idris can find.
 - **Concept Exercise**: *Lilly's Lasagna Leftovers* (`lillys-lasagna-leftovers`, existing story, from `common-lisp/lillys-lasagna-leftovers`): make the lasagna functions easier to use for different recipes.
 
-### `either`
+### `either` ✅
 
 - **Prerequisites**: `chars`, `data-types`
 - **Teaches**: `Either`, `Left` for an error and `Right` for a result, an error type of one's own, matching, `either`, and when to use `Either` rather than `Maybe`.
   `about.md` also covers `mapFst`, `maybeToEither`, `partitionEithers`, and `Either` for two kinds of value.
 - **Concept Exercise**: *Password Checker* (`password-checker`, existing story, from `fsharp/password-checker`): check a password against rules, and report the rule it breaks.
 
-### `interfaces`
+### `interfaces` ✅
 
 - **Prerequisites**: `generics`, `records`, `string-formatting`
 - **Teaches**: `interface` and implementations, constraints such as `Show a =>`, implementing `Show` and `Eq`, default methods, and implementations with constraints of their own.
   `about.md` also covers extending an interface, named implementations, and deriving with `%runElab`.
 - **Concept Exercise**: *Airport Robot* (`airport-robot`, existing story, from `go/airport-robot`): greet visitors in their own language.
 
-### `ordering`
+### `ordering` ✅
 
 - **Prerequisites**: `interfaces`
 - **Teaches**: `Ordering`, `compare`, implementing `Ord`, `sort`, `sortBy`, `comparing`, combining orderings with `<+>`, and reversing one.
 - **Concept Exercise**: *Blorkemon Cards* (`blorkemon-cards`, existing story, from `elm/blorkemon-cards`): compare and sort trading cards.
 
-### `operators`
+### `operators` ✅
 
 - **Prerequisites**: `interfaces`
 - **Teaches**: Defining operators, `infixl`, `infixr`, `infix` and `prefix` with a precedence, implementing `Num` and `Neg`, and `fromInteger` giving meaning to literals.
   `about.md` also covers `export infixl`, and backticks with a fixity.
 - **Concept Exercise**: *Dead Reckoning* (`dead-reckoning`, existing story, from `lean/dead-reckoning`): navigate with vectors that can be added and scaled.
 
-### `monoids`
+### `monoids` ✅
 
 - **Prerequisites**: `interfaces`, `folds`
 - **Teaches**: `Semigroup` and `<+>`, `Monoid` and `neutral`, `concat` and `concatMap`, implementing both, and their laws.
   `about.md` also covers the named implementations for numbers and `Bool`, and `Maybe` as a monoid.
 - **Concept Exercise**: *Harvest Festival* (`harvest-festival`, new story): combine the baskets and tallies of many growers into one.
 
-### `maps`
+### `maps` ✅
 
 - **Prerequisites**: `folds`, `string-formatting`
 - **Teaches**: `Data.SortedMap`, `empty`, `fromList`, `insert`, `delete`, `lookup`, `update`, `keys`, `values` and `toList`, and mapping over the values.
   `about.md` also covers `insertWith`, `mergeWith`, the `Ord` that keys need, and clashing names.
 - **Concept Exercise**: *High Score Board* (`high-score-board`, existing story, from `gleam/high-score-board`): keep the scores of an arcade game.
 
-### `sets`
+### `sets` ✅
 
 - **Prerequisites**: `maps`
 - **Teaches**: `Data.SortedSet`, `empty`, `fromList`, `insert`, `delete`, `contains`, `union`, `intersection` and `difference`, and removing duplicates from a list.

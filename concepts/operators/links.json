@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://idris2.readthedocs.io/en/latest/reference/operators.html",
+    "description": "Operators, in the Idris reference"
+  },
+  {
+    "url": "https://idris-lang.github.io/Idris2/prelude/docs/Prelude.Num.html",
+    "description": "Prelude.Num, which defines the arithmetic interfaces"
+  },
+  {
+    "url": "https://idris2.readthedocs.io/en/latest/reference/overloadedlit.html",
+    "description": "Overloaded literals, in the Idris reference"
+  }
+]

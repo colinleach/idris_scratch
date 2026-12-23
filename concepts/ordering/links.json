@@ -1,0 +1,10 @@
+[
+  {
+    "url": "https://idris-lang.github.io/Idris2/prelude/docs/Prelude.EqOrd.html",
+    "description": "Prelude.EqOrd, which defines Ord and Ordering"
+  },
+  {
+    "url": "https://idris-lang.github.io/Idris2/base/docs/Data.List.html",
+    "description": "Data.List, which defines sort and sortBy"
+  }
+]

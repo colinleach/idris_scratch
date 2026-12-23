@@ -91,24 +91,32 @@ higher-order-functions -->|generics| generics["treasure-chest"]
 style generics fill:#cfc
 
 generics -->|implicit-arguments| implicit-arguments["lillys-lasagna-leftovers"]
+style implicit-arguments fill:#cfc
 
 chars -->|either| either["password-checker"]
+style either fill:#cfc
 
 generics -->|interfaces| interfaces["airport-robot"]
 records -->|interfaces| interfaces["airport-robot"]
 string-formatting -->|interfaces| interfaces["airport-robot"]
+style interfaces fill:#cfc
 
 interfaces -->|ordering| ordering["blorkemon-cards"]
+style ordering fill:#cfc
 
 interfaces -->|operators| operators["dead-reckoning"]
+style operators fill:#cfc
 
 interfaces -->|monoids| monoids["harvest-festival"]
 folds -->|monoids| monoids["harvest-festival"]
+style monoids fill:#cfc
 
 folds -->|maps| maps["high-score-board"]
 string-formatting -->|maps| maps["high-score-board"]
+style maps fill:#cfc
 
 maps -->|sets| sets["gotta-snatch-em-all"]
+style sets fill:#cfc
 
 conditionals -->|bitwise-operations| bitwise-operations["secrets"]
 

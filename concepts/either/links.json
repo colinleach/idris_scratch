@@ -1,0 +1,10 @@
+[
+  {
+    "url": "https://idris-lang.github.io/Idris2/base/docs/Data.Either.html",
+    "description": "Data.Either, the library module"
+  },
+  {
+    "url": "https://github.com/idris-community/idris2-tutorial/blob/main/src/Tutorial/DataTypes.md",
+    "description": "Algebraic Data Types, in Functional Programming in Idris 2"
+  }
+]

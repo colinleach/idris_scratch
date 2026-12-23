@@ -1,0 +1,7 @@
+{
+  "blurb": "Functions that many types provide, each in its own way: defining and implementing interfaces, constraints, default methods, Show and Eq.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}
