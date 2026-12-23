@@ -1,0 +1,4 @@
+package hoist-manifest
+depends = contrib
+modules = HoistManifest
+sourcedir = "src"

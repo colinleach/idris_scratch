@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "src/SecureTreasureChest.idr"
+    ],
+    "test": [
+      "test/src/Main.idr"
+    ],
+    "exemplar": [
+      ".meta/Exemplar.idr"
+    ]
+  },
+  "forked_from": [
+    "gleam/secure-treasure-chest"
+  ],
+  "blurb": "Learn about modules by hiding how a treasure chest is made."
+}

@@ -80,6 +80,16 @@ FEATURES = {
     "operators": r"\binfix[lr]?\b|\b(?:Num|Neg)\b",
     "monoids": r"\b(?:Semigroup|Monoid|neutral|concatMap)\b",
     "maps": r"\bSortedMap\b",
+    "sets": r"\bSortedSet\b",
+    "bitwise-operations": r"\.&\.|\.\|\.|\b(?:shift[LR]|complement|xor)\b",
+    "modules": r"^private\b|^namespace\b|^import .* as ",
+    "functors": r"<\$>|\bFunctor\b",
+    "applicatives": r"<\*>|\bApplicative\b|\btraverse\b",
+    "monads": r">>=|\bdo\b|\bwhen\b",
+    "io": r"\bIO\b|\bputStrLn\b",
+    "mutable-references": r"\bIORef\b",
+    "randomness": r"\b(?:randomRIO|rndSelect)\b",
+    "state": r"\b(?:State|runState|evalState|execState)\b",
     "maybe": r"\b(?:Maybe|Just|Nothing|fromMaybe)\b",
 }
 

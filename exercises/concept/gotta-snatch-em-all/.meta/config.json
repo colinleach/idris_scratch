@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "src/GottaSnatchEmAll.idr"
+    ],
+    "test": [
+      "test/src/Main.idr"
+    ],
+    "exemplar": [
+      ".meta/Exemplar.idr"
+    ]
+  },
+  "forked_from": [
+    "gleam/gotta-snatch-em-all"
+  ],
+  "blurb": "Learn about sets by managing a collection of cards."
+}

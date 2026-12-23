@@ -1,0 +1,6 @@
+package gotta-snatch-em-all-test
+depends = gotta-snatch-em-all
+  , tester
+main = Main
+executable = "gotta-snatch-em-all-test"
+sourcedir = "src"

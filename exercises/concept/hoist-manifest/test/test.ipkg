@@ -1,0 +1,6 @@
+package hoist-manifest-test
+depends = hoist-manifest
+  , tester
+main = Main
+executable = "hoist-manifest-test"
+sourcedir = "src"

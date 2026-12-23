@@ -1,0 +1,6 @@
+package faded-inscriptions-test
+depends = faded-inscriptions
+  , tester
+main = Main
+executable = "faded-inscriptions-test"
+sourcedir = "src"

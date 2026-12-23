@@ -1,0 +1,4 @@
+package secure-treasure-chest
+depends = contrib
+modules = SecureTreasureChest
+sourcedir = "src"

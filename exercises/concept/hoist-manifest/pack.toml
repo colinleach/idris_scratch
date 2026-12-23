@@ -1,0 +1,10 @@
+[custom.all.hoist-manifest]
+type = "local"
+path = "."
+ipkg = "hoist-manifest.ipkg"
+test = "test/test.ipkg"
+
+[custom.all.hoist-manifest-test]
+type = "local"
+path = "test"
+ipkg = "test.ipkg"

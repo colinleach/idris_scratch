@@ -9,7 +9,7 @@ It was started on 2026-12-23.
 - The fork has its `CLAUDE.md`, skills and helper scripts in `bin/`, adapted from the J fork.
 - `LEARNING_PATH_ROADMAP.md` plans the concepts, and `flowchart.md` is generated from it.
 - The docs of all 56 concepts are written, and marked ✅ in the roadmap.
-- 31 concept exercises are written, from `lasagna` to `high-score-board`, all with status `wip`.
+- 36 concept exercises are written, from `lasagna` to `hoist-manifest`, all with status `wip`.
   The user has reviewed `lasagna`, and accepted it for now; the others are not reviewed by a person yet.
 - On 2026-12-23, every example in the docs passed `bin/check-concept-docs`, both locally and with `--docker`, and every link passed `bin/check-links`.
   The docs have not been read by a person yet.
@@ -38,7 +38,7 @@ Checked on 2026-12-23 against the `exercism/idris-test-runner` image (Idris 0.8.
 
 ## Deferred work
 
-- **The concept exercises**: 21 of the 52 planned are still to be written, starting with `sets`.
+- **The concept exercises**: 16 of the 52 planned are still to be written, starting with `monads`.
   `lasagna` sets the pattern for the rest.
 - **The test runner** (needed before going live, confirmed by the user on 2026-12-23): students need a result for each test, and a `task_id`.
   This needs version 3 of the results, so a change to `exercism/idris-test-runner`, and perhaps to `tester`.

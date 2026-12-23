@@ -1,0 +1,4 @@
+package faded-inscriptions
+depends = contrib
+modules = FadedInscriptions
+sourcedir = "src"

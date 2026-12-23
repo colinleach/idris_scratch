@@ -1,0 +1,4 @@
+package gotta-snatch-em-all
+depends = contrib
+modules = GottaSnatchEmAll
+sourcedir = "src"

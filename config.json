@@ -414,6 +414,69 @@
           "folds"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "gotta-snatch-em-all",
+        "name": "Gotta Snatch 'Em All",
+        "uuid": "905ca546-1c3b-4e68-81da-84996c98e510",
+        "concepts": [
+          "sets"
+        ],
+        "prerequisites": [
+          "maps"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "secrets",
+        "name": "Secrets",
+        "uuid": "bd8c5057-1cea-4db0-9830-14e93a33d2aa",
+        "concepts": [
+          "bitwise-operations"
+        ],
+        "prerequisites": [
+          "conditionals"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "secure-treasure-chest",
+        "name": "Secure Treasure Chest",
+        "uuid": "278a05f9-1361-4a05-ad59-184df94f9b89",
+        "concepts": [
+          "modules"
+        ],
+        "prerequisites": [
+          "generics",
+          "maybe"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "faded-inscriptions",
+        "name": "Faded Inscriptions",
+        "uuid": "b371a69e-855b-485d-b4fd-6c66322c67d1",
+        "concepts": [
+          "functors"
+        ],
+        "prerequisites": [
+          "interfaces",
+          "either"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "hoist-manifest",
+        "name": "Hoist Manifest",
+        "uuid": "0b00ea91-4fd4-453f-83af-3086ce29ff56",
+        "concepts": [
+          "applicatives"
+        ],
+        "prerequisites": [
+          "functors",
+          "monoids"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [

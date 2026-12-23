@@ -8,7 +8,8 @@ Run from the repository root:
 For each exercise:
 
 - the exemplar compiles without warnings, and passes in the test runner;
-- the stub compiles, and stops at a hole only after the first test has started,
+- the stub compiles (unless it has no `export`, since the first task is then to add them),
+  and stops at a hole only after the first test has started,
   which shows that the tests are evaluated one at a time;
 - with every task but the last one solved, the results of the finished tasks are shown;
 - each `idris` example in the instructions gives the result shown, with the exemplar,
@@ -51,6 +52,11 @@ def check_exemplar(exercise):
 def check_stub(exercise):
     out = run_tests(exercise, "--stub")
     lines = out.splitlines()
+    meta = json.loads((exercise / ".meta/config.json").read_text())
+    if not re.search(r"^export$", (exercise / meta["files"]["solution"][0]).read_text(), re.MULTILINE):
+        # The first task is to choose the modifiers, so nothing compiles before that.
+        ok = lines[:1] == ["status: error"] and "is private." in out
+        return [] if ok else [f"the stub does not fail because of private names:\n{out}"]
     if len(lines) < 3 or lines[0] != "status: fail" or "unimplemented hole" not in lines[1] \
             or not lines[2].startswith("1. "):
         return [f"the stub does not stop at a hole in the first test:\n{out}"]

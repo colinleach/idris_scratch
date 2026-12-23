@@ -116,21 +116,21 @@ folds -->|maps| maps["high-score-board"]
 style maps fill:#0f0
 
 maps -->|sets| sets["gotta-snatch-em-all"]
-style sets fill:#cfc
+style sets fill:#0f0
 
 conditionals -->|bitwise-operations| bitwise-operations["secrets"]
-style bitwise-operations fill:#cfc
+style bitwise-operations fill:#0f0
 
 generics -->|modules| modules["secure-treasure-chest"]
-style modules fill:#cfc
+style modules fill:#0f0
 
 interfaces -->|functors| functors["faded-inscriptions"]
 either -->|functors| functors["faded-inscriptions"]
-style functors fill:#cfc
+style functors fill:#0f0
 
 functors -->|applicatives| applicatives["hoist-manifest"]
 monoids -->|applicatives| applicatives["hoist-manifest"]
-style applicatives fill:#cfc
+style applicatives fill:#0f0
 
 applicatives -->|monads| monads["go"]
 style monads fill:#cfc

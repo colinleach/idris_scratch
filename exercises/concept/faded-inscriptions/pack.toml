@@ -1,0 +1,10 @@
+[custom.all.faded-inscriptions]
+type = "local"
+path = "."
+ipkg = "faded-inscriptions.ipkg"
+test = "test/test.ipkg"
+
+[custom.all.faded-inscriptions-test]
+type = "local"
+path = "test"
+ipkg = "test.ipkg"
