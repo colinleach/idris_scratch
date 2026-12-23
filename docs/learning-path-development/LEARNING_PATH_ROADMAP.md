@@ -157,55 +157,55 @@ Whether its exercise is written too is recorded in `config.json`, and shown in `
   `about.md` also covers nested updates, records with parameters, and named arguments to a constructor.
 - **Concept Exercise**: *Bandwagoner* (`bandwagoner`, existing story, from `fsharp/bandwagoner`): model sports teams and their coaches.
 
-### `higher-order-functions`
+### `higher-order-functions` ✅
 
 - **Prerequisites**: `recursion`
 - **Teaches**: Function types as arguments, lambdas, `map`, `filter`, `any` and `all`, `find`, `mapMaybe`, operator sections, and closures.
 - **Concept Exercise**: *Cheese Club* (`cheese-club`, existing story, from `julia/cheese-club`): classify customers and transform their ratings.
 
-### `chars`
+### `chars` ✅
 
 - **Prerequisites**: `higher-order-functions`
 - **Teaches**: `Char` and its literals, `isAlpha`, `isDigit`, `isSpace`, `isUpper` and `isLower`, `toUpper` and `toLower` on characters, `ord` and `chr`, and `unpack` and `pack`.
   `about.md` also covers `strUncons`, and comparing with ranges.
 - **Concept Exercise**: *Squeaky Clean* (`squeaky-clean`, existing story, from `julia/squeaky-clean`): clean up identifiers character by character.
 
-### `list-comprehensions`
+### `list-comprehensions` ✅
 
 - **Prerequisites**: `higher-order-functions`, `tuples`
 - **Teaches**: Ranges such as `[1..10]` and `[1, 3..9]`, comprehensions with one and more generators, conditions, `let` in a comprehension, and the order of the results.
 - **Concept Exercise**: *Boutique Suggestions* (`boutique-suggestions`, existing story, from `elixir/boutique-suggestions`): suggest outfits that match and that the customer can afford.
 - **Note**: Garments are tuples, since `records` is not a prerequisite.
 
-### `currying`
+### `currying` ✅
 
 - **Prerequisites**: `higher-order-functions`, `tuples`
 - **Teaches**: Every function taking one argument, `a -> b -> c` as `a -> (b -> c)`, partial application, functions that return functions, and `flip`.
   `about.md` also covers `curry` and `uncurry`, and the order of arguments.
 - **Concept Exercise**: *Coordinate Transformation* (`coordinate-transformation`, existing story, from the OCaml fork's adaptation): build and combine transformation functions.
 
-### `function-composition`
+### `function-composition` ✅
 
 - **Prerequisites**: `currying`, `chars`
 - **Teaches**: `.`, `$`, `|>`, pipelines of partially applied functions, and leaving out the last argument.
   `about.md` also covers `.:`, `id` and `const`, and when a pipeline helps.
 - **Concept Exercise**: *High School Sweetheart* (`high-school-sweetheart`, existing story, from `gleam/high-school-sweetheart`): turn two names into initials in a heart.
 
-### `folds`
+### `folds` ✅
 
 - **Prerequisites**: `currying`
 - **Teaches**: `foldl` and `foldr`, choosing the accumulator, a tuple as the accumulator, `sum`, `product` and `concat`, and replacing recursion with a fold.
   `about.md` also covers `foldl` and `foldr` giving different results, and `foldlM`-style folds being left out.
 - **Concept Exercise**: *Librarian's Ledger* (`librarians-ledger`, existing story, from `factor/librarians-ledger`): work out patrons' balances from their fines and payments.
 
-### `recursive-types`
+### `recursive-types` ✅
 
 - **Prerequisites**: `data-types`, `recursion`
 - **Teaches**: Types that refer to themselves, functions that follow the shape of a type, and trees and expressions as examples.
   `about.md` also covers `mutual` types, and strict positivity.
 - **Concept Exercise**: *Pizza Pricing* (`pizza-pricing`, existing story, from `fsharp/pizza-pricing`): price pizzas with any number of extras.
 
-### `generics`
+### `generics` ✅
 
 - **Prerequisites**: `data-types`, `higher-order-functions`
 - **Teaches**: Type variables in signatures, functions that work for any type, data types and records with parameters, and what a function can know about an `a`.

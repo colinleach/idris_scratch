@@ -602,6 +602,46 @@
       "uuid": "fde55286-79c1-49af-b0d9-22e115e5749d",
       "slug": "records",
       "name": "Records"
+    },
+    {
+      "uuid": "8a32b22b-e290-4011-8318-8b6e146d4f51",
+      "slug": "higher-order-functions",
+      "name": "Higher-Order Functions"
+    },
+    {
+      "uuid": "0a60d265-203c-4fe9-ba28-8d59e1daee90",
+      "slug": "chars",
+      "name": "Chars"
+    },
+    {
+      "uuid": "c9cdfe16-0ac2-4399-8f59-b79f81faefdc",
+      "slug": "list-comprehensions",
+      "name": "List Comprehensions"
+    },
+    {
+      "uuid": "228eee51-1fc0-46a9-b84d-54805772fef2",
+      "slug": "currying",
+      "name": "Currying"
+    },
+    {
+      "uuid": "2b070b87-2ad4-4657-8b9a-89f33ac88650",
+      "slug": "function-composition",
+      "name": "Function Composition"
+    },
+    {
+      "uuid": "01d1ff92-ab28-4e21-8ede-4ae01ef9f05a",
+      "slug": "folds",
+      "name": "Folds"
+    },
+    {
+      "uuid": "8dbddffa-20bd-4cdb-8aa1-d2550789b537",
+      "slug": "recursive-types",
+      "name": "Recursive Types"
+    },
+    {
+      "uuid": "a07c1867-ce99-45f7-943b-17d1be0a1a3e",
+      "slug": "generics",
+      "name": "Generics"
     }
   ],
   "key_features": [

@@ -1,0 +1,7 @@
+{
+  "blurb": "Functions as values: passing them to other functions, lambdas and operator sections, and working on lists with map, filter and their relatives.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

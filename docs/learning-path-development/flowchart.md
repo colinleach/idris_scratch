@@ -64,23 +64,31 @@ tuples -->|records| records["bandwagoner"]
 style records fill:#cfc
 
 recursion -->|higher-order-functions| higher-order-functions["cheese-club"]
+style higher-order-functions fill:#cfc
 
 higher-order-functions -->|chars| chars["squeaky-clean"]
+style chars fill:#cfc
 
 higher-order-functions -->|list-comprehensions| list-comprehensions["boutique-suggestions"]
 tuples -->|list-comprehensions| list-comprehensions["boutique-suggestions"]
+style list-comprehensions fill:#cfc
 
 higher-order-functions -->|currying| currying["coordinate-transformation"]
 tuples -->|currying| currying["coordinate-transformation"]
+style currying fill:#cfc
 
 currying -->|function-composition| function-composition["high-school-sweetheart"]
 chars -->|function-composition| function-composition["high-school-sweetheart"]
+style function-composition fill:#cfc
 
 currying -->|folds| folds["librarians-ledger"]
+style folds fill:#cfc
 
 recursion -->|recursive-types| recursive-types["pizza-pricing"]
+style recursive-types fill:#cfc
 
 higher-order-functions -->|generics| generics["treasure-chest"]
+style generics fill:#cfc
 
 generics -->|implicit-arguments| implicit-arguments["lillys-lasagna-leftovers"]
 

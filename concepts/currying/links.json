@@ -1,0 +1,10 @@
+[
+  {
+    "url": "https://github.com/idris-community/idris2-tutorial/blob/main/src/Tutorial/Functions1.md",
+    "description": "Functions Part 1, in Functional Programming in Idris 2"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Currying",
+    "description": "Currying, on Wikipedia"
+  }
+]
