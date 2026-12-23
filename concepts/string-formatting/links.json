@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://idris2.readthedocs.io/en/latest/reference/strings.html#interpolated-strings",
+    "description": "Interpolated strings, in the Idris reference"
+  },
+  {
+    "url": "https://idris-lang.github.io/Idris2/prelude/docs/Prelude.Show.html",
+    "description": "Prelude.Show, which defines show"
+  },
+  {
+    "url": "https://idris-lang.github.io/Idris2/base/docs/Data.String.html",
+    "description": "Data.String, the library module"
+  }
+]

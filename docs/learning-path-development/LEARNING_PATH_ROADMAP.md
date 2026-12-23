@@ -71,35 +71,35 @@ Whether its exercise is written too is recorded in `config.json`, and shown in `
 - **Teaches**: `==`, `/=`, `<`, `>`, `<=` and `>=`, `if ... then ... else` as an expression, both branches having the same type, `else` being compulsory, `else if`, and `min` and `max`.
 - **Concept Exercise**: *Cars, Assemble!* (`cars-assemble`, existing story, from `julia/cars-assemble`): compute success rates and production by speed band.
 
-### `local-definitions`
+### `local-definitions` ✅
 
 - **Prerequisites**: `conditionals`
 - **Teaches**: `let ... in`, several definitions in one `let`, `where` with type signatures, helpers using the outer function's arguments, and indentation.
   `about.md` also covers shadowing, and choosing between `let` and `where`.
 - **Concept Exercise**: *Expedition Rations* (`expedition-rations`, existing story, from `lean/expedition-rations`): work out the crates, spare rations and costs for a journey.
 
-### `strings`
+### `strings` ✅
 
 - **Prerequisites**: `conditionals`
 - **Teaches**: `String`, escapes, `++`, `length` giving a `Nat`, `==` and `<` on strings, `import Data.String`, `toUpper`, `toLower`, `trim`, `isPrefixOf`, `isSuffixOf` and `isInfixOf`, and `substr`.
   `about.md` also covers multiline and raw strings, and strings being Unicode.
 - **Concept Exercise**: *Log Levels* (`log-levels`, existing story, from `julia/log-levels`): extract the level and message from log lines, and reformat them.
 
-### `string-formatting`
+### `string-formatting` ✅
 
 - **Prerequisites**: `strings`
 - **Teaches**: `show`, interpolation with `\{ }`, only strings going into it directly, `padLeft` and `padRight`, and `replicate`.
   `about.md` also covers the `Interpolation` interface, `show` on strings, and rounding a `Double` for display.
 - **Concept Exercise**: *Party Robot* (`party-robot`, existing story, from `go/party-robot`): welcome guests and give directions.
 
-### `pattern-matching`
+### `pattern-matching` ✅
 
 - **Prerequisites**: `strings`
 - **Teaches**: Definitions with several clauses, literal patterns, names and `_`, clauses tried in order, `case ... of`, and the error for a missing case.
   `about.md` also covers `partial`, unreachable clauses, matching in a lambda, and there being no guards.
 - **Concept Exercise**: *Blackjack* (`blackjack`, existing story, from `r/blackjack`): value cards and decide the first move.
 
-### `data-types`
+### `data-types` ✅
 
 - **Prerequisites**: `pattern-matching`
 - **Teaches**: `data` declarations, type and data constructors, constructors with arguments, matching on them, and coverage finding a missing constructor.
@@ -107,7 +107,7 @@ Whether its exercise is written too is recorded in `config.json`, and shown in `
 - **Concept Exercise**: *Valentine's Day* (`valentines-day`, existing story, from `fsharp/valentines-day`): choose an activity from a partner's suggestions.
 - **Note**: The stub declares the types, so the exercise needs new tasks on them.
 
-### `tuples`
+### `tuples` ✅
 
 - **Prerequisites**: `pattern-matching`
 - **Teaches**: Tuples and their types, `fst` and `snd`, matching in arguments and in `let`, returning several values, and `case` on two values at once.

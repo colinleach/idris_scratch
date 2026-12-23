@@ -1,0 +1,7 @@
+{
+  "blurb": "Defining types of your own as a choice between constructors, which can hold values, and taking them apart with pattern matching.",
+  "authors": [
+    "colinleach"
+  ],
+  "contributors": []
+}

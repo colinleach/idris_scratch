@@ -1,0 +1,10 @@
+[
+  {
+    "url": "https://idris2.readthedocs.io/en/latest/tutorial/typesfuns.html#tuples",
+    "description": "Tuples, in A Crash Course in Idris 2"
+  },
+  {
+    "url": "https://idris-lang.github.io/Idris2/prelude/docs/Builtin.html",
+    "description": "Builtin, which defines pairs, fst and snd"
+  }
+]

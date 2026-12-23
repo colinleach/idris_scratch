@@ -1,0 +1,10 @@
+[
+  {
+    "url": "https://idris-lang.github.io/Idris2/base/docs/Data.String.html",
+    "description": "Data.String, the library module"
+  },
+  {
+    "url": "https://idris2.readthedocs.io/en/latest/reference/strings.html",
+    "description": "String literals in Idris"
+  }
+]

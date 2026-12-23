@@ -542,6 +542,36 @@
       "uuid": "54054e5b-29ac-4ec8-af56-d98b264dd9a9",
       "slug": "conditionals",
       "name": "Conditionals"
+    },
+    {
+      "uuid": "4c78263b-b30f-4381-a2a4-ae9c8679ae43",
+      "slug": "local-definitions",
+      "name": "Local Definitions"
+    },
+    {
+      "uuid": "c0813db9-ba13-4caa-85e8-9f0746e42f23",
+      "slug": "strings",
+      "name": "Strings"
+    },
+    {
+      "uuid": "3d1b9d3c-4bfd-46d2-a62b-ec74f829970c",
+      "slug": "string-formatting",
+      "name": "String Formatting"
+    },
+    {
+      "uuid": "93dff319-eae9-4168-921e-7312cf530468",
+      "slug": "pattern-matching",
+      "name": "Pattern Matching"
+    },
+    {
+      "uuid": "d871286c-85c1-498c-b305-acdb5612308c",
+      "slug": "data-types",
+      "name": "Data Types"
+    },
+    {
+      "uuid": "97a7b32d-b57a-4065-a2fc-a08220c8d173",
+      "slug": "tuples",
+      "name": "Tuples"
     }
   ],
   "key_features": [

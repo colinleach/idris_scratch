@@ -1,0 +1,10 @@
+[
+  {
+    "url": "https://idris2.readthedocs.io/en/latest/tutorial/typesfuns.html#data-types",
+    "description": "Data Types, in A Crash Course in Idris 2"
+  },
+  {
+    "url": "https://github.com/idris-community/idris2-tutorial/blob/main/src/Tutorial/DataTypes.md",
+    "description": "Algebraic Data Types, in Functional Programming in Idris 2"
+  }
+]

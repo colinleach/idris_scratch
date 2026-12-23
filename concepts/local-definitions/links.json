@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://idris2.readthedocs.io/en/latest/tutorial/typesfuns.html#let-bindings",
+    "description": "let bindings, in A Crash Course in Idris 2"
+  },
+  {
+    "url": "https://idris2.readthedocs.io/en/latest/tutorial/typesfuns.html#where-clauses",
+    "description": "where clauses, in A Crash Course in Idris 2"
+  },
+  {
+    "url": "https://github.com/idris-community/idris2-tutorial/blob/main/src/Tutorial/Functions2.md",
+    "description": "Functions Part 2, in Functional Programming in Idris 2"
+  }
+]

@@ -27,16 +27,22 @@ numbers -->|conditionals| conditionals["cars-assemble"]
 style conditionals fill:#cfc
 
 conditionals -->|local-definitions| local-definitions["expedition-rations"]
+style local-definitions fill:#cfc
 
 conditionals -->|strings| strings["log-levels"]
+style strings fill:#cfc
 
 strings -->|string-formatting| string-formatting["party-robot"]
+style string-formatting fill:#cfc
 
 strings -->|pattern-matching| pattern-matching["blackjack"]
+style pattern-matching fill:#cfc
 
 pattern-matching -->|data-types| data-types["valentines-day"]
+style data-types fill:#cfc
 
 pattern-matching -->|tuples| tuples["tisbury-treasure-hunt"]
+style tuples fill:#cfc
 
 data-types -->|maybe| maybe["pizza-slices"]
 
