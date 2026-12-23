@@ -83,20 +83,20 @@ chars -->|function-composition| function-composition["high-school-sweetheart"]
 style function-composition fill:#0f0
 
 currying -->|folds| folds["librarians-ledger"]
-style folds fill:#cfc
+style folds fill:#0f0
 
 recursion -->|recursive-types| recursive-types["pizza-pricing"]
-style recursive-types fill:#cfc
+style recursive-types fill:#0f0
 
 higher-order-functions -->|generics| generics["treasure-chest"]
 tuples -->|generics| generics["treasure-chest"]
-style generics fill:#cfc
+style generics fill:#0f0
 
 generics -->|implicit-arguments| implicit-arguments["lillys-lasagna-leftovers"]
-style implicit-arguments fill:#cfc
+style implicit-arguments fill:#0f0
 
 chars -->|either| either["password-checker"]
-style either fill:#cfc
+style either fill:#0f0
 
 generics -->|interfaces| interfaces["airport-robot"]
 records -->|interfaces| interfaces["airport-robot"]

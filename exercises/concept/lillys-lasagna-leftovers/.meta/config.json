@@ -1,0 +1,20 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "src/LillysLasagnaLeftovers.idr"
+    ],
+    "test": [
+      "test/src/Main.idr"
+    ],
+    "exemplar": [
+      ".meta/Exemplar.idr"
+    ]
+  },
+  "forked_from": [
+    "common-lisp/lillys-lasagna-leftovers"
+  ],
+  "blurb": "Learn about implicit arguments by making the lasagna functions easier to use."
+}

@@ -1,0 +1,10 @@
+[custom.all.pizza-pricing]
+type = "local"
+path = "."
+ipkg = "pizza-pricing.ipkg"
+test = "test/test.ipkg"
+
+[custom.all.pizza-pricing-test]
+type = "local"
+path = "test"
+ipkg = "test.ipkg"

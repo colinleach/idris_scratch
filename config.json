@@ -288,6 +288,70 @@
           "chars"
         ],
         "status": "wip"
+      },
+      {
+        "slug": "librarians-ledger",
+        "name": "Librarian's Ledger",
+        "uuid": "9d0a2072-0336-47a7-8116-b1e761a1599f",
+        "concepts": [
+          "folds"
+        ],
+        "prerequisites": [
+          "currying"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "pizza-pricing",
+        "name": "Pizza Pricing",
+        "uuid": "5425284c-cfea-4335-a8d1-fd275513999e",
+        "concepts": [
+          "recursive-types"
+        ],
+        "prerequisites": [
+          "data-types",
+          "recursion"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "treasure-chest",
+        "name": "Treasure Chest",
+        "uuid": "ddad13e5-dec9-44c7-8210-4d8cb39299a8",
+        "concepts": [
+          "generics"
+        ],
+        "prerequisites": [
+          "data-types",
+          "higher-order-functions",
+          "tuples"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "lillys-lasagna-leftovers",
+        "name": "Lilly's Lasagna Leftovers",
+        "uuid": "203b3556-8b30-4561-9e06-b04287a3444b",
+        "concepts": [
+          "implicit-arguments"
+        ],
+        "prerequisites": [
+          "generics"
+        ],
+        "status": "wip"
+      },
+      {
+        "slug": "password-checker",
+        "name": "Password Checker",
+        "uuid": "e7c3ac30-52b2-4f69-97b0-ea14a9c08ffe",
+        "concepts": [
+          "either"
+        ],
+        "prerequisites": [
+          "chars",
+          "data-types"
+        ],
+        "status": "wip"
       }
     ],
     "practice": [

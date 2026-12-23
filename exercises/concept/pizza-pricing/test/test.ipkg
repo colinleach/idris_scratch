@@ -1,0 +1,6 @@
+package pizza-pricing-test
+depends = pizza-pricing
+  , tester
+main = Main
+executable = "pizza-pricing-test"
+sourcedir = "src"

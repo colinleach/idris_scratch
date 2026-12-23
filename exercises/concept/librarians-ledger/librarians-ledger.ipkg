@@ -1,0 +1,4 @@
+package librarians-ledger
+depends = contrib
+modules = LibrariansLedger
+sourcedir = "src"

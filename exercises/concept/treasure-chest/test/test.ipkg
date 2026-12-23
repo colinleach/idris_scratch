@@ -1,0 +1,6 @@
+package treasure-chest-test
+depends = treasure-chest
+  , tester
+main = Main
+executable = "treasure-chest-test"
+sourcedir = "src"

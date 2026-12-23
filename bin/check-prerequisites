@@ -72,6 +72,14 @@ FEATURES = {
     "chars": r"\b(?:unpack|pack|ord|chr|isAlpha|isDigit|isSpace|isUpper|isLower)\b",
     "list-comprehensions": r"\|.*<-|\[[^\]]*\.\.",
     "function-composition": r"\|>|\s\.\s|\s\$\s",
+    "folds": r"\bfold[lr]\b|\b(?:sum|product)\b",
+    "implicit-arguments": r"\{default|\{\w+ :",
+    "either": r"\b(?:Either|Left|Right)\b",
+    "interfaces": r"^interface\b|^(?:Show|Eq) \S.* where|: \(?\w+ \w+\)? =>",
+    "ordering": r"\b(?:compare|comparing|LT|GT|Ord|Ordering|sort|sortBy)\b",
+    "operators": r"\binfix[lr]?\b|\b(?:Num|Neg)\b",
+    "monoids": r"\b(?:Semigroup|Monoid|neutral|concatMap)\b",
+    "maps": r"\bSortedMap\b",
     "maybe": r"\b(?:Maybe|Just|Nothing|fromMaybe)\b",
 }
 

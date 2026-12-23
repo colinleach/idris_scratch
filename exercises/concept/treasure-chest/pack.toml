@@ -1,0 +1,10 @@
+[custom.all.treasure-chest]
+type = "local"
+path = "."
+ipkg = "treasure-chest.ipkg"
+test = "test/test.ipkg"
+
+[custom.all.treasure-chest-test]
+type = "local"
+path = "test"
+ipkg = "test.ipkg"

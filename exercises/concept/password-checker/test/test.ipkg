@@ -1,0 +1,6 @@
+package password-checker-test
+depends = password-checker
+  , tester
+main = Main
+executable = "password-checker-test"
+sourcedir = "src"

@@ -1,0 +1,10 @@
+[custom.all.librarians-ledger]
+type = "local"
+path = "."
+ipkg = "librarians-ledger.ipkg"
+test = "test/test.ipkg"
+
+[custom.all.librarians-ledger-test]
+type = "local"
+path = "test"
+ipkg = "test.ipkg"

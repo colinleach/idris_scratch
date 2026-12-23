@@ -1,0 +1,10 @@
+[custom.all.lillys-lasagna-leftovers]
+type = "local"
+path = "."
+ipkg = "lillys-lasagna-leftovers.ipkg"
+test = "test/test.ipkg"
+
+[custom.all.lillys-lasagna-leftovers-test]
+type = "local"
+path = "test"
+ipkg = "test.ipkg"

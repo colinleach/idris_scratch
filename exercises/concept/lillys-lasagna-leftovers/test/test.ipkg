@@ -1,0 +1,6 @@
+package lillys-lasagna-leftovers-test
+depends = lillys-lasagna-leftovers
+  , tester
+main = Main
+executable = "lillys-lasagna-leftovers-test"
+sourcedir = "src"

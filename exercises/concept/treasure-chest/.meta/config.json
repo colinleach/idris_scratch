@@ -1,0 +1,21 @@
+{
+  "authors": [
+    "colinleach"
+  ],
+  "files": {
+    "solution": [
+      "src/TreasureChest.idr"
+    ],
+    "test": [
+      "test/src/Main.idr"
+    ],
+    "exemplar": [
+      ".meta/Exemplar.idr"
+    ]
+  },
+  "forked_from": [
+    "gleam/treasure-chest",
+    "elm/treasure-chest"
+  ],
+  "blurb": "Learn about generics by locking any kind of treasure in a chest."
+}

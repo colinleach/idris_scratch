@@ -1,0 +1,4 @@
+package pizza-pricing
+depends = contrib
+modules = PizzaPricing
+sourcedir = "src"

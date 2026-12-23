@@ -1,0 +1,4 @@
+package treasure-chest
+depends = contrib
+modules = TreasureChest
+sourcedir = "src"

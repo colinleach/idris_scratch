@@ -1,0 +1,10 @@
+[custom.all.password-checker]
+type = "local"
+path = "."
+ipkg = "password-checker.ipkg"
+test = "test/test.ipkg"
+
+[custom.all.password-checker-test]
+type = "local"
+path = "test"
+ipkg = "test.ipkg"

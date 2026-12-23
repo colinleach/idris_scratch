@@ -1,0 +1,6 @@
+package librarians-ledger-test
+depends = librarians-ledger
+  , tester
+main = Main
+executable = "librarians-ledger-test"
+sourcedir = "src"

@@ -1,0 +1,4 @@
+package lillys-lasagna-leftovers
+depends = contrib
+modules = LillysLasagnaLeftovers
+sourcedir = "src"
