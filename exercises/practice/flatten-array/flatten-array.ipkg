@@ -1,0 +1,4 @@
+package flatten-array
+depends = contrib
+modules = FlattenArray
+sourcedir = "src"

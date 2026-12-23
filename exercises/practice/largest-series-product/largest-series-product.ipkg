@@ -1,0 +1,4 @@
+package largest-series-product
+depends = contrib
+modules = LargestSeriesProduct
+sourcedir = "src"
