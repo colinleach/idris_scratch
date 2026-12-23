@@ -18,6 +18,7 @@ record Card where
   monster : String
   power : Integer
   shiny : Bool
+  condition : Condition
 
 export
 Ord Condition where

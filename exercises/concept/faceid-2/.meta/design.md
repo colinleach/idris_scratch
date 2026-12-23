@@ -24,11 +24,11 @@ Teach the `decidable-equality` concept: comparisons that answer with a proof.
 
 - `proof-arguments`: the function `enter`.
 - `interfaces`: implementing `DecEq`.
-- `vectors` and `implicit-arguments`: the code in task 5.
+- `vectors` and `implicit-arguments`: the code in task 4.
 
 ## Notes for maintainers
 
 - `csharp/faceid-2` is about equality of objects and hash codes, and stores identities.
   Only the story, and the idea of comparing eyes and faces, are kept.
 - A wrong `decEq` usually does not compile, so it gives `error`.
-- Tasks 1 and 2 are the same work on two types, the smaller one first.
+- `DecEq` for `Eyes` is given, since it has the same form as the example in the introduction.

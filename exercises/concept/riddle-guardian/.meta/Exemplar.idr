@@ -31,6 +31,6 @@ export
 runTrial : (String -> IO ()) -> IO String -> List (String, String) -> IO Nat
 runTrial say listen riddles = do
   results <- traverse (askRiddle say listen) riddles
-  let score = length (filter id results)
+  let score = length (filter (== True) results)
   say "You scored \{show score} out of \{show (length riddles)}."
   pure score

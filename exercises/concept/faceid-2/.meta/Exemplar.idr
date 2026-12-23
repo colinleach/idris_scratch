@@ -10,15 +10,20 @@ public export
 data Eyes = Green | Blue
 
 export
-enter : (seen : Shape) -> (known : Shape) -> {auto 0 ok : seen = known} -> String
-enter _ _ = "Welcome!"
-
-export
 DecEq Eyes where
   decEq Green Green = Yes Refl
   decEq Blue Blue = Yes Refl
   decEq Green Blue = No (\case Refl impossible)
   decEq Blue Green = No (\case Refl impossible)
+
+export
+enter :
+  (seen : (Shape, Eyes)) ->
+  (known : (Shape, Eyes)) ->
+  {auto 0 sameShape : fst seen = fst known} ->
+  {auto 0 sameEyes : snd seen = snd known} ->
+  String
+enter _ _ = "Welcome!"
 
 export
 DecEq Shape where
@@ -40,15 +45,18 @@ areSameFace (shape1, eyes1) (shape2, eyes2) =
     _ => False
 
 export
-tryToEnter : Shape -> Shape -> String
-tryToEnter seen known =
-  case decEq seen known of
-    Yes ok => enter seen known
-    No _ => "Go away!"
+tryToEnter : (Shape, Eyes) -> (Shape, Eyes) -> String
+tryToEnter (shape1, eyes1) (shape2, eyes2) =
+  case decEq shape1 shape2 of
+    No _ => "The shape is wrong."
+    Yes sameShape =>
+      case decEq eyes1 eyes2 of
+        No _ => "The eyes are wrong."
+        Yes sameEyes => enter (shape1, eyes1) (shape2, eyes2)
 
 export
-toCode : {n : Nat} -> Vect n Nat -> Maybe (Vect 4 Nat)
-toCode digits =
+checkCode : {n : Nat} -> Vect 4 Nat -> Vect n Nat -> String
+checkCode secret digits =
   case decEq n 4 of
-    Yes Refl => Just digits
-    No _ => Nothing
+    No _ => "A code has 4 digits."
+    Yes Refl => if digits == secret then "Welcome!" else "The code is wrong."

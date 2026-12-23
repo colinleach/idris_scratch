@@ -5,52 +5,66 @@ At its near end stands a guardian with a scale.
 Travelers may cross, but their packs go over the bridge in a basket on a rope, and only if they are light enough.
 
 The guardian is strict: some of its functions ask for a *proof*, and nobody can even write a program that gets past them without one.
-The types with these proofs are already written, in the stub.
 
-## 1. Cross the bridge
+Two such functions are already defined for you:
 
-Define the function `cross`.
-It takes a load in kilograms, and a proof that the load is at most 20.
-Idris finds the proof by itself if the number is known.
-The function returns a text in this form:
+```idris
+export
+cross : (load : Nat) -> {auto 0 ok : LTE load 20} -> String
+cross load = "You may cross with \{show load} kg."
+
+export
+answer : (word : String) -> {auto 0 ok : So (length word >= 5)} -> String
+answer word = "The guardian hears: \{word}"
+```
+
+Leave them as they are.
+
+- `cross` lets a load over the bridge, and asks for a proof that it is at most 20 kilograms.
+- `answer` is for the guardian's sister at the far end, who wants to hear a word, and asks for a proof that it has at least 5 letters.
+
+If the load or the word is known, Idris finds the proof by itself:
 
 ```idris
 cross 13 -- => "You may cross with 13 kg."
+answer "lantern" -- => "The guardian hears: lantern"
 ```
 
-With a load that is too heavy, the program does not compile:
+If there is no proof, the program does not compile:
 
 ```idris
 smuggle : String
 smuggle = cross 21 -- Error: Can't find an implementation for LTE 21 20.
 ```
 
-## 2. Step on the scale
+## 1. Cross together
 
-Usually, the weight of a pack is not known before it is on the scale.
+Two travelers can put their packs into the same basket.
 
-Define the function `tryToCross`, of type `Nat -> String`.
-It takes any load.
-If the load is at most 20, it returns the result of `cross`, and otherwise a text in this form:
-
-```idris
-tryToCross 7 -- => "You may cross with 7 kg."
-tryToCross 21 -- => "The bridge does not bear 21 kg."
-```
-
-## 3. Cross together
-
-Define the function `crossTogether`.
-It takes two loads, and a proof that they are at most 20 together.
-It returns the same text as `cross`, for the sum of the loads.
+Define the function `crossTogether`, whose type is in the stub.
+It takes two loads, and a proof that they are at most 20 kilograms together.
+It returns the result of `cross` for the sum of the loads.
 
 ```idris
 crossTogether 8 9 -- => "You may cross with 17 kg."
 ```
 
-## 4. Call the first traveler
+## 2. Step on the scale
 
-Define the function `callFirst`.
+Usually, the weight of a pack is not known before it is on the scale.
+
+Define the function `tryTogether`, of type `Nat -> Nat -> String`.
+It takes any two loads.
+If they are at most 20 kilograms together, it returns the result of `crossTogether`, and otherwise a text with their sum in this form:
+
+```idris
+tryTogether 3 4 -- => "You may cross with 7 kg."
+tryTogether 15 6 -- => "The bridge does not bear 21 kg."
+```
+
+## 3. Call the first traveler
+
+Define the function `callFirst`, whose type is in the stub.
 It takes the names of the travelers who are waiting, and a proof that the list is not empty.
 It returns a text with the first name:
 
@@ -58,7 +72,7 @@ It returns a text with the first name:
 callFirst ["Sefa", "Tobin"] -- => "Step on the scale, Sefa."
 ```
 
-## 5. Call anybody
+## 4. Call anybody
 
 Define the function `callNext`, of type `List String -> String`.
 It takes any list of names.
@@ -69,21 +83,9 @@ callNext ["Tobin", "Ilva"] -- => "Step on the scale, Tobin."
 callNext [] -- => "Nobody is waiting."
 ```
 
-## 6. Say the word
+## 5. Try several words
 
-At the far end, the guardian's sister wants to hear a word with at least 5 letters.
-
-Define the function `answer`.
-It takes a word, and a proof that it is long enough.
-It returns a text in this form:
-
-```idris
-answer "lantern" -- => "The guardian hears: lantern"
-```
-
-## 7. Try several words
-
-A traveler who does not know the word may try several.
+A traveler who does not know the word for the guardian's sister may try several.
 
 Define the function `tryWords`, of type `List String -> Maybe String`.
 It takes a list of words.

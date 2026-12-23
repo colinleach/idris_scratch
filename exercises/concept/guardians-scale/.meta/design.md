@@ -31,5 +31,6 @@ Teach the `proof-arguments` concept: functions that ask for a proof, and checks 
 
 - `lean/guardians-scale` is part of a longer story, so this version has an opening of its own.
   Its loads are pairs of a number and a proof, and its tasks are about working with them, so only the check in task 2 is close to it.
+- `cross` and `answer` are given, since they are close to the examples in the introduction.
 - The limit is 20 and not 130, since Idris stops searching for a proof of `LTE` at a depth of 50.
 - The tests contain `failing` blocks, which check that the functions still ask for their proofs.

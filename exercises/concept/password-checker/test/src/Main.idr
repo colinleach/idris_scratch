@@ -27,6 +27,10 @@ testRule : String -> Lazy (Either Rule String) -> Either Rule String -> Test
 testRule description actual expected =
   testEq description (ruleName actual) (ruleName expected)
 
+accepted : Either Rule String -> Bool
+accepted (Right _) = True
+accepted (Left _) = False
+
 tests : List Test
 tests =
   [ testRule "1. twelve characters"                 (checkLength "abcdefghijkl") (Right "abcdefghijkl")
@@ -39,6 +43,7 @@ tests =
   , testRule "2. no lowercase letter"               (checkPassword "ABCDEFGHIJ5#") (Left NoLowercaseLetter)
   , testRule "2. no digit"                          (checkPassword "Abcdefghijk#") (Left NoDigit)
   , testRule "2. no symbol"                         (checkPassword "Abcdefghij55") (Left NoSymbol)
+  , testEq "2. every symbol on the list"            (map (\symbol => accepted (checkPassword "Abcdefghij5\{symbol}")) ["!", "@", "#", "$", "%", "^", "&", "*"]) [True, True, True, True, True, True, True, True]
   , testRule "2. a symbol that is not on the list"  (checkPassword "Abcdefghij5?") (Left NoSymbol)
   , testRule "2. several broken rules"              (checkPassword "abcdefghijkl") (Left NoUppercaseLetter)
   , testRule "2. every rule broken"                 (checkPassword "") (Left TooShort)

@@ -23,7 +23,7 @@
 ## 4. Combine two transformations
 
 - The result of the first transformation is the argument of the second.
-- Look at the order carefully: `g (f x)` calls `f` first.
+- In a call inside another call, the inner function works first.
 
 ## 5. Stay on the canvas
 

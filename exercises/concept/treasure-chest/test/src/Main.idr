@@ -47,7 +47,7 @@ tests =
   , testEq "4. combine chests with different passwords" (maybeParts (combineChests ruby numbers)) Nothing
   , testEq "5. open some of the chests"             (openAll "abc" [ruby, MkChest "xyz" "opal", MkChest "abc" "pearl"]) ["ruby", "pearl"]
   , testEq "5. open none of the chests"             (openAll "123" [coins, MkChest "xyz" 5]) []
-  , testEq "5. no chests to open"                   (openAll "abc" (filter (\_ => False) [coins])) []
+  , testEq "5. no chests to open"                   (openAll "abc" (the (List (Chest Integer)) [])) []
   ]
 
 export

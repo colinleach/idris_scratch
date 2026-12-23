@@ -55,7 +55,7 @@ map (* 2) (Faded 21 "or 27") -- => Faded 42 "or 27"
 ## 3. Make a fair copy
 
 You note down the texts in a hurry.
-The fair copy of a text starts with a capital letter, and ends with a full stop.
+The fair copy of a text starts with a capital letter, and ends with a period.
 
 Define the function `fairCopy`, of type `Functor f => f String -> f String`.
 It takes texts in any functor, and returns the fair copy of every text.

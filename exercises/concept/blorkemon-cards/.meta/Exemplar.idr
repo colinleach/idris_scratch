@@ -18,6 +18,7 @@ record Card where
   monster : String
   power : Integer
   shiny : Bool
+  condition : Condition
 
 rank : Condition -> Nat
 rank Worn = 0
@@ -45,7 +46,9 @@ sortByCoolness cards = sortBy coolestFirst cards
   where
     coolestFirst : Card -> Card -> Ordering
     coolestFirst card1 card2 =
-      compareShiny card2 card1 <+> comparePower card2 card1
+      compareShiny card2 card1
+        <+> compare card2.condition card1.condition
+        <+> comparePower card2 card1
 
 export
 compareShinyPower : Card -> Card -> Ordering

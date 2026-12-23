@@ -81,7 +81,7 @@ It returns the value of the coins that Chandler gets back.
 leftoverOfBills 127 20 -- => 7
 ```
 
-## 6. Calculate the value after exchange
+## 6. Calculate the value of the bills after the fee
 
 The exchange booth charges a fee, called the *spread*, by making the exchange rate higher.
 The spread is a whole number of percent of the exchange rate.

@@ -23,6 +23,7 @@ record Card where
   monster : String
   power : Integer
   shiny : Bool
+  condition : Condition
 ```
 
 `public export` lets the tests use the constructors, as well as the types.
@@ -32,13 +33,13 @@ The examples below use these cards:
 
 ```idris
 newthree : Card
-newthree = MkCard "Newthree" 120 False
+newthree = MkCard "Newthree" 120 False Good
 
 scientuna : Card
-scientuna = MkCard "Scientuna" 6 True
+scientuna = MkCard "Scientuna" 6 True Worn
 
 bitterfree : Card
-bitterfree = MkCard "Bitterfree" 6 False
+bitterfree = MkCard "Bitterfree" 6 False Mint
 ```
 
 ## 1. Compare the condition of two cards
@@ -73,20 +74,22 @@ It takes a list of cards, and returns it sorted by the names of the monsters.
 All the monsters in the list are different.
 
 ```idris
-sortByMonster [scientuna, bitterfree] -- => [MkCard "Bitterfree" 6 False, MkCard "Scientuna" 6 True]
+sortByMonster [scientuna, bitterfree] -- => [MkCard "Bitterfree" 6 False Mint, MkCard "Scientuna" 6 True Worn]
 ```
 
 ## 4. Put the coolest cards first
 
 Every shiny card is cooler than any card that is not shiny.
-Between two shiny cards, or two that are not shiny, the one with more power is cooler.
+Between two shiny cards, or two that are not shiny, the one in better condition is cooler.
+If their condition is the same as well, the one with more power is cooler.
 
 Define the function `sortByCoolness`, of type `List Card -> List Card`.
 It takes a list of cards, and returns it with the coolest card first and the least cool last.
 No two cards in the list are equally cool.
 
 ```idris
-sortByCoolness [newthree, scientuna] -- => [MkCard "Scientuna" 6 True, MkCard "Newthree" 120 False]
+sortByCoolness [newthree, scientuna] -- => [MkCard "Scientuna" 6 True Worn, MkCard "Newthree" 120 False Good]
+sortByCoolness [newthree, bitterfree] -- => [MkCard "Bitterfree" 6 False Mint, MkCard "Newthree" 120 False Good]
 ```
 
 ## 5. Compare the shiny power

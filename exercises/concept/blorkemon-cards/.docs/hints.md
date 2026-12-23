@@ -22,12 +22,14 @@
 ## 4. Put the coolest cards first
 
 - `Bool` has an order as well: `False` comes before `True`.
+- Your implementation from task 1 compares the conditions.
 - An operator combines two orderings, and only looks at the second if the first is `EQ`.
+  It can be used again, for a third one.
 - Sorting goes from the smallest to the largest, so the comparison has to be reversed.
 
 ## 5. Compare the shiny power
 
-- This combines the same two comparisons as task 4, but the other one is more important.
+- This combines two of the comparisons from task 4, but the other one is more important.
 
 ## 6. Predict the winner
 

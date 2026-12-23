@@ -28,7 +28,7 @@
 
 - You need the remainder of a division.
 
-## 6. Calculate the value after exchange
+## 6. Calculate the value of the bills after the fee
 
 - First work out the rate including the fee.
   This can be a function of your own, above `exchangeableValue`, with its own type signature.

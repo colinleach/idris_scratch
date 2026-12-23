@@ -37,6 +37,8 @@ tests =
   , testEq "4. an exclamation mark is not allowed"   (isAllowed '!') False
   , testEq "4. a hyphen is not allowed"              (isAllowed '-') False
   , testEq "4. a space is not allowed"               (isAllowed ' ') False
+  , testEq "4. a brace is not allowed"               (isAllowed '{') False
+  , testEq "4. a letter with an accent is not allowed" (isAllowed 'é') False
   , testEq "5. clean a name that is clean"           (clean "is_empty?") "is_empty?"
   , testEq "5. clean an empty string"                (clean "") ""
   , testEq "5. clean a name with digits"             (clean "1user2_name3") "user_name"

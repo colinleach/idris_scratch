@@ -45,6 +45,7 @@ tests =
   , testEq    "6. value too small for one bill"          (exchangeableValue 100000 10.61 10 1000000) 0
   , testEq    "6. value at a rate below one"             (exchangeableValue 1500 0.1 10 100) 13600
   , testEq    "6. value with no fee"                     (exchangeableValue 100 0.5 0 20) 200
+  , testEq    "6. value just below another bill"        (exchangeableValue 124.9 1 25 10) 90
   ]
 
 export

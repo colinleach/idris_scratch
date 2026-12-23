@@ -14,16 +14,16 @@ testEq description actual expected = test description $ do
   assertEq actual expected
 
 newthree : Card
-newthree = MkCard "Newthree" 120 False
+newthree = MkCard "Newthree" 120 False Good
 
 scientuna : Card
-scientuna = MkCard "Scientuna" 6 True
+scientuna = MkCard "Scientuna" 6 True Worn
 
 bitterfree : Card
-bitterfree = MkCard "Bitterfree" 6 False
+bitterfree = MkCard "Bitterfree" 6 False Mint
 
 forgetfoot : Card
-forgetfoot = MkCard "Forgetfoot" 80 True
+forgetfoot = MkCard "Forgetfoot" 80 True Worn
 
 -- The tests compare the names on sorted cards, since the exercise's type has
 -- no `==` or `show`.
@@ -46,15 +46,16 @@ tests =
   , testCards "3. sort cards that are in order"      (sortByMonster [forgetfoot, newthree]) ["Forgetfoot", "Newthree"]
   , testCards "3. sort no cards"                     (sortByMonster []) []
   , testCards "4. shiny cards first"                 (sortByCoolness [newthree, scientuna]) ["Scientuna", "Newthree"]
-  , testCards "4. more power first"                  (sortByCoolness [bitterfree, newthree]) ["Newthree", "Bitterfree"]
-  , testCards "4. sort four cards"                   (sortByCoolness [bitterfree, scientuna, newthree, forgetfoot]) ["Forgetfoot", "Scientuna", "Newthree", "Bitterfree"]
+  , testCards "4. better condition first"            (sortByCoolness [newthree, bitterfree]) ["Bitterfree", "Newthree"]
+  , testCards "4. more power first"                  (sortByCoolness [scientuna, forgetfoot]) ["Forgetfoot", "Scientuna"]
+  , testCards "4. sort four cards"                   (sortByCoolness [bitterfree, scientuna, newthree, forgetfoot]) ["Forgetfoot", "Scientuna", "Bitterfree", "Newthree"]
   , testEq "5. more power, but not shiny"            (compareShinyPower newthree scientuna) GT
   , testEq "5. the same power, and the second is shiny" (compareShinyPower bitterfree scientuna) LT
   , testEq "5. the same power, and the first is shiny" (compareShinyPower scientuna bitterfree) GT
-  , testEq "5. the same power, and both are shiny"   (compareShinyPower scientuna (MkCard "Fishfry" 6 True)) EQ
+  , testEq "5. the same power, and both are shiny"   (compareShinyPower scientuna (MkCard "Fishfry" 6 True Mint)) EQ
   , testEq "6. the first card wins"                  (expectedWinner newthree scientuna) "Newthree"
   , testEq "6. the second card wins"                 (expectedWinner bitterfree scientuna) "Scientuna"
-  , testEq "6. too close to call"                    (expectedWinner bitterfree (MkCard "Fishfry" 6 False)) "too close to call"
+  , testEq "6. too close to call"                    (expectedWinner bitterfree (MkCard "Fishfry" 6 False Worn)) "too close to call"
   ]
 
 export

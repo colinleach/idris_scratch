@@ -11,6 +11,7 @@ It was started on 2026-12-23.
 - The docs of all 56 concepts are written, and marked ✅ in the roadmap.
 - All 52 planned concept exercises are written, from `lasagna` to `cloakroom`, with status `wip`.
   The user has reviewed `lasagna`, and accepted it for now; the others are not reviewed by a person yet.
+  Claude reviewed all of them on 2026-12-23, with small deliberate errors in the exemplars to test the tests, and applied the findings.
 - On 2026-12-23, every example in the docs passed `bin/check-concept-docs`, both locally and with `--docker`, and every link passed `bin/check-links`.
   The docs have not been read by a person yet.
 

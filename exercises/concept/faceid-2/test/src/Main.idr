@@ -23,28 +23,29 @@ saysYes (No _) = False
 -- The compiler checks that nobody can enter without a proof.
 failing "Can't find an implementation for"
   sneakIn : String
-  sneakIn = enter Oval Round
+  sneakIn = enter (Oval, Green) (Oval, Blue)
 
 shapes : List Shape
 shapes = [Oval, Round, Square]
 
 tests : List Test
 tests =
-  [ testEq "1. green and green eyes"        (saysYes (decEq Green Green)) True
-  , testEq "1. blue and blue eyes"          (saysYes (decEq Blue Blue)) True
-  , testEq "1. green and blue eyes"         (saysYes (decEq Green Blue)) False
-  , testEq "1. blue and green eyes"         (saysYes (decEq Blue Green)) False
-  , testEq "2. all pairs of shapes"         (map (\shape1 => map (\shape2 => saysYes (decEq shape1 shape2)) shapes) shapes) [[True, False, False], [False, True, False], [False, False, True]]
-  , testEq "3. the same face"               (areSameFace (Oval, Green) (Oval, Green)) True
-  , testEq "3. faces with other eyes"       (areSameFace (Oval, Green) (Oval, Blue)) False
-  , testEq "3. faces of another shape"      (areSameFace (Round, Blue) (Square, Blue)) False
-  , testEq "3. entirely different faces"    (areSameFace (Oval, Green) (Square, Blue)) False
-  , testEq "4. the right shape"             (tryToEnter Square Square) "Welcome!"
-  , testEq "4. the wrong shape"             (tryToEnter Square Oval) "Go away!"
-  , testEq "5. a code of four digits"       (toCode [3, 1, 4, 1]) (Just [3, 1, 4, 1])
-  , testEq "5. a code of three digits"      (toCode [3, 1, 4]) Nothing
-  , testEq "5. a code of five digits"       (toCode [3, 1, 4, 1, 5]) Nothing
-  , testEq "5. no digits"                   (toCode []) Nothing
+  [ testEq "1. an oval face"                (map (\shape => saysYes (decEq Oval shape)) shapes) [True, False, False]
+  , testEq "1. a round face"                (map (\shape => saysYes (decEq Round shape)) shapes) [False, True, False]
+  , testEq "1. a square face"               (map (\shape => saysYes (decEq Square shape)) shapes) [False, False, True]
+  , testEq "2. the same face"               (areSameFace (Oval, Green) (Oval, Green)) True
+  , testEq "2. faces with other eyes"       (areSameFace (Oval, Green) (Oval, Blue)) False
+  , testEq "2. faces of another shape"      (areSameFace (Round, Blue) (Square, Blue)) False
+  , testEq "2. entirely different faces"    (areSameFace (Oval, Green) (Square, Blue)) False
+  , testEq "3. the right face"              (tryToEnter (Square, Blue) (Square, Blue)) "Welcome!"
+  , testEq "3. the wrong shape"             (tryToEnter (Square, Blue) (Oval, Blue)) "The shape is wrong."
+  , testEq "3. the wrong eyes"              (tryToEnter (Square, Blue) (Square, Green)) "The eyes are wrong."
+  , testEq "3. everything is wrong"         (tryToEnter (Square, Blue) (Oval, Green)) "The shape is wrong."
+  , testEq "4. the right code"              (checkCode [3, 1, 4, 1] [3, 1, 4, 1]) "Welcome!"
+  , testEq "4. the wrong code"              (checkCode [3, 1, 4, 1] [3, 1, 4, 2]) "The code is wrong."
+  , testEq "4. only three digits"           (checkCode [3, 1, 4, 1] [3, 1, 4]) "A code has 4 digits."
+  , testEq "4. five digits"                 (checkCode [3, 1, 4, 1] [3, 1, 4, 1, 5]) "A code has 4 digits."
+  , testEq "4. no digits"                   (checkCode [3, 1, 4, 1] []) "A code has 4 digits."
   ]
 
 export

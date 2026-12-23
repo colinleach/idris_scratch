@@ -14,7 +14,7 @@ For each exercise:
 - with every task but the last one solved, the results of the finished tasks are shown;
 - each `idris` example in the instructions gives the result shown, with the exemplar,
   under the same rules as in bin/check-concept-docs.
-  A block that declares a type with `public export` must be in the stub instead;
+  A block with an `export` or `public export` line must be in the stub instead;
 - the hints have the same headings as the instructions, apart from "General";
 - each trial solution DIR/SLUG/ok*.idr passes, and each DIR/SLUG/bad*.idr does not.
 """
@@ -31,7 +31,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 EXERCISES = Path("exercises/concept")
-DECLARATION = re.compile(r"^public export\n(?:data|record|interface) ", re.MULTILINE)
+DECLARATION = re.compile(r"^(?:public )?export$", re.MULTILINE)
 
 loader = importlib.machinery.SourceFileLoader("docs", "bin/check-concept-docs")
 sys.dont_write_bytecode = True
