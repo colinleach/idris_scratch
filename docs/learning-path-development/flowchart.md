@@ -35,7 +35,8 @@ style strings fill:#cfc
 strings -->|string-formatting| string-formatting["party-robot"]
 style string-formatting fill:#cfc
 
-strings -->|pattern-matching| pattern-matching["blackjack"]
+local-definitions -->|pattern-matching| pattern-matching["blackjack"]
+string-formatting -->|pattern-matching| pattern-matching["blackjack"]
 style pattern-matching fill:#cfc
 
 pattern-matching -->|data-types| data-types["valentines-day"]
@@ -88,6 +89,7 @@ recursion -->|recursive-types| recursive-types["pizza-pricing"]
 style recursive-types fill:#cfc
 
 higher-order-functions -->|generics| generics["treasure-chest"]
+tuples -->|generics| generics["treasure-chest"]
 style generics fill:#cfc
 
 generics -->|implicit-arguments| implicit-arguments["lillys-lasagna-leftovers"]
@@ -98,7 +100,6 @@ style either fill:#cfc
 
 generics -->|interfaces| interfaces["airport-robot"]
 records -->|interfaces| interfaces["airport-robot"]
-string-formatting -->|interfaces| interfaces["airport-robot"]
 style interfaces fill:#cfc
 
 interfaces -->|ordering| ordering["blorkemon-cards"]
@@ -112,7 +113,6 @@ folds -->|monoids| monoids["harvest-festival"]
 style monoids fill:#cfc
 
 folds -->|maps| maps["high-score-board"]
-string-formatting -->|maps| maps["high-score-board"]
 style maps fill:#cfc
 
 maps -->|sets| sets["gotta-snatch-em-all"]
@@ -149,6 +149,7 @@ style state fill:#cfc
 
 recursive-types -->|laziness| laziness["endless-scroll"]
 generics -->|laziness| laziness["endless-scroll"]
+natural-numbers -->|laziness| laziness["endless-scroll"]
 style laziness fill:#cfc
 
 laziness -->|streams| streams["lucas-numbers"]
@@ -176,6 +177,7 @@ totality -->|equality-proofs| equality-proofs["arbiters-door"]
 style equality-proofs fill:#cfc
 
 equality-proofs -->|proof-arguments| proof-arguments["guardians-scale"]
+either -->|proof-arguments| proof-arguments["guardians-scale"]
 style proof-arguments fill:#cfc
 
 proof-arguments -->|decidable-equality| decidable-equality["faceid-2"]
@@ -183,6 +185,5 @@ interfaces -->|decidable-equality| decidable-equality["faceid-2"]
 style decidable-equality fill:#cfc
 
 implicit-arguments -->|quantities| quantities["cloakroom"]
-tuples -->|quantities| quantities["cloakroom"]
 style quantities fill:#cfc
 ```

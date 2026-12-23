@@ -8,14 +8,17 @@ It was started on 2026-12-23.
 
 - The fork has its `CLAUDE.md`, skills and helper scripts in `bin/`, adapted from the J fork.
 - `LEARNING_PATH_ROADMAP.md` plans the concepts, and `flowchart.md` is generated from it.
-- The docs of the concepts marked ✅ in the roadmap are written.
+- The docs of all 54 concepts are written, and marked ✅ in the roadmap.
   No concept exercise is written yet.
+- On 2026-12-23, every example in the docs passed `bin/check-concept-docs`, both locally and with `--docker`, and every link passed `bin/check-links`.
+  The docs have not been read by a person yet.
 
 ## Decisions
 
 - **Docs first** (2026-12-23, by the user): the syllabus and the docs of every concept come first, and the exercises wait until the user asks for them.
 - **Commit and push at each stage** (2026-12-23, by the user), without waiting for a review.
 - **Syllabus** (2026-12-23, by Claude, not yet reviewed by the user): the concepts, their order and the stories in the roadmap.
+- **`string-formatting` and `local-definitions` before `pattern-matching`** (2026-12-23, by Claude): almost every later introduction uses `\{ }` in strings, `let` or `where`, so no student should be able to skip them.
 - **Checked code in docs** (2026-12-23, by Claude): results are written as `-- => 12`, and expected errors as `-- Error: ...`, so that `bin/check-concept-docs` can compile and run every example.
 
 ## The test runner

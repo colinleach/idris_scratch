@@ -94,7 +94,7 @@ Whether its exercise is written too is recorded in `config.json`, and shown in `
 
 ### `pattern-matching` ✅
 
-- **Prerequisites**: `strings`
+- **Prerequisites**: `local-definitions`, `string-formatting`
 - **Teaches**: Definitions with several clauses, literal patterns, names and `_`, clauses tried in order, `case ... of`, and the error for a missing case.
   `about.md` also covers `partial`, unreachable clauses, matching in a lambda, and there being no guards.
 - **Concept Exercise**: *Blackjack* (`blackjack`, existing story, from `r/blackjack`): value cards and decide the first move.
@@ -207,7 +207,7 @@ Whether its exercise is written too is recorded in `config.json`, and shown in `
 
 ### `generics` ✅
 
-- **Prerequisites**: `data-types`, `higher-order-functions`
+- **Prerequisites**: `data-types`, `higher-order-functions`, `tuples`
 - **Teaches**: Type variables in signatures, functions that work for any type, data types and records with parameters, and what a function can know about an `a`.
   `about.md` also covers `Type` as the type of types, kinds such as `Type -> Type`, and phantom parameters.
 - **Concept Exercise**: *Treasure Chest* (`treasure-chest`, existing story, from `gleam/treasure-chest` and `elm/treasure-chest`): lock any kind of treasure in a chest.
@@ -228,7 +228,7 @@ Whether its exercise is written too is recorded in `config.json`, and shown in `
 
 ### `interfaces` ✅
 
-- **Prerequisites**: `generics`, `records`, `string-formatting`
+- **Prerequisites**: `generics`, `records`
 - **Teaches**: `interface` and implementations, constraints such as `Show a =>`, implementing `Show` and `Eq`, default methods, and implementations with constraints of their own.
   `about.md` also covers extending an interface, named implementations, and deriving with `%runElab`.
 - **Concept Exercise**: *Airport Robot* (`airport-robot`, existing story, from `go/airport-robot`): greet visitors in their own language.
@@ -255,7 +255,7 @@ Whether its exercise is written too is recorded in `config.json`, and shown in `
 
 ### `maps` ✅
 
-- **Prerequisites**: `folds`, `string-formatting`
+- **Prerequisites**: `folds`
 - **Teaches**: `Data.SortedMap`, `empty`, `fromList`, `insert`, `delete`, `lookup`, `update`, `keys`, `values` and `toList`, and mapping over the values.
   `about.md` also covers `insertWith`, `mergeWith`, the `Ord` that keys need, and clashing names.
 - **Concept Exercise**: *High Score Board* (`high-score-board`, existing story, from `gleam/high-score-board`): keep the scores of an arcade game.
@@ -331,7 +331,7 @@ Whether its exercise is written too is recorded in `config.json`, and shown in `
 
 ### `laziness` ✅
 
-- **Prerequisites**: `recursive-types`, `generics`
+- **Prerequisites**: `recursive-types`, `generics`, `natural-numbers`
 - **Teaches**: Strict evaluation, `Lazy`, `Delay` and `Force` being inserted automatically, lazy arguments, and lazy fields in a data type.
   `about.md` also covers why `if` and `&&` can be ordinary functions, `Data.List.Lazy`, and lazy values being computed again at each use.
 - **Concept Exercise**: *Endless Scroll* (`endless-scroll`, existing story, from `lean/endless-scroll`): read a scroll that is written only as it is unrolled.
@@ -388,7 +388,7 @@ Whether its exercise is written too is recorded in `config.json`, and shown in `
 
 ### `proof-arguments` ✅
 
-- **Prerequisites**: `equality-proofs`, `maybe`
+- **Prerequisites**: `equality-proofs`, `either`
 - **Teaches**: Predicates as types, `LTE`, `NonEmpty` and `Elem`, `auto` implicit arguments, functions that ask for a proof, `So`, and building one with `isLTE` or `choose`.
   `about.md` also covers `Void`, `Not` and `absurd`, and writing a predicate of one's own.
 - **Concept Exercise**: *Guardian's Scale* (`guardians-scale`, existing story, from `lean/guardians-scale`): let only loads that are proved light enough cross a bridge.
@@ -402,7 +402,7 @@ Whether its exercise is written too is recorded in `config.json`, and shown in `
 
 ### `quantities` ✅
 
-- **Prerequisites**: `implicit-arguments`, `tuples`
+- **Prerequisites**: `implicit-arguments`
 - **Teaches**: The quantities `0`, `1` and unrestricted, erased arguments, linear arguments used exactly once, linear functions in types, and the errors for using a value too often or not at all.
   `about.md` also covers erasure of implicit arguments, resource protocols, `LPair`, and `Data.Linear`.
 - **Concept Exercise**: *Cloakroom* (`cloakroom`, new story): run a cloakroom where no ticket can be lost or used twice.

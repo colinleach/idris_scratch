@@ -27,7 +27,7 @@ import Data.Stream
 
 ```idris
 take 4 (iterate (* 2) 1) -- => [1, 2, 4, 8]
-take 3 (repeat 'x') -- => ['x', 'x', 'x']
+take 3 (repeat "x") -- => ["x", "x", "x"]
 take 5 (cycle [1, 2]) -- => [1, 2, 1, 2, 1]
 ```
 
